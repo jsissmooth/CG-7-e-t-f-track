@@ -6,8 +6,8 @@
       "ticker": "CMQXX",
       "name": "CAPITAL GROUP CENTRAL CASH FUN CAPITAL GROUP CNTRL CSH M",
       "identifier": "CMQXX",
-      "pct_of_fund": 0.0427,
-      "quantity": 2433180.79,
+      "pct_of_fund": 0.0362,
+      "quantity": 2061609.89,
       "market_value": null,
       "sector": ""
     },
@@ -51,7 +51,7 @@
       "ticker": "ORCL",
       "name": "ORACLE CORP PREFERRED STOCK 01/29 6.5",
       "identifier": "ORCL",
-      "pct_of_fund": 0.001,
+      "pct_of_fund": 0.0009,
       "quantity": 147600.0,
       "market_value": null,
       "sector": ""
@@ -71,6 +71,15 @@
       "identifier": "NFEGP",
       "pct_of_fund": 0.0007,
       "quantity": 12180.0,
+      "market_value": null,
+      "sector": ""
+    },
+    {
+      "ticker": "SQ6585999",
+      "name": "BLOCK INC SR UNSECURED 144A 12/31 6.625",
+      "identifier": "SQ6585999",
+      "pct_of_fund": 0.0005,
+      "quantity": 2875000.0,
       "market_value": null,
       "sector": ""
     },
@@ -111,11 +120,20 @@
       "sector": ""
     },
     {
-      "ticker": "USH27",
-      "name": "US LONG BOND(CBT) MAR27 XCBT 20270319",
-      "identifier": "USH27",
+      "ticker": "TNH27",
+      "name": "US 10YR ULTRA FUT MAR27 XCBT 20270319",
+      "identifier": "TNH27",
+      "pct_of_fund": 0.0002,
+      "quantity": -115000000.0,
+      "market_value": null,
+      "sector": ""
+    },
+    {
+      "ticker": "NFE",
+      "name": "NEW FORTRESS ENERGY INC COMMON STOCK USD.01",
+      "identifier": "NFE",
       "pct_of_fund": 0.0001,
-      "quantity": 46800000.0,
+      "quantity": 52614.0,
       "market_value": null,
       "sector": ""
     },
@@ -156,47 +174,11 @@
       "sector": ""
     },
     {
-      "ticker": "NFE",
-      "name": "NEW FORTRESS ENERGY INC COMMON STOCK USD.01",
-      "identifier": "NFE",
-      "pct_of_fund": 0.0,
-      "quantity": 52614.0,
-      "market_value": null,
-      "sector": ""
-    },
-    {
       "ticker": "TYH27",
       "name": "US 10YR NOTE (CBT)MAR27 XCBT 20270319",
       "identifier": "TYH27",
       "pct_of_fund": 0.0,
       "quantity": 17700000.0,
-      "market_value": null,
-      "sector": ""
-    },
-    {
-      "ticker": "TNH27",
-      "name": "US 10YR ULTRA FUT MAR27 XCBT 20270319",
-      "identifier": "TNH27",
-      "pct_of_fund": 0.0,
-      "quantity": -115000000.0,
-      "market_value": null,
-      "sector": ""
-    },
-    {
-      "ticker": "TUH27",
-      "name": "US 2YR NOTE (CBT) MAR27 XCBT 20270331",
-      "identifier": "TUH27",
-      "pct_of_fund": 0.0,
-      "quantity": 425600000.0,
-      "market_value": null,
-      "sector": ""
-    },
-    {
-      "ticker": "FVH27",
-      "name": "US 5YR NOTE (CBT) MAR27 XCBT 20270331",
-      "identifier": "FVH27",
-      "pct_of_fund": 0.0,
-      "quantity": 144000000.0,
       "market_value": null,
       "sector": ""
     },
@@ -215,6 +197,33 @@
       "identifier": "VNTRF",
       "pct_of_fund": 0.0,
       "quantity": 90.0,
+      "market_value": null,
+      "sector": ""
+    },
+    {
+      "ticker": "TUH27",
+      "name": "US 2YR NOTE (CBT) MAR27 XCBT 20270331",
+      "identifier": "TUH27",
+      "pct_of_fund": -0.0001,
+      "quantity": 425600000.0,
+      "market_value": null,
+      "sector": ""
+    },
+    {
+      "ticker": "FVH27",
+      "name": "US 5YR NOTE (CBT) MAR27 XCBT 20270331",
+      "identifier": "FVH27",
+      "pct_of_fund": -0.0001,
+      "quantity": 144000000.0,
+      "market_value": null,
+      "sector": ""
+    },
+    {
+      "ticker": "USH27",
+      "name": "US LONG BOND(CBT) MAR27 XCBT 20270319",
+      "identifier": "USH27",
+      "pct_of_fund": -0.0001,
+      "quantity": 46800000.0,
       "market_value": null,
       "sector": ""
     }
