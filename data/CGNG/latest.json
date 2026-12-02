@@ -1,12 +1,12 @@
 {
-  "date": "2026-11-30",
+  "date": "2026-12-02",
   "ticker": "CGNG",
   "holdings": [
     {
       "ticker": "TSM",
       "name": "TAIWAN SEMICONDUCTOR SP ADR ADR",
       "identifier": "TSM",
-      "pct_of_fund": 0.1064,
+      "pct_of_fund": 0.1075,
       "quantity": 876994.0,
       "market_value": null,
       "sector": ""
@@ -15,7 +15,7 @@
       "ticker": "A000660",
       "name": "SK HYNIX INC COMMON STOCK KRW5000.0",
       "identifier": "A000660",
-      "pct_of_fund": 0.0362,
+      "pct_of_fund": 0.0398,
       "quantity": 127111.0,
       "market_value": null,
       "sector": ""
@@ -24,7 +24,7 @@
       "ticker": "A005930",
       "name": "SAMSUNG ELECTRONICS CO LTD COMMON STOCK KRW100.0",
       "identifier": "A005930",
-      "pct_of_fund": 0.0346,
+      "pct_of_fund": 0.0365,
       "quantity": 752893.0,
       "market_value": null,
       "sector": ""
@@ -33,8 +33,8 @@
       "ticker": "CMQXX",
       "name": "CAPITAL GROUP CENTRAL CASH FUN CAPITAL GROUP CNTRL CSH M",
       "identifier": "CMQXX",
-      "pct_of_fund": 0.0237,
-      "quantity": 689460.26,
+      "pct_of_fund": 0.0242,
+      "quantity": 721596.69,
       "market_value": null,
       "sector": ""
     },
@@ -42,7 +42,7 @@
       "ticker": "BHARTI",
       "name": "BHARTI AIRTEL LTD COMMON STOCK INR5.0",
       "identifier": "BHARTI",
-      "pct_of_fund": 0.0147,
+      "pct_of_fund": 0.015,
       "quantity": 1929044.0,
       "market_value": null,
       "sector": ""
@@ -51,17 +51,8 @@
       "ticker": "MSFT",
       "name": "MICROSOFT CORP COMMON STOCK USD.00000625",
       "identifier": "MSFT",
-      "pct_of_fund": 0.0146,
+      "pct_of_fund": 0.0141,
       "quantity": 86180.0,
-      "market_value": null,
-      "sector": ""
-    },
-    {
-      "ticker": "700",
-      "name": "TENCENT HOLDINGS LTD COMMON STOCK HKD.00002",
-      "identifier": "700",
-      "pct_of_fund": 0.0143,
-      "quantity": 927728.0,
       "market_value": null,
       "sector": ""
     },
@@ -69,8 +60,17 @@
       "ticker": "AVGO",
       "name": "BROADCOM INC COMMON STOCK",
       "identifier": "AVGO",
-      "pct_of_fund": 0.0133,
+      "pct_of_fund": 0.0135,
       "quantity": 123842.0,
+      "market_value": null,
+      "sector": ""
+    },
+    {
+      "ticker": "700",
+      "name": "TENCENT HOLDINGS LTD COMMON STOCK HKD.00002",
+      "identifier": "700",
+      "pct_of_fund": 0.0125,
+      "quantity": 812628.0,
       "market_value": null,
       "sector": ""
     },
@@ -78,7 +78,7 @@
       "ticker": "333",
       "name": "MIDEA GROUP CO LTD A COMMON STOCK CNY1.0",
       "identifier": "333",
-      "pct_of_fund": 0.0127,
+      "pct_of_fund": 0.0124,
       "quantity": 2666700.0,
       "market_value": null,
       "sector": ""
@@ -87,7 +87,7 @@
       "ticker": "MELI",
       "name": "MERCADOLIBRE INC COMMON STOCK USD.001",
       "identifier": "MELI",
-      "pct_of_fund": 0.0122,
+      "pct_of_fund": 0.012,
       "quantity": 23103.0,
       "market_value": null,
       "sector": ""
@@ -96,7 +96,7 @@
       "ticker": "META",
       "name": "META PLATFORMS INC CLASS A COMMON STOCK USD.000006",
       "identifier": "META",
-      "pct_of_fund": 0.0122,
+      "pct_of_fund": 0.012,
       "quantity": 56698.0,
       "market_value": null,
       "sector": ""
@@ -105,8 +105,8 @@
       "ticker": "BBVA",
       "name": "BANCO BILBAO VIZCAYA ARGENTA COMMON STOCK EUR.49",
       "identifier": "BBVA",
-      "pct_of_fund": 0.012,
-      "quantity": 1432223.0,
+      "pct_of_fund": 0.0115,
+      "quantity": 1427358.0,
       "market_value": null,
       "sector": ""
     },
@@ -114,7 +114,7 @@
       "ticker": "BABA",
       "name": "ALIBABA GROUP HOLDING SP ADR ADR USD.000025",
       "identifier": "BABA",
-      "pct_of_fund": 0.0117,
+      "pct_of_fund": 0.0112,
       "quantity": 380097.0,
       "market_value": null,
       "sector": ""
@@ -123,7 +123,7 @@
       "ticker": "GOOGL",
       "name": "ALPHABET INC CL A COMMON STOCK USD.001",
       "identifier": "GOOGL",
-      "pct_of_fund": 0.0107,
+      "pct_of_fund": 0.0112,
       "quantity": 113192.0,
       "market_value": null,
       "sector": ""
@@ -132,8 +132,17 @@
       "ticker": "MTN",
       "name": "MTN GROUP LTD COMMON STOCK ZAR.0001",
       "identifier": "MTN",
-      "pct_of_fund": 0.0103,
+      "pct_of_fund": 0.01,
       "quantity": 2282743.0,
+      "market_value": null,
+      "sector": ""
+    },
+    {
+      "ticker": "2454",
+      "name": "MEDIATEK INC COMMON STOCK TWD10.0",
+      "identifier": "2454",
+      "pct_of_fund": 0.0097,
+      "quantity": 239000.0,
       "market_value": null,
       "sector": ""
     },
@@ -141,7 +150,7 @@
       "ticker": "GMEXICO B",
       "name": "GRUPO MEXICO SAB DE CV SER B COMMON STOCK",
       "identifier": "GMEXICO B",
-      "pct_of_fund": 0.0097,
+      "pct_of_fund": 0.0093,
       "quantity": 2720869.0,
       "market_value": null,
       "sector": ""
@@ -150,17 +159,8 @@
       "ticker": "ADIB",
       "name": "ABU DHABI ISLAMIC BANK COMMON STOCK AED1.0",
       "identifier": "ADIB",
-      "pct_of_fund": 0.0093,
+      "pct_of_fund": 0.009,
       "quantity": 3987065.0,
-      "market_value": null,
-      "sector": ""
-    },
-    {
-      "ticker": "2454",
-      "name": "MEDIATEK INC COMMON STOCK TWD10.0",
-      "identifier": "2454",
-      "pct_of_fund": 0.0091,
-      "quantity": 237000.0,
       "market_value": null,
       "sector": ""
     },
@@ -168,8 +168,8 @@
       "ticker": "LAURUS",
       "name": "LAURUS LABS LTD COMMON STOCK INR2.0",
       "identifier": "LAURUS",
-      "pct_of_fund": 0.0089,
-      "quantity": 962345.0,
+      "pct_of_fund": 0.009,
+      "quantity": 957770.0,
       "market_value": null,
       "sector": ""
     },
@@ -177,17 +177,8 @@
       "ticker": "FM",
       "name": "FIRST QUANTUM MINERALS LTD COMMON STOCK",
       "identifier": "FM",
-      "pct_of_fund": 0.0084,
-      "quantity": 1282490.0,
-      "market_value": null,
-      "sector": ""
-    },
-    {
-      "ticker": "ASML",
-      "name": "ASML HOLDING NV COMMON STOCK EUR.09",
-      "identifier": "ASML",
       "pct_of_fund": 0.0083,
-      "quantity": 18449.0,
+      "quantity": 1282490.0,
       "market_value": null,
       "sector": ""
     },
@@ -195,17 +186,8 @@
       "ticker": "MA",
       "name": "MASTERCARD INC   A COMMON STOCK USD.0001",
       "identifier": "MA",
-      "pct_of_fund": 0.0083,
+      "pct_of_fund": 0.0081,
       "quantity": 36181.0,
-      "market_value": null,
-      "sector": ""
-    },
-    {
-      "ticker": "AIR",
-      "name": "AIRBUS SE COMMON STOCK EUR1.0",
-      "identifier": "AIR",
-      "pct_of_fund": 0.0082,
-      "quantity": 111501.0,
       "market_value": null,
       "sector": ""
     },
@@ -213,8 +195,17 @@
       "ticker": "ADSEZ",
       "name": "ADANI PORTS AND SPECIAL ECON COMMON STOCK INR2.0",
       "identifier": "ADSEZ",
-      "pct_of_fund": 0.0081,
+      "pct_of_fund": 0.0079,
       "quantity": 1170504.0,
+      "market_value": null,
+      "sector": ""
+    },
+    {
+      "ticker": "AIR",
+      "name": "AIRBUS SE COMMON STOCK EUR1.0",
+      "identifier": "AIR",
+      "pct_of_fund": 0.0079,
+      "quantity": 111501.0,
       "market_value": null,
       "sector": ""
     },
@@ -222,8 +213,17 @@
       "ticker": "LODHA",
       "name": "LODHA DEVELOPERS LTD COMMON STOCK INR10.0",
       "identifier": "LODHA",
-      "pct_of_fund": 0.0078,
+      "pct_of_fund": 0.0079,
       "quantity": 1679929.0,
+      "market_value": null,
+      "sector": ""
+    },
+    {
+      "ticker": "ASML",
+      "name": "ASML HOLDING NV COMMON STOCK EUR.09",
+      "identifier": "ASML",
+      "pct_of_fund": 0.0076,
+      "quantity": 17048.0,
       "market_value": null,
       "sector": ""
     },
@@ -231,7 +231,7 @@
       "ticker": "VALE",
       "name": "VALE SA SP ADR ADR",
       "identifier": "VALE",
-      "pct_of_fund": 0.0077,
+      "pct_of_fund": 0.0075,
       "quantity": 2175525.0,
       "market_value": null,
       "sector": ""
@@ -240,7 +240,7 @@
       "ticker": "CPI",
       "name": "CAPITEC LIMITED COMMON STOCK ZAR.01",
       "identifier": "CPI",
-      "pct_of_fund": 0.0075,
+      "pct_of_fund": 0.0072,
       "quantity": 80599.0,
       "market_value": null,
       "sector": ""
@@ -249,7 +249,7 @@
       "ticker": "A086790",
       "name": "HANA FINANCIAL GROUP COMMON STOCK KRW5000.0",
       "identifier": "A086790",
-      "pct_of_fund": 0.0073,
+      "pct_of_fund": 0.0072,
       "quantity": 239798.0,
       "market_value": null,
       "sector": ""
@@ -258,8 +258,8 @@
       "ticker": "6501",
       "name": "HITACHI LTD COMMON STOCK",
       "identifier": "6501",
-      "pct_of_fund": 0.0073,
-      "quantity": 656300.0,
+      "pct_of_fund": 0.0071,
+      "quantity": 609000.0,
       "market_value": null,
       "sector": ""
     },
@@ -267,17 +267,8 @@
       "ticker": "RR.",
       "name": "ROLLS ROYCE HOLDINGS PLC COMMON STOCK GBP.2",
       "identifier": "RR.",
-      "pct_of_fund": 0.0073,
-      "quantity": 1239923.0,
-      "market_value": null,
-      "sector": ""
-    },
-    {
-      "ticker": "300750",
-      "name": "CONTEMPORARY AMPEREX TECHN A COMMON STOCK CNY1.0",
-      "identifier": "300750",
       "pct_of_fund": 0.0071,
-      "quantity": 635000.0,
+      "quantity": 1223567.0,
       "market_value": null,
       "sector": ""
     },
@@ -291,11 +282,29 @@
       "sector": ""
     },
     {
+      "ticker": "300750",
+      "name": "CONTEMPORARY AMPEREX TECHN A COMMON STOCK CNY1.0",
+      "identifier": "300750",
+      "pct_of_fund": 0.007,
+      "quantity": 635000.0,
+      "market_value": null,
+      "sector": ""
+    },
+    {
+      "ticker": "A032830",
+      "name": "SAMSUNG LIFE INSURANCE CO LT COMMON STOCK KRW500.0",
+      "identifier": "A032830",
+      "pct_of_fund": 0.0062,
+      "quantity": 93798.0,
+      "market_value": null,
+      "sector": ""
+    },
+    {
       "ticker": "STAN",
       "name": "STANDARD CHARTERED PLC COMMON STOCK USD.5",
       "identifier": "STAN",
-      "pct_of_fund": 0.0065,
-      "quantity": 737824.0,
+      "pct_of_fund": 0.0062,
+      "quantity": 728043.0,
       "market_value": null,
       "sector": ""
     },
@@ -303,7 +312,7 @@
       "ticker": "NVDA",
       "name": "NVIDIA CORP COMMON STOCK USD.001",
       "identifier": "NVDA",
-      "pct_of_fund": 0.0062,
+      "pct_of_fund": 0.0061,
       "quantity": 119643.0,
       "market_value": null,
       "sector": ""
@@ -318,29 +327,29 @@
       "sector": ""
     },
     {
-      "ticker": "NU",
-      "name": "NU HOLDINGS LTD/CAYMAN ISL A COMMON STOCK USD.000006667",
-      "identifier": "NU",
-      "pct_of_fund": 0.0059,
-      "quantity": 1333359.0,
-      "market_value": null,
-      "sector": ""
-    },
-    {
       "ticker": "ADCB",
       "name": "ABU DHABI COMMERCIAL BANK COMMON STOCK AED1.0",
       "identifier": "ADCB",
-      "pct_of_fund": 0.0057,
+      "pct_of_fund": 0.0058,
       "quantity": 3306594.0,
       "market_value": null,
       "sector": ""
     },
     {
-      "ticker": "A032830",
-      "name": "SAMSUNG LIFE INSURANCE CO LT COMMON STOCK KRW500.0",
-      "identifier": "A032830",
-      "pct_of_fund": 0.0057,
-      "quantity": 93798.0,
+      "ticker": "NU",
+      "name": "NU HOLDINGS LTD/CAYMAN ISL A COMMON STOCK USD.000006667",
+      "identifier": "NU",
+      "pct_of_fund": 0.0058,
+      "quantity": 1333359.0,
+      "market_value": null,
+      "sector": ""
+    },
+    {
+      "ticker": "ICICIBC",
+      "name": "ICICI BANK LTD COMMON STOCK INR2.0",
+      "identifier": "ICICIBC",
+      "pct_of_fund": 0.0055,
+      "quantity": 898730.0,
       "market_value": null,
       "sector": ""
     },
@@ -348,7 +357,7 @@
       "ticker": "LLY",
       "name": "ELI LILLY + CO COMMON STOCK",
       "identifier": "LLY",
-      "pct_of_fund": 0.0056,
+      "pct_of_fund": 0.0054,
       "quantity": 11613.0,
       "market_value": null,
       "sector": ""
@@ -357,7 +366,7 @@
       "ticker": "CPA",
       "name": "COPA HOLDINGS SA CLASS A COMMON STOCK",
       "identifier": "CPA",
-      "pct_of_fund": 0.0054,
+      "pct_of_fund": 0.0053,
       "quantity": 103673.0,
       "market_value": null,
       "sector": ""
@@ -366,8 +375,17 @@
       "ticker": "AC *",
       "name": "ARCA CONTINENTAL SAB DE CV COMMON STOCK",
       "identifier": "AC *",
-      "pct_of_fund": 0.0053,
+      "pct_of_fund": 0.0052,
       "quantity": 1247657.0,
+      "market_value": null,
+      "sector": ""
+    },
+    {
+      "ticker": "BAF",
+      "name": "BAJAJ FINANCE LTD COMMON STOCK INR1.0",
+      "identifier": "BAF",
+      "pct_of_fund": 0.0052,
+      "quantity": 1292324.0,
       "market_value": null,
       "sector": ""
     },
@@ -375,7 +393,7 @@
       "ticker": "B",
       "name": "BARRICK MINING CORP COMMON STOCK",
       "identifier": "B",
-      "pct_of_fund": 0.0053,
+      "pct_of_fund": 0.0051,
       "quantity": 427727.0,
       "market_value": null,
       "sector": ""
@@ -384,26 +402,17 @@
       "ticker": "ICT",
       "name": "INTL CONTAINER TERM SVCS INC COMMON STOCK PHP1.0",
       "identifier": "ICT",
-      "pct_of_fund": 0.0052,
+      "pct_of_fund": 0.0051,
       "quantity": 1178410.0,
       "market_value": null,
       "sector": ""
     },
     {
-      "ticker": "PBR",
-      "name": "PETROLEO BRASILEIRO SPON ADR ADR",
-      "identifier": "PBR",
-      "pct_of_fund": 0.0051,
-      "quantity": 879859.0,
-      "market_value": null,
-      "sector": ""
-    },
-    {
-      "ticker": "AZN",
-      "name": "ASTRAZENECA PLC COMMON STOCK USD.25",
-      "identifier": "AZN",
+      "ticker": "GOOG",
+      "name": "ALPHABET INC CL C COMMON STOCK USD.001",
+      "identifier": "GOOG",
       "pct_of_fund": 0.005,
-      "quantity": 80111.0,
+      "quantity": 51499.0,
       "market_value": null,
       "sector": ""
     },
@@ -417,11 +426,29 @@
       "sector": ""
     },
     {
-      "ticker": "BAF",
-      "name": "BAJAJ FINANCE LTD COMMON STOCK INR1.0",
-      "identifier": "BAF",
+      "ticker": "GULF/F",
+      "name": "GULF DEVELOPMENT PCL FOREIGN FOREIGN SH. A",
+      "identifier": "GULF/F",
       "pct_of_fund": 0.005,
-      "quantity": 1264782.0,
+      "quantity": 8365504.0,
+      "market_value": null,
+      "sector": ""
+    },
+    {
+      "ticker": "AZN",
+      "name": "ASTRAZENECA PLC COMMON STOCK USD.25",
+      "identifier": "AZN",
+      "pct_of_fund": 0.0049,
+      "quantity": 80111.0,
+      "market_value": null,
+      "sector": ""
+    },
+    {
+      "ticker": "PBR",
+      "name": "PETROLEO BRASILEIRO SPON ADR ADR",
+      "identifier": "PBR",
+      "pct_of_fund": 0.0049,
+      "quantity": 879859.0,
       "market_value": null,
       "sector": ""
     },
@@ -429,44 +456,8 @@
       "ticker": "2328",
       "name": "PICC PROPERTY + CASUALTY H COMMON STOCK CNY1.0",
       "identifier": "2328",
-      "pct_of_fund": 0.005,
-      "quantity": 6754000.0,
-      "market_value": null,
-      "sector": ""
-    },
-    {
-      "ticker": "UCG",
-      "name": "UNICREDIT SPA COMMON STOCK",
-      "identifier": "UCG",
-      "pct_of_fund": 0.005,
-      "quantity": 174529.0,
-      "market_value": null,
-      "sector": ""
-    },
-    {
-      "ticker": "GULF/F",
-      "name": "GULF DEVELOPMENT PCL FOREIGN FOREIGN SH. A",
-      "identifier": "GULF/F",
       "pct_of_fund": 0.0049,
-      "quantity": 8365504.0,
-      "market_value": null,
-      "sector": ""
-    },
-    {
-      "ticker": "GOOG",
-      "name": "ALPHABET INC CL C COMMON STOCK USD.001",
-      "identifier": "GOOG",
-      "pct_of_fund": 0.0048,
-      "quantity": 51499.0,
-      "market_value": null,
-      "sector": ""
-    },
-    {
-      "ticker": "A105560",
-      "name": "KB FINANCIAL GROUP INC COMMON STOCK KRW5000.0",
-      "identifier": "A105560",
-      "pct_of_fund": 0.0047,
-      "quantity": 126088.0,
+      "quantity": 6624000.0,
       "market_value": null,
       "sector": ""
     },
@@ -474,17 +465,17 @@
       "ticker": "669",
       "name": "TECHTRONIC INDUSTRIES CO LTD COMMON STOCK",
       "identifier": "669",
-      "pct_of_fund": 0.0047,
+      "pct_of_fund": 0.0049,
       "quantity": 795200.0,
       "market_value": null,
       "sector": ""
     },
     {
-      "ticker": "RAIL3",
-      "name": "RUMO SA COMMON STOCK",
-      "identifier": "RAIL3",
-      "pct_of_fund": 0.0045,
-      "quantity": 4068017.0,
+      "ticker": "UCG",
+      "name": "UNICREDIT SPA COMMON STOCK",
+      "identifier": "UCG",
+      "pct_of_fund": 0.0049,
+      "quantity": 174529.0,
       "market_value": null,
       "sector": ""
     },
@@ -492,17 +483,17 @@
       "ticker": "APAT",
       "name": "APL APOLLO TUBES LTD COMMON STOCK INR2.0",
       "identifier": "APAT",
-      "pct_of_fund": 0.0044,
+      "pct_of_fund": 0.0046,
       "quantity": 786258.0,
       "market_value": null,
       "sector": ""
     },
     {
-      "ticker": "AAPL",
-      "name": "APPLE INC COMMON STOCK USD.00001",
-      "identifier": "AAPL",
-      "pct_of_fund": 0.0044,
-      "quantity": 35479.0,
+      "ticker": "A105560",
+      "name": "KB FINANCIAL GROUP INC COMMON STOCK KRW5000.0",
+      "identifier": "A105560",
+      "pct_of_fund": 0.0046,
+      "quantity": 126088.0,
       "market_value": null,
       "sector": ""
     },
@@ -510,17 +501,35 @@
       "ticker": "EMIRATESNBD",
       "name": "EMIRATES NBD PJSC COMMON STOCK AED1.0",
       "identifier": "EMIRATESNBD",
-      "pct_of_fund": 0.0043,
+      "pct_of_fund": 0.0045,
       "quantity": 1304275.0,
       "market_value": null,
       "sector": ""
     },
     {
-      "ticker": "9999",
-      "name": "NETEASE INC COMMON STOCK USD.0001",
-      "identifier": "9999",
+      "ticker": "RAIL3",
+      "name": "RUMO SA COMMON STOCK",
+      "identifier": "RAIL3",
+      "pct_of_fund": 0.0044,
+      "quantity": 4068017.0,
+      "market_value": null,
+      "sector": ""
+    },
+    {
+      "ticker": "NET",
+      "name": "CLOUDFLARE INC   CLASS A COMMON STOCK USD.001",
+      "identifier": "NET",
       "pct_of_fund": 0.0043,
-      "quantity": 579100.0,
+      "quantity": 38309.0,
+      "market_value": null,
+      "sector": ""
+    },
+    {
+      "ticker": "AAPL",
+      "name": "APPLE INC COMMON STOCK USD.00001",
+      "identifier": "AAPL",
+      "pct_of_fund": 0.0042,
+      "quantity": 35479.0,
       "market_value": null,
       "sector": ""
     },
@@ -528,7 +537,7 @@
       "ticker": "PPC",
       "name": "PUBLIC POWER CORP COMMON STOCK EUR2.48",
       "identifier": "PPC",
-      "pct_of_fund": 0.0043,
+      "pct_of_fund": 0.0042,
       "quantity": 522460.0,
       "market_value": null,
       "sector": ""
@@ -537,8 +546,26 @@
       "ticker": "SBSP3",
       "name": "CIA SANEAMENTO BASICO DE SP COMMON STOCK",
       "identifier": "SBSP3",
-      "pct_of_fund": 0.0042,
+      "pct_of_fund": 0.0041,
       "quantity": 2258864.0,
+      "market_value": null,
+      "sector": ""
+    },
+    {
+      "ticker": "9999",
+      "name": "NETEASE INC COMMON STOCK USD.0001",
+      "identifier": "9999",
+      "pct_of_fund": 0.0041,
+      "quantity": 579100.0,
+      "market_value": null,
+      "sector": ""
+    },
+    {
+      "ticker": "PWGR",
+      "name": "POWER GRID CORP OF INDIA LTD COMMON STOCK INR10.0",
+      "identifier": "PWGR",
+      "pct_of_fund": 0.0041,
+      "quantity": 4030924.0,
       "market_value": null,
       "sector": ""
     },
@@ -546,17 +573,8 @@
       "ticker": "7453",
       "name": "RYOHIN KEIKAKU CO LTD COMMON STOCK",
       "identifier": "7453",
-      "pct_of_fund": 0.0042,
-      "quantity": 388300.0,
-      "market_value": null,
-      "sector": ""
-    },
-    {
-      "ticker": "MAXHEALT",
-      "name": "MAX HEALTHCARE INSTITUTE LTD COMMON STOCK INR10.0",
-      "identifier": "MAXHEALT",
       "pct_of_fund": 0.0041,
-      "quantity": 1026673.0,
+      "quantity": 388300.0,
       "market_value": null,
       "sector": ""
     },
@@ -570,38 +588,11 @@
       "sector": ""
     },
     {
-      "ticker": "HTHT",
-      "name": "H WORLD GROUP LTD ADR ADR",
-      "identifier": "HTHT",
-      "pct_of_fund": 0.004,
-      "quantity": 219965.0,
-      "market_value": null,
-      "sector": ""
-    },
-    {
-      "ticker": "PWGR",
-      "name": "POWER GRID CORP OF INDIA LTD COMMON STOCK INR10.0",
-      "identifier": "PWGR",
-      "pct_of_fund": 0.004,
-      "quantity": 4030924.0,
-      "market_value": null,
-      "sector": ""
-    },
-    {
-      "ticker": "NET",
-      "name": "CLOUDFLARE INC   CLASS A COMMON STOCK USD.001",
-      "identifier": "NET",
+      "ticker": "KLAC",
+      "name": "KLA CORP COMMON STOCK USD.001",
+      "identifier": "KLAC",
       "pct_of_fund": 0.0039,
-      "quantity": 38309.0,
-      "market_value": null,
-      "sector": ""
-    },
-    {
-      "ticker": "NTES",
-      "name": "NETEASE INC ADR ADR USD.0001",
-      "identifier": "NTES",
-      "pct_of_fund": 0.0039,
-      "quantity": 105157.0,
+      "quantity": 79277.0,
       "market_value": null,
       "sector": ""
     },
@@ -615,20 +606,38 @@
       "sector": ""
     },
     {
+      "ticker": "HTHT",
+      "name": "H WORLD GROUP LTD ADR ADR",
+      "identifier": "HTHT",
+      "pct_of_fund": 0.0038,
+      "quantity": 219965.0,
+      "market_value": null,
+      "sector": ""
+    },
+    {
       "ticker": "603259",
       "name": "WUXI APPTEC CO LTD A COMMON STOCK CNY1.0",
       "identifier": "603259",
-      "pct_of_fund": 0.0039,
+      "pct_of_fund": 0.0038,
       "quantity": 495300.0,
       "market_value": null,
       "sector": ""
     },
     {
-      "ticker": "KLAC",
-      "name": "KLA CORP COMMON STOCK USD.001",
-      "identifier": "KLAC",
-      "pct_of_fund": 0.0038,
-      "quantity": 79277.0,
+      "ticker": "2914",
+      "name": "JAPAN TOBACCO INC COMMON STOCK",
+      "identifier": "2914",
+      "pct_of_fund": 0.0037,
+      "quantity": 295600.0,
+      "market_value": null,
+      "sector": ""
+    },
+    {
+      "ticker": "NTES",
+      "name": "NETEASE INC ADR ADR USD.0001",
+      "identifier": "NTES",
+      "pct_of_fund": 0.0037,
+      "quantity": 105157.0,
       "market_value": null,
       "sector": ""
     },
@@ -636,7 +645,7 @@
       "ticker": "OTP",
       "name": "OTP BANK PLC COMMON STOCK HUF100.0",
       "identifier": "OTP",
-      "pct_of_fund": 0.0038,
+      "pct_of_fund": 0.0037,
       "quantity": 95120.0,
       "market_value": null,
       "sector": ""
@@ -645,17 +654,8 @@
       "ticker": "BA.",
       "name": "BAE SYSTEMS PLC COMMON STOCK GBP.025",
       "identifier": "BA.",
-      "pct_of_fund": 0.0037,
+      "pct_of_fund": 0.0036,
       "quantity": 427376.0,
-      "market_value": null,
-      "sector": ""
-    },
-    {
-      "ticker": "992",
-      "name": "LENOVO GROUP LTD COMMON STOCK",
-      "identifier": "992",
-      "pct_of_fund": 0.0037,
-      "quantity": 4664000.0,
       "market_value": null,
       "sector": ""
     },
@@ -669,11 +669,11 @@
       "sector": ""
     },
     {
-      "ticker": "A033780",
-      "name": "KT+G CORP COMMON STOCK KRW5000.0",
-      "identifier": "A033780",
+      "ticker": "STX",
+      "name": "SEAGATE TECHNOLOGY HOLDINGS COMMON STOCK USD.00001",
+      "identifier": "STX",
       "pct_of_fund": 0.0036,
-      "quantity": 79575.0,
+      "quantity": 18806.0,
       "market_value": null,
       "sector": ""
     },
@@ -682,16 +682,7 @@
       "name": "WUXI APPTEC CO LTD H COMMON STOCK CNY1.0",
       "identifier": "2359",
       "pct_of_fund": 0.0036,
-      "quantity": 418300.0,
-      "market_value": null,
-      "sector": ""
-    },
-    {
-      "ticker": "TBBB",
-      "name": "BBB FOODS INC CLASS A COMMON STOCK",
-      "identifier": "TBBB",
-      "pct_of_fund": 0.0035,
-      "quantity": 150440.0,
+      "quantity": 423100.0,
       "market_value": null,
       "sector": ""
     },
@@ -705,11 +696,20 @@
       "sector": ""
     },
     {
-      "ticker": "1299",
-      "name": "AIA GROUP LTD COMMON STOCK",
-      "identifier": "1299",
+      "ticker": "A033780",
+      "name": "KT+G CORP COMMON STOCK KRW5000.0",
+      "identifier": "A033780",
+      "pct_of_fund": 0.0035,
+      "quantity": 79575.0,
+      "market_value": null,
+      "sector": ""
+    },
+    {
+      "ticker": "TBBB",
+      "name": "BBB FOODS INC CLASS A COMMON STOCK",
+      "identifier": "TBBB",
       "pct_of_fund": 0.0034,
-      "quantity": 1034600.0,
+      "quantity": 150440.0,
       "market_value": null,
       "sector": ""
     },
@@ -723,6 +723,15 @@
       "sector": ""
     },
     {
+      "ticker": "992",
+      "name": "LENOVO GROUP LTD COMMON STOCK",
+      "identifier": "992",
+      "pct_of_fund": 0.0034,
+      "quantity": 4116000.0,
+      "market_value": null,
+      "sector": ""
+    },
+    {
       "ticker": "ADE",
       "name": "ADANI ENTERPRISES LTD COMMON STOCK INR1.0",
       "identifier": "ADE",
@@ -732,10 +741,28 @@
       "sector": ""
     },
     {
+      "ticker": "1299",
+      "name": "AIA GROUP LTD COMMON STOCK",
+      "identifier": "1299",
+      "pct_of_fund": 0.0033,
+      "quantity": 1020800.0,
+      "market_value": null,
+      "sector": ""
+    },
+    {
+      "ticker": "2353",
+      "name": "YANTAI JEREH OILFIELD A COMMON STOCK CNY1.0",
+      "identifier": "2353",
+      "pct_of_fund": 0.0033,
+      "quantity": 838400.0,
+      "market_value": null,
+      "sector": ""
+    },
+    {
       "ticker": "BPAC11",
       "name": "BANCO BTG PACTUAL SA UNIT UNIT",
       "identifier": "BPAC11",
-      "pct_of_fund": 0.0033,
+      "pct_of_fund": 0.0032,
       "quantity": 876514.0,
       "market_value": null,
       "sector": ""
@@ -744,35 +771,8 @@
       "ticker": "EUROB",
       "name": "EUROBANK SA COMMON STOCK EUR.22",
       "identifier": "EUROB",
-      "pct_of_fund": 0.0033,
-      "quantity": 1876721.0,
-      "market_value": null,
-      "sector": ""
-    },
-    {
-      "ticker": "NESN",
-      "name": "NESTLE SA REG COMMON STOCK CHF.1",
-      "identifier": "NESN",
-      "pct_of_fund": 0.0033,
-      "quantity": 90939.0,
-      "market_value": null,
-      "sector": ""
-    },
-    {
-      "ticker": "STX",
-      "name": "SEAGATE TECHNOLOGY HOLDINGS COMMON STOCK USD.00001",
-      "identifier": "STX",
-      "pct_of_fund": 0.0033,
-      "quantity": 18806.0,
-      "market_value": null,
-      "sector": ""
-    },
-    {
-      "ticker": "SAN",
-      "name": "BANCO SANTANDER SA COMMON STOCK EUR.5",
-      "identifier": "SAN",
       "pct_of_fund": 0.0032,
-      "quantity": 778563.0,
+      "quantity": 1876721.0,
       "market_value": null,
       "sector": ""
     },
@@ -786,6 +786,15 @@
       "sector": ""
     },
     {
+      "ticker": "A012450",
+      "name": "HANWHA AEROSPACE CO LTD COMMON STOCK KRW5000.0",
+      "identifier": "A012450",
+      "pct_of_fund": 0.0032,
+      "quantity": 18486.0,
+      "market_value": null,
+      "sector": ""
+    },
+    {
       "ticker": "ITUB",
       "name": "ITAU UNIBANCO H SPON PRF ADR ADR",
       "identifier": "ITUB",
@@ -795,11 +804,11 @@
       "sector": ""
     },
     {
-      "ticker": "SCCO",
-      "name": "SOUTHERN COPPER CORP COMMON STOCK USD.01",
-      "identifier": "SCCO",
-      "pct_of_fund": 0.0032,
-      "quantity": 63687.0,
+      "ticker": "SAN",
+      "name": "BANCO SANTANDER SA COMMON STOCK EUR.5",
+      "identifier": "SAN",
+      "pct_of_fund": 0.0031,
+      "quantity": 778563.0,
       "market_value": null,
       "sector": ""
     },
@@ -822,29 +831,47 @@
       "sector": ""
     },
     {
-      "ticker": "A012450",
-      "name": "HANWHA AEROSPACE CO LTD COMMON STOCK KRW5000.0",
-      "identifier": "A012450",
+      "ticker": "285A",
+      "name": "KIOXIA HOLDINGS CORP COMMON STOCK",
+      "identifier": "285A",
       "pct_of_fund": 0.0031,
-      "quantity": 18486.0,
+      "quantity": 157300.0,
       "market_value": null,
       "sector": ""
     },
     {
-      "ticker": "2914",
-      "name": "JAPAN TOBACCO INC COMMON STOCK",
-      "identifier": "2914",
+      "ticker": "MAXHEALT",
+      "name": "MAX HEALTHCARE INSTITUTE LTD COMMON STOCK INR10.0",
+      "identifier": "MAXHEALT",
       "pct_of_fund": 0.0031,
-      "quantity": 253400.0,
+      "quantity": 810029.0,
       "market_value": null,
       "sector": ""
     },
     {
-      "ticker": "GCASH",
-      "name": "MYNT INC COMMON STOCK",
-      "identifier": "GCASH",
+      "ticker": "MCX",
+      "name": "MULTI COMMODITY EXCH INDIA COMMON STOCK INR2.0",
+      "identifier": "MCX",
       "pct_of_fund": 0.0031,
-      "quantity": 80338200.0,
+      "quantity": 209905.0,
+      "market_value": null,
+      "sector": ""
+    },
+    {
+      "ticker": "NESN",
+      "name": "NESTLE SA REG COMMON STOCK CHF.1",
+      "identifier": "NESN",
+      "pct_of_fund": 0.0031,
+      "quantity": 90939.0,
+      "market_value": null,
+      "sector": ""
+    },
+    {
+      "ticker": "SCCO",
+      "name": "SOUTHERN COPPER CORP COMMON STOCK USD.01",
+      "identifier": "SCCO",
+      "pct_of_fund": 0.0031,
+      "quantity": 63687.0,
       "market_value": null,
       "sector": ""
     },
@@ -858,47 +885,11 @@
       "sector": ""
     },
     {
-      "ticker": "2353",
-      "name": "YANTAI JEREH OILFIELD A COMMON STOCK CNY1.0",
-      "identifier": "2353",
-      "pct_of_fund": 0.0031,
-      "quantity": 835600.0,
-      "market_value": null,
-      "sector": ""
-    },
-    {
-      "ticker": "MCX",
-      "name": "MULTI COMMODITY EXCH INDIA COMMON STOCK INR2.0",
-      "identifier": "MCX",
+      "ticker": "GCASH",
+      "name": "MYNT INC COMMON STOCK",
+      "identifier": "GCASH",
       "pct_of_fund": 0.003,
-      "quantity": 209905.0,
-      "market_value": null,
-      "sector": ""
-    },
-    {
-      "ticker": "ADANIGR",
-      "name": "ADANI GREEN ENERGY LTD COMMON STOCK INR10.0",
-      "identifier": "ADANIGR",
-      "pct_of_fund": 0.0029,
-      "quantity": 587355.0,
-      "market_value": null,
-      "sector": ""
-    },
-    {
-      "ticker": "ASELS",
-      "name": "ASELSAN ELEKTRONIK SANAYI COMMON STOCK TRY1.0",
-      "identifier": "ASELS",
-      "pct_of_fund": 0.0029,
-      "quantity": 1271660.0,
-      "market_value": null,
-      "sector": ""
-    },
-    {
-      "ticker": "285A",
-      "name": "KIOXIA HOLDINGS CORP COMMON STOCK",
-      "identifier": "285A",
-      "pct_of_fund": 0.0029,
-      "quantity": 157300.0,
+      "quantity": 80338200.0,
       "market_value": null,
       "sector": ""
     },
@@ -912,20 +903,38 @@
       "sector": ""
     },
     {
+      "ticker": "ASELS",
+      "name": "ASELSAN ELEKTRONIK SANAYI COMMON STOCK TRY1.0",
+      "identifier": "ASELS",
+      "pct_of_fund": 0.0028,
+      "quantity": 1271660.0,
+      "market_value": null,
+      "sector": ""
+    },
+    {
+      "ticker": "2383",
+      "name": "ELITE MATERIAL CO LTD COMMON STOCK TWD10.0",
+      "identifier": "2383",
+      "pct_of_fund": 0.0028,
+      "quantity": 70000.0,
+      "market_value": null,
+      "sector": ""
+    },
+    {
       "ticker": "VAL",
       "name": "VALTERRA PLATINUM LIMITED COMMON STOCK ZAR.1",
       "identifier": "VAL",
-      "pct_of_fund": 0.0029,
+      "pct_of_fund": 0.0028,
       "quantity": 125240.0,
       "market_value": null,
       "sector": ""
     },
     {
-      "ticker": "GLEN",
-      "name": "GLENCORE PLC COMMON STOCK USD.01",
-      "identifier": "GLEN",
-      "pct_of_fund": 0.0028,
-      "quantity": 1333803.0,
+      "ticker": "ADANIGR",
+      "name": "ADANI GREEN ENERGY LTD COMMON STOCK INR10.0",
+      "identifier": "ADANIGR",
+      "pct_of_fund": 0.0027,
+      "quantity": 587355.0,
       "market_value": null,
       "sector": ""
     },
@@ -948,6 +957,15 @@
       "sector": ""
     },
     {
+      "ticker": "GLEN",
+      "name": "GLENCORE PLC COMMON STOCK USD.01",
+      "identifier": "GLEN",
+      "pct_of_fund": 0.0027,
+      "quantity": 1314574.0,
+      "market_value": null,
+      "sector": ""
+    },
+    {
       "ticker": "1801",
       "name": "INNOVENT BIOLOGICS INC COMMON STOCK USD.00001",
       "identifier": "1801",
@@ -966,38 +984,11 @@
       "sector": ""
     },
     {
-      "ticker": "RENT3",
-      "name": "LOCALIZA RENT A CAR COMMON STOCK",
-      "identifier": "RENT3",
-      "pct_of_fund": 0.0027,
-      "quantity": 1247879.0,
-      "market_value": null,
-      "sector": ""
-    },
-    {
-      "ticker": "2313",
-      "name": "SHENZHOU INTERNATIONAL GROUP COMMON STOCK HKD.1",
-      "identifier": "2313",
-      "pct_of_fund": 0.0027,
-      "quantity": 1453500.0,
-      "market_value": null,
-      "sector": ""
-    },
-    {
       "ticker": "TMO",
       "name": "THERMO FISHER SCIENTIFIC INC COMMON STOCK USD1.0",
       "identifier": "TMO",
       "pct_of_fund": 0.0027,
       "quantity": 11536.0,
-      "market_value": null,
-      "sector": ""
-    },
-    {
-      "ticker": "AGCO",
-      "name": "AGCO CORP COMMON STOCK USD.01",
-      "identifier": "AGCO",
-      "pct_of_fund": 0.0026,
-      "quantity": 69187.0,
       "market_value": null,
       "sector": ""
     },
@@ -1020,20 +1011,20 @@
       "sector": ""
     },
     {
-      "ticker": "2383",
-      "name": "ELITE MATERIAL CO LTD COMMON STOCK TWD10.0",
-      "identifier": "2383",
+      "ticker": "RENT3",
+      "name": "LOCALIZA RENT A CAR COMMON STOCK",
+      "identifier": "RENT3",
       "pct_of_fund": 0.0026,
-      "quantity": 70000.0,
+      "quantity": 1247879.0,
       "market_value": null,
       "sector": ""
     },
     {
-      "ticker": "ICICIBC",
-      "name": "ICICI BANK LTD COMMON STOCK INR2.0",
-      "identifier": "ICICIBC",
+      "ticker": "2313",
+      "name": "SHENZHOU INTERNATIONAL GROUP COMMON STOCK HKD.1",
+      "identifier": "2313",
       "pct_of_fund": 0.0026,
-      "quantity": 434260.0,
+      "quantity": 1453500.0,
       "market_value": null,
       "sector": ""
     },
@@ -1047,20 +1038,11 @@
       "sector": ""
     },
     {
-      "ticker": "ADNOCDRILL",
-      "name": "ADNOC DRILLING CO PJSC COMMON STOCK",
-      "identifier": "ADNOCDRILL",
+      "ticker": "AGCO",
+      "name": "AGCO CORP COMMON STOCK USD.01",
+      "identifier": "AGCO",
       "pct_of_fund": 0.0025,
-      "quantity": 4580720.0,
-      "market_value": null,
-      "sector": ""
-    },
-    {
-      "ticker": "ALGN",
-      "name": "ALIGN TECHNOLOGY INC COMMON STOCK USD.0001",
-      "identifier": "ALGN",
-      "pct_of_fund": 0.0025,
-      "quantity": 43890.0,
+      "quantity": 69187.0,
       "market_value": null,
       "sector": ""
     },
@@ -1074,11 +1056,20 @@
       "sector": ""
     },
     {
-      "ticker": "PKO",
-      "name": "PKO BANK POLSKI SA COMMON STOCK PLN1.0",
-      "identifier": "PKO",
-      "pct_of_fund": 0.0025,
-      "quantity": 266784.0,
+      "ticker": "ADNOCDRILL",
+      "name": "ADNOC DRILLING CO PJSC COMMON STOCK",
+      "identifier": "ADNOCDRILL",
+      "pct_of_fund": 0.0024,
+      "quantity": 4580720.0,
+      "market_value": null,
+      "sector": ""
+    },
+    {
+      "ticker": "ALGN",
+      "name": "ALIGN TECHNOLOGY INC COMMON STOCK USD.0001",
+      "identifier": "ALGN",
+      "pct_of_fund": 0.0024,
+      "quantity": 43890.0,
       "market_value": null,
       "sector": ""
     },
@@ -1092,20 +1083,11 @@
       "sector": ""
     },
     {
-      "ticker": "JBSS32",
-      "name": "JBS NV BDR",
-      "identifier": "JBSS32",
+      "ticker": "PKO",
+      "name": "PKO BANK POLSKI SA COMMON STOCK PLN1.0",
+      "identifier": "PKO",
       "pct_of_fund": 0.0024,
-      "quantity": 564526.0,
-      "market_value": null,
-      "sector": ""
-    },
-    {
-      "ticker": "KT",
-      "name": "KT CORP SP ADR ADR",
-      "identifier": "KT",
-      "pct_of_fund": 0.0024,
-      "quantity": 417726.0,
+      "quantity": 266784.0,
       "market_value": null,
       "sector": ""
     },
@@ -1119,29 +1101,20 @@
       "sector": ""
     },
     {
-      "ticker": "FSR",
-      "name": "FIRSTRAND LTD COMMON STOCK ZAR.01",
-      "identifier": "FSR",
+      "ticker": "JBSS32",
+      "name": "JBS NV BDR",
+      "identifier": "JBSS32",
       "pct_of_fund": 0.0023,
-      "quantity": 1274713.0,
+      "quantity": 564526.0,
       "market_value": null,
       "sector": ""
     },
     {
-      "ticker": "A443060",
-      "name": "HD HYUNDAI MARINE SOLUTION C COMMON STOCK KRW500.0",
-      "identifier": "A443060",
+      "ticker": "KT",
+      "name": "KT CORP SP ADR ADR",
+      "identifier": "KT",
       "pct_of_fund": 0.0023,
-      "quantity": 46264.0,
-      "market_value": null,
-      "sector": ""
-    },
-    {
-      "ticker": "HSBA",
-      "name": "HSBC HOLDINGS PLC COMMON STOCK USD.5",
-      "identifier": "HSBA",
-      "pct_of_fund": 0.0023,
-      "quantity": 396504.0,
+      "quantity": 417726.0,
       "market_value": null,
       "sector": ""
     },
@@ -1155,20 +1128,29 @@
       "sector": ""
     },
     {
-      "ticker": "KO",
-      "name": "COCA COLA CO/THE COMMON STOCK USD.25",
-      "identifier": "KO",
+      "ticker": "FSR",
+      "name": "FIRSTRAND LTD COMMON STOCK ZAR.01",
+      "identifier": "FSR",
       "pct_of_fund": 0.0022,
-      "quantity": 66899.0,
+      "quantity": 1274713.0,
       "market_value": null,
       "sector": ""
     },
     {
-      "ticker": "6367",
-      "name": "DAIKIN INDUSTRIES LTD COMMON STOCK",
-      "identifier": "6367",
+      "ticker": "A443060",
+      "name": "HD HYUNDAI MARINE SOLUTION C COMMON STOCK KRW500.0",
+      "identifier": "A443060",
       "pct_of_fund": 0.0022,
-      "quantity": 42500.0,
+      "quantity": 46264.0,
+      "market_value": null,
+      "sector": ""
+    },
+    {
+      "ticker": "HSBA",
+      "name": "HSBC HOLDINGS PLC COMMON STOCK USD.5",
+      "identifier": "HSBA",
+      "pct_of_fund": 0.0022,
+      "quantity": 396504.0,
       "market_value": null,
       "sector": ""
     },
@@ -1200,6 +1182,15 @@
       "sector": ""
     },
     {
+      "ticker": "1339",
+      "name": "PEOPLE S INSURANCE CO GROU H COMMON STOCK CNY1.0",
+      "identifier": "1339",
+      "pct_of_fund": 0.0022,
+      "quantity": 9633000.0,
+      "market_value": null,
+      "sector": ""
+    },
+    {
       "ticker": "300308",
       "name": "ZHONGJI INNOLIGHT CO LTD A COMMON STOCK CNY1.0",
       "identifier": "300308",
@@ -1227,6 +1218,24 @@
       "sector": ""
     },
     {
+      "ticker": "KO",
+      "name": "COCA COLA CO/THE COMMON STOCK USD.25",
+      "identifier": "KO",
+      "pct_of_fund": 0.0021,
+      "quantity": 66899.0,
+      "market_value": null,
+      "sector": ""
+    },
+    {
+      "ticker": "6367",
+      "name": "DAIKIN INDUSTRIES LTD COMMON STOCK",
+      "identifier": "6367",
+      "pct_of_fund": 0.0021,
+      "quantity": 42500.0,
+      "market_value": null,
+      "sector": ""
+    },
+    {
       "ticker": "6301",
       "name": "KOMATSU LTD COMMON STOCK",
       "identifier": "6301",
@@ -1236,11 +1245,11 @@
       "sector": ""
     },
     {
-      "ticker": "1339",
-      "name": "PEOPLE S INSURANCE CO GROU H COMMON STOCK CNY1.0",
-      "identifier": "1339",
+      "ticker": "MU",
+      "name": "MICRON TECHNOLOGY INC COMMON STOCK USD.1",
+      "identifier": "MU",
       "pct_of_fund": 0.0021,
-      "quantity": 9633000.0,
+      "quantity": 9131.0,
       "market_value": null,
       "sector": ""
     },
@@ -1249,7 +1258,7 @@
       "name": "RELIANCE INDUSTRIES LIMITED COMMON STOCK INR10.0",
       "identifier": "RELIANCE",
       "pct_of_fund": 0.0021,
-      "quantity": 419606.0,
+      "quantity": 410148.0,
       "market_value": null,
       "sector": ""
     },
@@ -1267,7 +1276,7 @@
       "name": "SAUDI AWWAL BANK COMMON STOCK SAR10.0",
       "identifier": "1060",
       "pct_of_fund": 0.0021,
-      "quantity": 719954.0,
+      "quantity": 708175.0,
       "market_value": null,
       "sector": ""
     },
@@ -1286,15 +1295,6 @@
       "identifier": "2338",
       "pct_of_fund": 0.0021,
       "quantity": 2214000.0,
-      "market_value": null,
-      "sector": ""
-    },
-    {
-      "ticker": "ADANI",
-      "name": "ADANI POWER LTD COMMON STOCK INR2.0",
-      "identifier": "ADANI",
-      "pct_of_fund": 0.002,
-      "quantity": 2619475.0,
       "market_value": null,
       "sector": ""
     },
@@ -1326,15 +1326,6 @@
       "sector": ""
     },
     {
-      "ticker": "MU",
-      "name": "MICRON TECHNOLOGY INC COMMON STOCK USD.1",
-      "identifier": "MU",
-      "pct_of_fund": 0.002,
-      "quantity": 9131.0,
-      "market_value": null,
-      "sector": ""
-    },
-    {
       "ticker": "PM",
       "name": "PHILIP MORRIS INTERNATIONAL COMMON STOCK",
       "identifier": "PM",
@@ -1349,6 +1340,15 @@
       "identifier": "TCOM",
       "pct_of_fund": 0.002,
       "quantity": 144164.0,
+      "market_value": null,
+      "sector": ""
+    },
+    {
+      "ticker": "ADANI",
+      "name": "ADANI POWER LTD COMMON STOCK INR2.0",
+      "identifier": "ADANI",
+      "pct_of_fund": 0.0019,
+      "quantity": 2619475.0,
       "market_value": null,
       "sector": ""
     },
@@ -1389,20 +1389,38 @@
       "sector": ""
     },
     {
+      "ticker": "A005935",
+      "name": "SAMSUNG ELECTRONICS PREF PREFERENCE",
+      "identifier": "A005935",
+      "pct_of_fund": 0.0019,
+      "quantity": 48814.0,
+      "market_value": null,
+      "sector": ""
+    },
+    {
+      "ticker": "TRUE-F",
+      "name": "TRUE CORP PCL/NEW FOREIGN FOREIGN SH. THB4.0 A",
+      "identifier": "TRUE-F",
+      "pct_of_fund": 0.0019,
+      "quantity": 14929500.0,
+      "market_value": null,
+      "sector": ""
+    },
+    {
+      "ticker": "3308",
+      "name": "ZHONGJI INNOLIGHT CO LTD H COMMON STOCK CNY1.0",
+      "identifier": "3308",
+      "pct_of_fund": 0.0019,
+      "quantity": 70200.0,
+      "market_value": null,
+      "sector": ""
+    },
+    {
       "ticker": "2259",
       "name": "ZIJIN GOLD INTERNATIONAL CO COMMON STOCK",
       "identifier": "2259",
       "pct_of_fund": 0.0019,
       "quantity": 366600.0,
-      "market_value": null,
-      "sector": ""
-    },
-    {
-      "ticker": "CARL B",
-      "name": "CARLSBERG AS B COMMON STOCK DKK20.0",
-      "identifier": "CARL B",
-      "pct_of_fund": 0.0018,
-      "quantity": 36346.0,
       "market_value": null,
       "sector": ""
     },
@@ -1434,24 +1452,6 @@
       "sector": ""
     },
     {
-      "ticker": "A005935",
-      "name": "SAMSUNG ELECTRONICS PREF PREFERENCE",
-      "identifier": "A005935",
-      "pct_of_fund": 0.0018,
-      "quantity": 48814.0,
-      "market_value": null,
-      "sector": ""
-    },
-    {
-      "ticker": "TRUE-F",
-      "name": "TRUE CORP PCL/NEW FOREIGN FOREIGN SH. THB4.0 A",
-      "identifier": "TRUE-F",
-      "pct_of_fund": 0.0018,
-      "quantity": 14929500.0,
-      "market_value": null,
-      "sector": ""
-    },
-    {
       "ticker": "UBER",
       "name": "UBER TECHNOLOGIES INC COMMON STOCK USD.00001",
       "identifier": "UBER",
@@ -1470,47 +1470,11 @@
       "sector": ""
     },
     {
-      "ticker": "V",
-      "name": "VISA INC CLASS A SHARES COMMON STOCK USD.0001",
-      "identifier": "V",
-      "pct_of_fund": 0.0018,
-      "quantity": 12043.0,
-      "market_value": null,
-      "sector": ""
-    },
-    {
-      "ticker": "VYLR",
-      "name": "VYLOR INC COMMON STOCK USD.01",
-      "identifier": "VYLR",
-      "pct_of_fund": 0.0018,
-      "quantity": 73739.0,
-      "market_value": null,
-      "sector": ""
-    },
-    {
-      "ticker": "3308",
-      "name": "ZHONGJI INNOLIGHT CO LTD H COMMON STOCK CNY1.0",
-      "identifier": "3308",
-      "pct_of_fund": 0.0018,
-      "quantity": 70200.0,
-      "market_value": null,
-      "sector": ""
-    },
-    {
       "ticker": "1120",
       "name": "AL RAJHI BANK COMMON STOCK SAR10.0",
       "identifier": "1120",
       "pct_of_fund": 0.0017,
-      "quantity": 313447.0,
-      "market_value": null,
-      "sector": ""
-    },
-    {
-      "ticker": "ABI",
-      "name": "ANHEUSER BUSCH INBEV SA/NV COMMON STOCK",
-      "identifier": "ABI",
-      "pct_of_fund": 0.0017,
-      "quantity": 62548.0,
+      "quantity": 314406.0,
       "market_value": null,
       "sector": ""
     },
@@ -1524,29 +1488,20 @@
       "sector": ""
     },
     {
+      "ticker": "CARL B",
+      "name": "CARLSBERG AS B COMMON STOCK DKK20.0",
+      "identifier": "CARL B",
+      "pct_of_fund": 0.0017,
+      "quantity": 36346.0,
+      "market_value": null,
+      "sector": ""
+    },
+    {
       "ticker": "9983",
       "name": "FAST RETAILING CO LTD COMMON STOCK",
       "identifier": "9983",
       "pct_of_fund": 0.0017,
       "quantity": 9400.0,
-      "market_value": null,
-      "sector": ""
-    },
-    {
-      "ticker": "MC",
-      "name": "LVMH MOET HENNESSY LOUIS VUI COMMON STOCK EUR.3",
-      "identifier": "MC",
-      "pct_of_fund": 0.0017,
-      "quantity": 11075.0,
-      "market_value": null,
-      "sector": ""
-    },
-    {
-      "ticker": "NOVOB",
-      "name": "NOVO NORDISK A/S B COMMON STOCK DKK.1",
-      "identifier": "NOVOB",
-      "pct_of_fund": 0.0017,
-      "quantity": 121561.0,
       "market_value": null,
       "sector": ""
     },
@@ -1564,7 +1519,7 @@
       "name": "SAUDI BASIC INDUSTRIES CORP COMMON STOCK SAR10.0",
       "identifier": "2010",
       "pct_of_fund": 0.0017,
-      "quantity": 376730.0,
+      "quantity": 377878.0,
       "market_value": null,
       "sector": ""
     },
@@ -1587,29 +1542,38 @@
       "sector": ""
     },
     {
-      "ticker": "B3SA3",
-      "name": "B3 SA BRASIL BOLSA BALCAO COMMON STOCK",
-      "identifier": "B3SA3",
+      "ticker": "V",
+      "name": "VISA INC CLASS A SHARES COMMON STOCK USD.0001",
+      "identifier": "V",
+      "pct_of_fund": 0.0017,
+      "quantity": 12043.0,
+      "market_value": null,
+      "sector": ""
+    },
+    {
+      "ticker": "VYLR",
+      "name": "VYLOR INC COMMON STOCK USD.01",
+      "identifier": "VYLR",
+      "pct_of_fund": 0.0017,
+      "quantity": 73739.0,
+      "market_value": null,
+      "sector": ""
+    },
+    {
+      "ticker": "ABI",
+      "name": "ANHEUSER BUSCH INBEV SA/NV COMMON STOCK",
+      "identifier": "ABI",
       "pct_of_fund": 0.0016,
-      "quantity": 1458797.0,
+      "quantity": 62548.0,
       "market_value": null,
       "sector": ""
     },
     {
       "ticker": "BIDU",
-      "name": "BAIDU INC  SPON ADR ADR USD.00005",
+      "name": "BAIDU INC   SPON ADR ADR USD.00005",
       "identifier": "BIDU",
       "pct_of_fund": 0.0016,
       "quantity": 74814.0,
-      "market_value": null,
-      "sector": ""
-    },
-    {
-      "ticker": "1211",
-      "name": "BYD CO LTD H COMMON STOCK CNY1.0",
-      "identifier": "1211",
-      "pct_of_fund": 0.0016,
-      "quantity": 602300.0,
       "market_value": null,
       "sector": ""
     },
@@ -1632,20 +1596,20 @@
       "sector": ""
     },
     {
-      "ticker": "BGEO",
-      "name": "LION FINANCE GROUP PLC COMMON STOCK GBP.01",
-      "identifier": "BGEO",
+      "ticker": "MC",
+      "name": "LVMH MOET HENNESSY LOUIS VUI COMMON STOCK EUR.3",
+      "identifier": "MC",
       "pct_of_fund": 0.0016,
-      "quantity": 28763.0,
+      "quantity": 11075.0,
       "market_value": null,
       "sector": ""
     },
     {
-      "ticker": "NKE",
-      "name": "NIKE INC  CL B COMMON STOCK",
-      "identifier": "NKE",
+      "ticker": "NOVOB",
+      "name": "NOVO NORDISK A/S B COMMON STOCK DKK.1",
+      "identifier": "NOVOB",
       "pct_of_fund": 0.0016,
-      "quantity": 128745.0,
+      "quantity": 115683.0,
       "market_value": null,
       "sector": ""
     },
@@ -1659,11 +1623,11 @@
       "sector": ""
     },
     {
-      "ticker": "BBAS3",
-      "name": "BANCO DO BRASIL S.A. COMMON STOCK",
-      "identifier": "BBAS3",
+      "ticker": "B3SA3",
+      "name": "B3 SA BRASIL BOLSA BALCAO COMMON STOCK",
+      "identifier": "B3SA3",
       "pct_of_fund": 0.0015,
-      "quantity": 1412085.0,
+      "quantity": 1458797.0,
       "market_value": null,
       "sector": ""
     },
@@ -1677,11 +1641,20 @@
       "sector": ""
     },
     {
+      "ticker": "1211",
+      "name": "BYD CO LTD H COMMON STOCK CNY1.0",
+      "identifier": "1211",
+      "pct_of_fund": 0.0015,
+      "quantity": 602300.0,
+      "market_value": null,
+      "sector": ""
+    },
+    {
       "ticker": "1209",
       "name": "CHINA RESOURCES MIXC LIFESTY COMMON STOCK USD.00001",
       "identifier": "1209",
       "pct_of_fund": 0.0015,
-      "quantity": 916000.0,
+      "quantity": 879400.0,
       "market_value": null,
       "sector": ""
     },
@@ -1695,20 +1668,38 @@
       "sector": ""
     },
     {
-      "ticker": "IVN",
-      "name": "IVANHOE MINES LTD CL A COMMON STOCK",
-      "identifier": "IVN",
-      "pct_of_fund": 0.0015,
-      "quantity": 910873.0,
-      "market_value": null,
-      "sector": ""
-    },
-    {
       "ticker": "6861",
       "name": "KEYENCE CORP COMMON STOCK",
       "identifier": "6861",
       "pct_of_fund": 0.0015,
       "quantity": 47000.0,
+      "market_value": null,
+      "sector": ""
+    },
+    {
+      "ticker": "BGEO",
+      "name": "LION FINANCE GROUP PLC COMMON STOCK GBP.01",
+      "identifier": "BGEO",
+      "pct_of_fund": 0.0015,
+      "quantity": 28763.0,
+      "market_value": null,
+      "sector": ""
+    },
+    {
+      "ticker": "MBRF3",
+      "name": "MBRF GLOBAL FOODS COMPANY SA COMMON STOCK",
+      "identifier": "MBRF3",
+      "pct_of_fund": 0.0015,
+      "quantity": 1272266.0,
+      "market_value": null,
+      "sector": ""
+    },
+    {
+      "ticker": "NKE",
+      "name": "NIKE INC  CL B COMMON STOCK",
+      "identifier": "NKE",
+      "pct_of_fund": 0.0015,
+      "quantity": 128745.0,
       "market_value": null,
       "sector": ""
     },
@@ -1731,11 +1722,11 @@
       "sector": ""
     },
     {
-      "ticker": "3711",
-      "name": "ASE TECHNOLOGY HOLDING CO LT COMMON STOCK TWD10.0",
-      "identifier": "3711",
+      "ticker": "BBAS3",
+      "name": "BANCO DO BRASIL S.A. COMMON STOCK",
+      "identifier": "BBAS3",
       "pct_of_fund": 0.0014,
-      "quantity": 270000.0,
+      "quantity": 1412085.0,
       "market_value": null,
       "sector": ""
     },
@@ -1758,11 +1749,11 @@
       "sector": ""
     },
     {
-      "ticker": "600660",
-      "name": "FUYAO GLASS INDUSTRY GROUP A COMMON STOCK CNY1.0",
-      "identifier": "600660",
+      "ticker": "IVN",
+      "name": "IVANHOE MINES LTD CL A COMMON STOCK",
+      "identifier": "IVN",
       "pct_of_fund": 0.0014,
-      "quantity": 486500.0,
+      "quantity": 910873.0,
       "market_value": null,
       "sector": ""
     },
@@ -1776,24 +1767,6 @@
       "sector": ""
     },
     {
-      "ticker": "MBRF3",
-      "name": "MBRF GLOBAL FOODS COMPANY SA COMMON STOCK",
-      "identifier": "MBRF3",
-      "pct_of_fund": 0.0014,
-      "quantity": 1272266.0,
-      "market_value": null,
-      "sector": ""
-    },
-    {
-      "ticker": "NTR",
-      "name": "NUTRIEN LTD COMMON STOCK",
-      "identifier": "NTR",
-      "pct_of_fund": 0.0014,
-      "quantity": 58856.0,
-      "market_value": null,
-      "sector": ""
-    },
-    {
       "ticker": "RDOR3",
       "name": "REDE D OR SAO LUIZ SA COMMON STOCK",
       "identifier": "RDOR3",
@@ -1803,29 +1776,11 @@
       "sector": ""
     },
     {
-      "ticker": "SE",
-      "name": "SEA LTD ADR ADR USD.0005",
-      "identifier": "SE",
-      "pct_of_fund": 0.0014,
-      "quantity": 57121.0,
-      "market_value": null,
-      "sector": ""
-    },
-    {
       "ticker": "SHEL",
       "name": "SHELL PLC COMMON STOCK EUR.07",
       "identifier": "SHEL",
       "pct_of_fund": 0.0014,
       "quantity": 85093.0,
-      "market_value": null,
-      "sector": ""
-    },
-    {
-      "ticker": "WYNN",
-      "name": "WYNN RESORTS LTD COMMON STOCK USD.01",
-      "identifier": "WYNN",
-      "pct_of_fund": 0.0014,
-      "quantity": 44656.0,
       "market_value": null,
       "sector": ""
     },
@@ -1857,11 +1812,29 @@
       "sector": ""
     },
     {
-      "ticker": "CDNS",
-      "name": "CADENCE DESIGN SYS INC COMMON STOCK USD.01",
-      "identifier": "CDNS",
+      "ticker": "600660",
+      "name": "FUYAO GLASS INDUSTRY GROUP A COMMON STOCK CNY1.0",
+      "identifier": "600660",
       "pct_of_fund": 0.0013,
-      "quantity": 12004.0,
+      "quantity": 486500.0,
+      "market_value": null,
+      "sector": ""
+    },
+    {
+      "ticker": "NTR",
+      "name": "NUTRIEN LTD COMMON STOCK",
+      "identifier": "NTR",
+      "pct_of_fund": 0.0013,
+      "quantity": 58856.0,
+      "market_value": null,
+      "sector": ""
+    },
+    {
+      "ticker": "SE",
+      "name": "SEA LTD ADR ADR USD.0005",
+      "identifier": "SE",
+      "pct_of_fund": 0.0013,
+      "quantity": 57121.0,
       "market_value": null,
       "sector": ""
     },
@@ -1884,15 +1857,6 @@
       "sector": ""
     },
     {
-      "ticker": "UNITDSPR",
-      "name": "UNITED SPIRITS LTD COMMON STOCK",
-      "identifier": "UNITDSPR",
-      "pct_of_fund": 0.0013,
-      "quantity": 230126.0,
-      "market_value": null,
-      "sector": ""
-    },
-    {
       "ticker": "WALMEX *",
       "name": "WALMART DE MEXICO SAB DE CV COMMON STOCK",
       "identifier": "WALMEX *",
@@ -1907,6 +1871,15 @@
       "identifier": "WPM",
       "pct_of_fund": 0.0013,
       "quantity": 29086.0,
+      "market_value": null,
+      "sector": ""
+    },
+    {
+      "ticker": "WYNN",
+      "name": "WYNN RESORTS LTD COMMON STOCK USD.01",
+      "identifier": "WYNN",
+      "pct_of_fund": 0.0013,
+      "quantity": 44656.0,
       "market_value": null,
       "sector": ""
     },
@@ -1929,11 +1902,29 @@
       "sector": ""
     },
     {
-      "ticker": "SDZ",
-      "name": "SANDOZ GROUP AG COMMON STOCK CHF.05",
-      "identifier": "SDZ",
+      "ticker": "CDNS",
+      "name": "CADENCE DESIGN SYS INC COMMON STOCK USD.01",
+      "identifier": "CDNS",
       "pct_of_fund": 0.0012,
-      "quantity": 35428.0,
+      "quantity": 12004.0,
+      "market_value": null,
+      "sector": ""
+    },
+    {
+      "ticker": "A402340",
+      "name": "SK SQUARE CO LTD COMMON STOCK KRW500.0",
+      "identifier": "A402340",
+      "pct_of_fund": 0.0012,
+      "quantity": 6143.0,
+      "market_value": null,
+      "sector": ""
+    },
+    {
+      "ticker": "UNITDSPR",
+      "name": "UNITED SPIRITS LTD COMMON STOCK",
+      "identifier": "UNITDSPR",
+      "pct_of_fund": 0.0012,
+      "quantity": 230126.0,
       "market_value": null,
       "sector": ""
     },
@@ -1943,15 +1934,6 @@
       "identifier": "WPM",
       "pct_of_fund": 0.0012,
       "quantity": 27037.0,
-      "market_value": null,
-      "sector": ""
-    },
-    {
-      "ticker": "AKBNK",
-      "name": "AKBANK T.A.S. COMMON STOCK TRY1.0",
-      "identifier": "AKBNK",
-      "pct_of_fund": 0.0011,
-      "quantity": 2663734.0,
       "market_value": null,
       "sector": ""
     },
@@ -1983,11 +1965,11 @@
       "sector": ""
     },
     {
-      "ticker": "A402340",
-      "name": "SK SQUARE CO LTD COMMON STOCK KRW500.0",
-      "identifier": "A402340",
+      "ticker": "SDZ",
+      "name": "SANDOZ GROUP AG COMMON STOCK CHF.05",
+      "identifier": "SDZ",
       "pct_of_fund": 0.0011,
-      "quantity": 6143.0,
+      "quantity": 35428.0,
       "market_value": null,
       "sector": ""
     },
@@ -1997,15 +1979,6 @@
       "identifier": "6762",
       "pct_of_fund": 0.0011,
       "quantity": 221200.0,
-      "market_value": null,
-      "sector": ""
-    },
-    {
-      "ticker": "TEVA",
-      "name": "TEVA PHARMACEUTICAL IND LTD COMMON STOCK ILS.1",
-      "identifier": "TEVA",
-      "pct_of_fund": 0.0011,
-      "quantity": 77937.0,
       "market_value": null,
       "sector": ""
     },
@@ -2037,6 +2010,15 @@
       "sector": ""
     },
     {
+      "ticker": "AKBNK",
+      "name": "AKBANK T.A.S. COMMON STOCK TRY1.0",
+      "identifier": "AKBNK",
+      "pct_of_fund": 0.001,
+      "quantity": 2663734.0,
+      "market_value": null,
+      "sector": ""
+    },
+    {
       "ticker": "2020",
       "name": "ANTA SPORTS PRODUCTS LTD COMMON STOCK HKD.1",
       "identifier": "2020",
@@ -2064,11 +2046,20 @@
       "sector": ""
     },
     {
-      "ticker": "1810",
-      "name": "XIAOMI CORP CLASS B COMMON STOCK USD.0000025",
-      "identifier": "1810",
+      "ticker": "TEVA",
+      "name": "TEVA PHARMACEUTICAL IND LTD COMMON STOCK ILS.1",
+      "identifier": "TEVA",
       "pct_of_fund": 0.001,
-      "quantity": 793400.0,
+      "quantity": 77937.0,
+      "market_value": null,
+      "sector": ""
+    },
+    {
+      "ticker": "A267250",
+      "name": "HD HYUNDAI COMMON STOCK KRW1000.0",
+      "identifier": "A267250",
+      "pct_of_fund": 0.0009,
+      "quantity": 27816.0,
       "market_value": null,
       "sector": ""
     },
@@ -2091,20 +2082,20 @@
       "sector": ""
     },
     {
-      "ticker": "4013",
-      "name": "DR SULAIMAN AL HABIB MEDICAL COMMON STOCK SAR10.0",
-      "identifier": "4013",
-      "pct_of_fund": 0.0008,
-      "quantity": 42628.0,
+      "ticker": "1810",
+      "name": "XIAOMI CORP CLASS B COMMON STOCK USD.0000025",
+      "identifier": "1810",
+      "pct_of_fund": 0.0009,
+      "quantity": 760000.0,
       "market_value": null,
       "sector": ""
     },
     {
-      "ticker": "A267250",
-      "name": "HD HYUNDAI COMMON STOCK KRW1000.0",
-      "identifier": "A267250",
+      "ticker": "4013",
+      "name": "DR SULAIMAN AL HABIB MEDICAL COMMON STOCK SAR10.0",
+      "identifier": "4013",
       "pct_of_fund": 0.0008,
-      "quantity": 27816.0,
+      "quantity": 42761.0,
       "market_value": null,
       "sector": ""
     },
