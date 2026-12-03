@@ -1,13 +1,13 @@
 {
-  "date": "2026-12-02",
+  "date": "2026-12-03",
   "ticker": "CGMS",
   "holdings": [
     {
       "ticker": "CMQXX",
       "name": "CAPITAL GROUP CENTRAL CASH FUN CAPITAL GROUP CNTRL CSH M",
       "identifier": "CMQXX",
-      "pct_of_fund": 0.0362,
-      "quantity": 2061609.89,
+      "pct_of_fund": 0.0354,
+      "quantity": 2011479.86,
       "market_value": null,
       "sector": ""
     },
@@ -17,15 +17,6 @@
       "identifier": "JNSTT6482354",
       "pct_of_fund": 0.0029,
       "quantity": 16500000.0,
-      "market_value": null,
-      "sector": ""
-    },
-    {
-      "ticker": "NFE6448216",
-      "name": "NFE BRAZIL FINANCING LTD COMPANY GUAR 144A 06/29 12",
-      "identifier": "NFE6448216",
-      "pct_of_fund": 0.0029,
-      "quantity": 19531962.0,
       "market_value": null,
       "sector": ""
     },
@@ -75,15 +66,6 @@
       "sector": ""
     },
     {
-      "ticker": "SQ6585999",
-      "name": "BLOCK INC SR UNSECURED 144A 12/31 6.625",
-      "identifier": "SQ6585999",
-      "pct_of_fund": 0.0005,
-      "quantity": 2875000.0,
-      "market_value": null,
-      "sector": ""
-    },
-    {
       "ticker": "GOOGM",
       "name": "ALPHABET INC PREFERRED STOCK 05/29 6.25",
       "identifier": "GOOGM",
@@ -129,15 +111,6 @@
       "sector": ""
     },
     {
-      "ticker": "NFE",
-      "name": "NEW FORTRESS ENERGY INC COMMON STOCK USD.01",
-      "identifier": "NFE",
-      "pct_of_fund": 0.0001,
-      "quantity": 52614.0,
-      "market_value": null,
-      "sector": ""
-    },
-    {
       "ticker": "WOLF6194878",
       "name": "WOLFSPEED INC SR SECURED 144A 06/30 VAR",
       "identifier": "WOLF6194878",
@@ -165,11 +138,20 @@
       "sector": ""
     },
     {
-      "ticker": "FGBLZ26",
-      "name": "EURO-BUND FUTURE  DEC26 XEUR 20261208",
-      "identifier": "FGBLZ26",
+      "ticker": "FGBLH27",
+      "name": "EURO-BUND FUTURE  MAR27 XEUR 20270308",
+      "identifier": "FGBLH27",
       "pct_of_fund": 0.0,
-      "quantity": -2800000.0,
+      "quantity": -2700000.0,
+      "market_value": null,
+      "sector": ""
+    },
+    {
+      "ticker": "NFE",
+      "name": "NEW FORTRESS ENERGY INC COMMON STOCK USD.01",
+      "identifier": "NFE",
+      "pct_of_fund": 0.0,
+      "quantity": 52614.0,
       "market_value": null,
       "sector": ""
     },
@@ -201,15 +183,6 @@
       "sector": ""
     },
     {
-      "ticker": "TUH27",
-      "name": "US 2YR NOTE (CBT) MAR27 XCBT 20270331",
-      "identifier": "TUH27",
-      "pct_of_fund": -0.0001,
-      "quantity": 425600000.0,
-      "market_value": null,
-      "sector": ""
-    },
-    {
       "ticker": "FVH27",
       "name": "US 5YR NOTE (CBT) MAR27 XCBT 20270331",
       "identifier": "FVH27",
@@ -224,6 +197,15 @@
       "identifier": "USH27",
       "pct_of_fund": -0.0001,
       "quantity": 46800000.0,
+      "market_value": null,
+      "sector": ""
+    },
+    {
+      "ticker": "TUH27",
+      "name": "US 2YR NOTE (CBT) MAR27 XCBT 20270331",
+      "identifier": "TUH27",
+      "pct_of_fund": -0.0002,
+      "quantity": 425600000.0,
       "market_value": null,
       "sector": ""
     }
