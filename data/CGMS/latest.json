@@ -1,13 +1,13 @@
 {
-  "date": "2026-12-03",
+  "date": "2026-12-04",
   "ticker": "CGMS",
   "holdings": [
     {
       "ticker": "CMQXX",
       "name": "CAPITAL GROUP CENTRAL CASH FUN CAPITAL GROUP CNTRL CSH M",
       "identifier": "CMQXX",
-      "pct_of_fund": 0.0354,
-      "quantity": 2011479.86,
+      "pct_of_fund": 0.0334,
+      "quantity": 1902077.98,
       "market_value": null,
       "sector": ""
     },
@@ -84,6 +84,15 @@
       "sector": ""
     },
     {
+      "ticker": "BCO6588213",
+      "name": "BRINK S CO/THE COMPANY GUAR 144A 12/33 7.5",
+      "identifier": "BCO6588213",
+      "pct_of_fund": 0.0004,
+      "quantity": 2065000.0,
+      "market_value": null,
+      "sector": ""
+    },
+    {
       "ticker": "SATS4486277",
       "name": "HUGHES SATELLITE SYSTEMS COMPANY GUAR 08/26 6.625",
       "identifier": "SATS4486277",
@@ -111,11 +120,11 @@
       "sector": ""
     },
     {
-      "ticker": "WOLF6194878",
-      "name": "WOLFSPEED INC SR SECURED 144A 06/30 VAR",
-      "identifier": "WOLF6194878",
+      "ticker": "NFE",
+      "name": "NEW FORTRESS ENERGY INC COMMON STOCK USD.01",
+      "identifier": "NFE",
       "pct_of_fund": 0.0001,
-      "quantity": 469882.0,
+      "quantity": 52614.0,
       "market_value": null,
       "sector": ""
     },
@@ -147,15 +156,6 @@
       "sector": ""
     },
     {
-      "ticker": "NFE",
-      "name": "NEW FORTRESS ENERGY INC COMMON STOCK USD.01",
-      "identifier": "NFE",
-      "pct_of_fund": 0.0,
-      "quantity": 52614.0,
-      "market_value": null,
-      "sector": ""
-    },
-    {
       "ticker": "TYH27",
       "name": "US 10YR NOTE (CBT)MAR27 XCBT 20270319",
       "identifier": "TYH27",
@@ -169,7 +169,7 @@
       "name": "US ULTRA BOND CBT MAR27 XCBT 20270319",
       "identifier": "AULH27",
       "pct_of_fund": 0.0,
-      "quantity": 12900000.0,
+      "quantity": 24900000.0,
       "market_value": null,
       "sector": ""
     },

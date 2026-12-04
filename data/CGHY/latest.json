@@ -1,13 +1,22 @@
 {
-  "date": "2026-12-03",
+  "date": "2026-12-04",
   "ticker": "CGHY",
   "holdings": [
     {
       "ticker": "CMQXX",
       "name": "CAPITAL GROUP CENTRAL CASH FUN CAPITAL GROUP CNTRL CSH M",
       "identifier": "CMQXX",
-      "pct_of_fund": 0.0596,
-      "quantity": 92480.47,
+      "pct_of_fund": 0.0657,
+      "quantity": 91280.23,
+      "market_value": null,
+      "sector": ""
+    },
+    {
+      "ticker": "BCO6588213",
+      "name": "BRINK S CO/THE COMPANY GUAR 144A 12/33 7.5",
+      "identifier": "BCO6588213",
+      "pct_of_fund": 0.0022,
+      "quantity": 300000.0,
       "market_value": null,
       "sector": ""
     },
@@ -15,7 +24,7 @@
       "ticker": "SATS5938585",
       "name": "ECHOSTAR CORP SR SECURED 11/30 3.875",
       "identifier": "SATS5938585",
-      "pct_of_fund": 0.0013,
+      "pct_of_fund": 0.0015,
       "quantity": 71502.0,
       "market_value": null,
       "sector": ""
@@ -24,7 +33,7 @@
       "ticker": "DUKU",
       "name": "DUKE ENERGY CORP PREFERRED STOCK 08/29 7.75",
       "identifier": "DUKU",
-      "pct_of_fund": 0.0012,
+      "pct_of_fund": 0.0014,
       "quantity": 3700.0,
       "market_value": null,
       "sector": ""
@@ -33,7 +42,7 @@
       "ticker": "NEE-PS",
       "name": "NEXTERA ENERGY INC PREFFERD STOCK",
       "identifier": "NEE-PS",
-      "pct_of_fund": 0.0012,
+      "pct_of_fund": 0.0013,
       "quantity": 3600.0,
       "market_value": null,
       "sector": ""
@@ -42,7 +51,7 @@
       "ticker": "CCL",
       "name": "CARNIVAL CORP LTD COMMON STOCK USD.01",
       "identifier": "CCL",
-      "pct_of_fund": 0.0009,
+      "pct_of_fund": 0.001,
       "quantity": 4580.0,
       "market_value": null,
       "sector": ""
@@ -51,7 +60,7 @@
       "ticker": "SVC",
       "name": "SERVICE PROPERTIES TRUST REIT USD.01",
       "identifier": "SVC",
-      "pct_of_fund": 0.0008,
+      "pct_of_fund": 0.0009,
       "quantity": 23168.0,
       "market_value": null,
       "sector": ""
@@ -60,7 +69,7 @@
       "ticker": "BApA",
       "name": "BOEING CO/THE PREFERRED STOCK 10/27 6",
       "identifier": "BApA",
-      "pct_of_fund": 0.0007,
+      "pct_of_fund": 0.0008,
       "quantity": 2000.0,
       "market_value": null,
       "sector": ""
@@ -87,7 +96,7 @@
       "ticker": "GOOGM",
       "name": "ALPHABET INC PREFERRED STOCK 05/29 6.25",
       "identifier": "GOOGM",
-      "pct_of_fund": 0.0004,
+      "pct_of_fund": 0.0005,
       "quantity": 1500.0,
       "market_value": null,
       "sector": ""
@@ -96,8 +105,17 @@
       "ticker": "GOOGN",
       "name": "ALPHABET INC PREFERRED STOCK 05/29 6.25",
       "identifier": "GOOGN",
-      "pct_of_fund": 0.0004,
+      "pct_of_fund": 0.0005,
       "quantity": 1500.0,
+      "market_value": null,
+      "sector": ""
+    },
+    {
+      "ticker": "SATS4486277",
+      "name": "HUGHES SATELLITE SYSTEMS COMPANY GUAR 08/26 6.625",
+      "identifier": "SATS4486277",
+      "pct_of_fund": 0.0004,
+      "quantity": 98000.0,
       "market_value": null,
       "sector": ""
     },
@@ -107,15 +125,6 @@
       "identifier": "VTR",
       "pct_of_fund": 0.0004,
       "quantity": 689.0,
-      "market_value": null,
-      "sector": ""
-    },
-    {
-      "ticker": "SATS4486277",
-      "name": "HUGHES SATELLITE SYSTEMS COMPANY GUAR 08/26 6.625",
-      "identifier": "SATS4486277",
-      "pct_of_fund": 0.0003,
-      "quantity": 98000.0,
       "market_value": null,
       "sector": ""
     },

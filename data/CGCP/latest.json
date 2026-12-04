@@ -1,13 +1,13 @@
 {
-  "date": "2026-12-03",
+  "date": "2026-12-04",
   "ticker": "CGCP",
   "holdings": [
     {
       "ticker": "CMQXX",
       "name": "CAPITAL GROUP CENTRAL CASH FUN CAPITAL GROUP CNTRL CSH M",
       "identifier": "CMQXX",
-      "pct_of_fund": 0.1115,
-      "quantity": 9617064.9,
+      "pct_of_fund": 0.1071,
+      "quantity": 9244690.43,
       "market_value": null,
       "sector": ""
     },
@@ -87,17 +87,8 @@
       "ticker": "AULH27",
       "name": "US ULTRA BOND CBT MAR27 XCBT 20270319",
       "identifier": "AULH27",
-      "pct_of_fund": 0.0002,
-      "quantity": -328900000.0,
-      "market_value": null,
-      "sector": ""
-    },
-    {
-      "ticker": "WOLF6194878",
-      "name": "WOLFSPEED INC SR SECURED 144A 06/30 VAR",
-      "identifier": "WOLF6194878",
       "pct_of_fund": 0.0001,
-      "quantity": 710574.0,
+      "quantity": -328900000.0,
       "market_value": null,
       "sector": ""
     },
@@ -120,20 +111,20 @@
       "sector": ""
     },
     {
-      "ticker": "TYH27",
-      "name": "US 10YR NOTE (CBT)MAR27 XCBT 20270319",
-      "identifier": "TYH27",
-      "pct_of_fund": -0.0004,
-      "quantity": 821700000.0,
-      "market_value": null,
-      "sector": ""
-    },
-    {
       "ticker": "TUH27",
       "name": "US 2YR NOTE (CBT) MAR27 XCBT 20270331",
       "identifier": "TUH27",
       "pct_of_fund": -0.0004,
       "quantity": 1336000000.0,
+      "market_value": null,
+      "sector": ""
+    },
+    {
+      "ticker": "TYH27",
+      "name": "US 10YR NOTE (CBT)MAR27 XCBT 20270319",
+      "identifier": "TYH27",
+      "pct_of_fund": -0.0005,
+      "quantity": 821700000.0,
       "market_value": null,
       "sector": ""
     },
