@@ -1,5 +1,5 @@
 {
-  "date": "2026-12-07",
+  "date": "2026-12-08",
   "ticker": "CGMS",
   "holdings": [
     {
@@ -7,7 +7,7 @@
       "name": "CAPITAL GROUP CENTRAL CASH FUN CAPITAL GROUP CNTRL CSH M",
       "identifier": "CMQXX",
       "pct_of_fund": 0.0334,
-      "quantity": 1902077.98,
+      "quantity": 1910197.98,
       "market_value": null,
       "sector": ""
     },
@@ -44,15 +44,6 @@
       "identifier": "ORCL",
       "pct_of_fund": 0.0009,
       "quantity": 147600.0,
-      "market_value": null,
-      "sector": ""
-    },
-    {
-      "ticker": "OMI6430341",
-      "name": "ACCENDRA HEALTH INC SR SECURED 144A 06/32 9",
-      "identifier": "OMI6430341",
-      "pct_of_fund": 0.0007,
-      "quantity": 5791578.0,
       "market_value": null,
       "sector": ""
     },
@@ -111,20 +102,38 @@
       "sector": ""
     },
     {
-      "ticker": "TNH27",
-      "name": "US 10YR ULTRA FUT MAR27 XCBT 20270319",
-      "identifier": "TNH27",
+      "ticker": "BCO6588211",
+      "name": "BRINK S CO/THE COMPANY GUAR 144A 12/29 6.875",
+      "identifier": "BCO6588211",
       "pct_of_fund": 0.0002,
-      "quantity": -115000000.0,
+      "quantity": 1370000.0,
       "market_value": null,
       "sector": ""
     },
     {
-      "ticker": "NFE",
-      "name": "NEW FORTRESS ENERGY INC COMMON STOCK USD.01",
-      "identifier": "NFE",
+      "ticker": "BCO6588215",
+      "name": "BRINK S CO/THE COMPANY GUAR 144A 12/31 7.25",
+      "identifier": "BCO6588215",
+      "pct_of_fund": 0.0002,
+      "quantity": 1110000.0,
+      "market_value": null,
+      "sector": ""
+    },
+    {
+      "ticker": "ILDH6589021",
+      "name": "ILIAD HOLDING SAS SR SECURED 144A 12/33 8",
+      "identifier": "ILDH6589021",
+      "pct_of_fund": 0.0002,
+      "quantity": 860000.0,
+      "market_value": null,
+      "sector": ""
+    },
+    {
+      "ticker": "TNH27",
+      "name": "US 10YR ULTRA FUT MAR27 XCBT 20270319",
+      "identifier": "TNH27",
       "pct_of_fund": 0.0001,
-      "quantity": 52614.0,
+      "quantity": -115000000.0,
       "market_value": null,
       "sector": ""
     },
@@ -156,11 +165,38 @@
       "sector": ""
     },
     {
+      "ticker": "KRON5842154",
+      "name": "KRONOS ACQUISITION HOLDI SR UNSECURED 144A 06/32 10.75",
+      "identifier": "KRON5842154",
+      "pct_of_fund": 0.0,
+      "quantity": 535000.0,
+      "market_value": null,
+      "sector": ""
+    },
+    {
+      "ticker": "NFE",
+      "name": "NEW FORTRESS ENERGY INC COMMON STOCK USD.01",
+      "identifier": "NFE",
+      "pct_of_fund": 0.0,
+      "quantity": 52614.0,
+      "market_value": null,
+      "sector": ""
+    },
+    {
       "ticker": "TYH27",
       "name": "US 10YR NOTE (CBT)MAR27 XCBT 20270319",
       "identifier": "TYH27",
       "pct_of_fund": 0.0,
       "quantity": 17700000.0,
+      "market_value": null,
+      "sector": ""
+    },
+    {
+      "ticker": "USH27",
+      "name": "US LONG BOND(CBT) MAR27 XCBT 20270319",
+      "identifier": "USH27",
+      "pct_of_fund": 0.0,
+      "quantity": 46800000.0,
       "market_value": null,
       "sector": ""
     },
@@ -183,29 +219,20 @@
       "sector": ""
     },
     {
+      "ticker": "TUH27",
+      "name": "US 2YR NOTE (CBT) MAR27 XCBT 20270331",
+      "identifier": "TUH27",
+      "pct_of_fund": -0.0001,
+      "quantity": 425600000.0,
+      "market_value": null,
+      "sector": ""
+    },
+    {
       "ticker": "FVH27",
       "name": "US 5YR NOTE (CBT) MAR27 XCBT 20270331",
       "identifier": "FVH27",
       "pct_of_fund": -0.0001,
-      "quantity": 144000000.0,
-      "market_value": null,
-      "sector": ""
-    },
-    {
-      "ticker": "USH27",
-      "name": "US LONG BOND(CBT) MAR27 XCBT 20270319",
-      "identifier": "USH27",
-      "pct_of_fund": -0.0001,
-      "quantity": 46800000.0,
-      "market_value": null,
-      "sector": ""
-    },
-    {
-      "ticker": "TUH27",
-      "name": "US 2YR NOTE (CBT) MAR27 XCBT 20270331",
-      "identifier": "TUH27",
-      "pct_of_fund": -0.0002,
-      "quantity": 425600000.0,
+      "quantity": 194000000.0,
       "market_value": null,
       "sector": ""
     }
