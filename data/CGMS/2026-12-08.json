@@ -6,8 +6,8 @@
       "ticker": "CMQXX",
       "name": "CAPITAL GROUP CENTRAL CASH FUN CAPITAL GROUP CNTRL CSH M",
       "identifier": "CMQXX",
-      "pct_of_fund": 0.0334,
-      "quantity": 1910197.98,
+      "pct_of_fund": 0.0342,
+      "quantity": 1950526.05,
       "market_value": null,
       "sector": ""
     },
@@ -15,7 +15,7 @@
       "ticker": "JNSTT6482354",
       "name": "JANE STREET GRP/JSG FIN SR SECURED 144A 08/31 7.294",
       "identifier": "JNSTT6482354",
-      "pct_of_fund": 0.0029,
+      "pct_of_fund": 0.003,
       "quantity": 16500000.0,
       "market_value": null,
       "sector": ""
@@ -39,20 +39,20 @@
       "sector": ""
     },
     {
-      "ticker": "ORCL",
-      "name": "ORACLE CORP PREFERRED STOCK 01/29 6.5",
-      "identifier": "ORCL",
-      "pct_of_fund": 0.0009,
-      "quantity": 147600.0,
+      "ticker": "NFEGP",
+      "name": "NEW FORTRESS ENERGY INC PREFERRED STOCK 09/29 3",
+      "identifier": "NFEGP",
+      "pct_of_fund": 0.0008,
+      "quantity": 12180.0,
       "market_value": null,
       "sector": ""
     },
     {
-      "ticker": "NFEGP",
-      "name": "NEW FORTRESS ENERGY INC PREFERRED STOCK 09/29 3",
-      "identifier": "NFEGP",
-      "pct_of_fund": 0.0007,
-      "quantity": 12180.0,
+      "ticker": "ORCL",
+      "name": "ORACLE CORP PREFERRED STOCK 01/29 6.5",
+      "identifier": "ORCL",
+      "pct_of_fund": 0.0008,
+      "quantity": 147600.0,
       "market_value": null,
       "sector": ""
     },
@@ -71,15 +71,6 @@
       "identifier": "GOOGN",
       "pct_of_fund": 0.0004,
       "quantity": 53000.0,
-      "market_value": null,
-      "sector": ""
-    },
-    {
-      "ticker": "BCO6588213",
-      "name": "BRINK S CO/THE COMPANY GUAR 144A 12/33 7.5",
-      "identifier": "BCO6588213",
-      "pct_of_fund": 0.0004,
-      "quantity": 2065000.0,
       "market_value": null,
       "sector": ""
     },
@@ -116,15 +107,6 @@
       "identifier": "BCO6588215",
       "pct_of_fund": 0.0002,
       "quantity": 1110000.0,
-      "market_value": null,
-      "sector": ""
-    },
-    {
-      "ticker": "ILDH6589021",
-      "name": "ILIAD HOLDING SAS SR SECURED 144A 12/33 8",
-      "identifier": "ILDH6589021",
-      "pct_of_fund": 0.0002,
-      "quantity": 860000.0,
       "market_value": null,
       "sector": ""
     },
@@ -192,6 +174,15 @@
       "sector": ""
     },
     {
+      "ticker": "FVH27",
+      "name": "US 5YR NOTE (CBT) MAR27 XCBT 20270331",
+      "identifier": "FVH27",
+      "pct_of_fund": 0.0,
+      "quantity": 194000000.0,
+      "market_value": null,
+      "sector": ""
+    },
+    {
       "ticker": "USH27",
       "name": "US LONG BOND(CBT) MAR27 XCBT 20270319",
       "identifier": "USH27",
@@ -224,15 +215,6 @@
       "identifier": "TUH27",
       "pct_of_fund": -0.0001,
       "quantity": 425600000.0,
-      "market_value": null,
-      "sector": ""
-    },
-    {
-      "ticker": "FVH27",
-      "name": "US 5YR NOTE (CBT) MAR27 XCBT 20270331",
-      "identifier": "FVH27",
-      "pct_of_fund": -0.0001,
-      "quantity": 194000000.0,
       "market_value": null,
       "sector": ""
     }
