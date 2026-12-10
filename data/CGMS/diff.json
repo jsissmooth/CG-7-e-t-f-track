@@ -1,7 +1,7 @@
 {
-  "date": "2026-12-08",
+  "date": "2026-12-10",
   "ticker": "CGMS",
-  "prior_date": "2026-12-07",
+  "prior_date": "2026-12-08",
   "diff": [
     {
       "ticker": "AULH27",
@@ -22,26 +22,12 @@
       "name": "BRINK S CO/THE COMPANY GUAR 144A 12/29 6.875",
       "identifier": "BCO6588211",
       "sector": "",
-      "status": "added",
-      "quantity_today": 1370000.0,
-      "quantity_prior": null,
-      "quantity_pct_change": null,
-      "pct_of_fund_today": 0.0002,
-      "pct_of_fund_prior": null,
-      "pct_of_fund_change": null,
-      "market_value_today": null
-    },
-    {
-      "ticker": "BCO6588213",
-      "name": "BRINK S CO/THE COMPANY GUAR 144A 12/33 7.5",
-      "identifier": "BCO6588213",
-      "sector": "",
       "status": "removed",
       "quantity_today": null,
-      "quantity_prior": 2065000.0,
+      "quantity_prior": 1370000.0,
       "quantity_pct_change": null,
       "pct_of_fund_today": null,
-      "pct_of_fund_prior": 0.0004,
+      "pct_of_fund_prior": 0.0002,
       "pct_of_fund_change": null,
       "market_value_today": null
     },
@@ -50,11 +36,25 @@
       "name": "BRINK S CO/THE COMPANY GUAR 144A 12/31 7.25",
       "identifier": "BCO6588215",
       "sector": "",
-      "status": "added",
+      "status": "unchanged",
       "quantity_today": 1110000.0,
+      "quantity_prior": 1110000.0,
+      "quantity_pct_change": 0.0,
+      "pct_of_fund_today": 0.0002,
+      "pct_of_fund_prior": 0.0002,
+      "pct_of_fund_change": 0.0,
+      "market_value_today": null
+    },
+    {
+      "ticker": "BYD6591798",
+      "name": "BOYD GAMING CORP SR UNSECURED 144A 01/34 6.75",
+      "identifier": "BYD6591798",
+      "sector": "",
+      "status": "added",
+      "quantity_today": 2280000.0,
       "quantity_prior": null,
       "quantity_pct_change": null,
-      "pct_of_fund_today": 0.0002,
+      "pct_of_fund_today": 0.0004,
       "pct_of_fund_prior": null,
       "pct_of_fund_change": null,
       "market_value_today": null
@@ -65,12 +65,12 @@
       "identifier": "CMQXX",
       "sector": "",
       "status": "changed",
-      "quantity_today": 1950526.05,
-      "quantity_prior": 1902077.98,
-      "quantity_pct_change": 2.5471,
-      "pct_of_fund_today": 0.0342,
-      "pct_of_fund_prior": 0.0334,
-      "pct_of_fund_change": 0.0008,
+      "quantity_today": 1787693.48,
+      "quantity_prior": 1950526.05,
+      "quantity_pct_change": -8.3481,
+      "pct_of_fund_today": 0.0313,
+      "pct_of_fund_prior": 0.0342,
+      "pct_of_fund_change": -0.0029,
       "market_value_today": null
     },
     {
@@ -102,17 +102,31 @@
       "market_value_today": null
     },
     {
+      "ticker": "FMXL6257004",
+      "name": "FXI HOLDINGS INC SR SECURED 144A 11/29 14",
+      "identifier": "FMXL6257004",
+      "sector": "",
+      "status": "added",
+      "quantity_today": 2684664.0,
+      "quantity_prior": null,
+      "quantity_pct_change": null,
+      "pct_of_fund_today": 0.0001,
+      "pct_of_fund_prior": null,
+      "pct_of_fund_change": null,
+      "market_value_today": null
+    },
+    {
       "ticker": "FVH27",
       "name": "US 5YR NOTE (CBT) MAR27 XCBT 20270331",
       "identifier": "FVH27",
       "sector": "",
-      "status": "changed",
+      "status": "unchanged",
       "quantity_today": 194000000.0,
-      "quantity_prior": 144000000.0,
-      "quantity_pct_change": 34.7222,
+      "quantity_prior": 194000000.0,
+      "quantity_pct_change": 0.0,
       "pct_of_fund_today": 0,
-      "pct_of_fund_prior": -0.0001,
-      "pct_of_fund_change": 0.0001,
+      "pct_of_fund_prior": 0,
+      "pct_of_fund_change": 0,
       "market_value_today": null
     },
     {
@@ -152,9 +166,9 @@
       "quantity_today": 16500000.0,
       "quantity_prior": 16500000.0,
       "quantity_pct_change": 0.0,
-      "pct_of_fund_today": 0.003,
-      "pct_of_fund_prior": 0.0029,
-      "pct_of_fund_change": 0.0001,
+      "pct_of_fund_today": 0.0029,
+      "pct_of_fund_prior": 0.003,
+      "pct_of_fund_change": -0.0001,
       "market_value_today": null
     },
     {
@@ -190,13 +204,13 @@
       "name": "KRONOS ACQUISITION HOLDI SR UNSECURED 144A 06/32 10.75",
       "identifier": "KRON5842154",
       "sector": "",
-      "status": "added",
+      "status": "unchanged",
       "quantity_today": 535000.0,
-      "quantity_prior": null,
-      "quantity_pct_change": null,
+      "quantity_prior": 535000.0,
+      "quantity_pct_change": 0.0,
       "pct_of_fund_today": 0,
-      "pct_of_fund_prior": null,
-      "pct_of_fund_change": null,
+      "pct_of_fund_prior": 0,
+      "pct_of_fund_change": 0,
       "market_value_today": null
     },
     {
@@ -209,8 +223,8 @@
       "quantity_prior": 52614.0,
       "quantity_pct_change": 0.0,
       "pct_of_fund_today": 0,
-      "pct_of_fund_prior": 0.0001,
-      "pct_of_fund_change": -0.0001,
+      "pct_of_fund_prior": 0,
+      "pct_of_fund_change": 0,
       "market_value_today": null
     },
     {
@@ -222,23 +236,9 @@
       "quantity_today": 12180.0,
       "quantity_prior": 12180.0,
       "quantity_pct_change": 0.0,
-      "pct_of_fund_today": 0.0008,
-      "pct_of_fund_prior": 0.0007,
-      "pct_of_fund_change": 0.0001,
-      "market_value_today": null
-    },
-    {
-      "ticker": "OMI6430341",
-      "name": "ACCENDRA HEALTH INC SR SECURED 144A 06/32 9",
-      "identifier": "OMI6430341",
-      "sector": "",
-      "status": "removed",
-      "quantity_today": null,
-      "quantity_prior": 5791578.0,
-      "quantity_pct_change": null,
-      "pct_of_fund_today": null,
-      "pct_of_fund_prior": 0.0007,
-      "pct_of_fund_change": null,
+      "pct_of_fund_today": 0.0007,
+      "pct_of_fund_prior": 0.0008,
+      "pct_of_fund_change": -0.0001,
       "market_value_today": null
     },
     {
@@ -250,9 +250,9 @@
       "quantity_today": 147600.0,
       "quantity_prior": 147600.0,
       "quantity_pct_change": 0.0,
-      "pct_of_fund_today": 0.0008,
-      "pct_of_fund_prior": 0.0009,
-      "pct_of_fund_change": -0.0001,
+      "pct_of_fund_today": 0.0009,
+      "pct_of_fund_prior": 0.0008,
+      "pct_of_fund_change": 0.0001,
       "market_value_today": null
     },
     {
@@ -307,8 +307,8 @@
       "quantity_prior": -115000000.0,
       "quantity_pct_change": -0.0,
       "pct_of_fund_today": 0.0001,
-      "pct_of_fund_prior": 0.0002,
-      "pct_of_fund_change": -0.0001,
+      "pct_of_fund_prior": 0.0001,
+      "pct_of_fund_change": 0.0,
       "market_value_today": null
     },
     {
@@ -321,8 +321,8 @@
       "quantity_prior": 425600000.0,
       "quantity_pct_change": 0.0,
       "pct_of_fund_today": -0.0001,
-      "pct_of_fund_prior": -0.0002,
-      "pct_of_fund_change": 0.0001,
+      "pct_of_fund_prior": -0.0001,
+      "pct_of_fund_change": 0.0,
       "market_value_today": null
     },
     {
@@ -349,8 +349,8 @@
       "quantity_prior": 46800000.0,
       "quantity_pct_change": 0.0,
       "pct_of_fund_today": 0,
-      "pct_of_fund_prior": -0.0001,
-      "pct_of_fund_change": 0.0001,
+      "pct_of_fund_prior": 0,
+      "pct_of_fund_change": 0,
       "market_value_today": null
     },
     {

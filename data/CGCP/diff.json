@@ -1,7 +1,7 @@
 {
-  "date": "2026-12-08",
+  "date": "2026-12-10",
   "ticker": "CGCP",
-  "prior_date": "2026-12-07",
+  "prior_date": "2026-12-08",
   "diff": [
     {
       "ticker": "AULH27",
@@ -13,8 +13,22 @@
       "quantity_prior": -328900000.0,
       "quantity_pct_change": -0.0,
       "pct_of_fund_today": -0.0002,
-      "pct_of_fund_prior": 0.0001,
-      "pct_of_fund_change": -0.0003,
+      "pct_of_fund_prior": -0.0002,
+      "pct_of_fund_change": 0.0,
+      "market_value_today": null
+    },
+    {
+      "ticker": "BYD6591798",
+      "name": "BOYD GAMING CORP SR UNSECURED 144A 01/34 6.75",
+      "identifier": "BYD6591798",
+      "sector": "",
+      "status": "added",
+      "quantity_today": 1750000.0,
+      "quantity_prior": null,
+      "quantity_pct_change": null,
+      "pct_of_fund_today": 0.0002,
+      "pct_of_fund_prior": null,
+      "pct_of_fund_change": null,
       "market_value_today": null
     },
     {
@@ -23,12 +37,26 @@
       "identifier": "CMQXX",
       "sector": "",
       "status": "changed",
-      "quantity_today": 9165874.4,
-      "quantity_prior": 9244690.43,
-      "quantity_pct_change": -0.8526,
-      "pct_of_fund_today": 0.1058,
-      "pct_of_fund_prior": 0.1071,
-      "pct_of_fund_change": -0.0013,
+      "quantity_today": 9116034.44,
+      "quantity_prior": 9165874.4,
+      "quantity_pct_change": -0.5438,
+      "pct_of_fund_today": 0.1054,
+      "pct_of_fund_prior": 0.1058,
+      "pct_of_fund_change": -0.0004,
+      "market_value_today": null
+    },
+    {
+      "ticker": "FMXL6257004",
+      "name": "FXI HOLDINGS INC SR SECURED 144A 11/29 14",
+      "identifier": "FMXL6257004",
+      "sector": "",
+      "status": "added",
+      "quantity_today": 2462943.0,
+      "quantity_prior": null,
+      "quantity_pct_change": null,
+      "pct_of_fund_today": 0.0001,
+      "pct_of_fund_prior": null,
+      "pct_of_fund_change": null,
       "market_value_today": null
     },
     {
@@ -40,9 +68,9 @@
       "quantity_today": 865100000.0,
       "quantity_prior": 865100000.0,
       "quantity_pct_change": 0.0,
-      "pct_of_fund_today": -0.0001,
-      "pct_of_fund_prior": -0.0005,
-      "pct_of_fund_change": 0.0004,
+      "pct_of_fund_today": -0.0002,
+      "pct_of_fund_prior": -0.0001,
+      "pct_of_fund_change": -0.0001,
       "market_value_today": null
     },
     {
@@ -92,13 +120,13 @@
       "name": "KRONOS ACQUISITION HOLDI SR UNSECURED 144A 06/32 10.75",
       "identifier": "KRON5842154",
       "sector": "",
-      "status": "added",
+      "status": "unchanged",
       "quantity_today": 905000.0,
-      "quantity_prior": null,
-      "quantity_pct_change": null,
+      "quantity_prior": 905000.0,
+      "quantity_pct_change": 0.0,
       "pct_of_fund_today": 0,
-      "pct_of_fund_prior": null,
-      "pct_of_fund_change": null,
+      "pct_of_fund_prior": 0,
+      "pct_of_fund_change": 0,
       "market_value_today": null
     },
     {
@@ -127,20 +155,6 @@
       "pct_of_fund_today": 0.0003,
       "pct_of_fund_prior": 0.0003,
       "pct_of_fund_change": 0.0,
-      "market_value_today": null
-    },
-    {
-      "ticker": "OMI6430341",
-      "name": "ACCENDRA HEALTH INC SR SECURED 144A 06/32 9",
-      "identifier": "OMI6430341",
-      "sector": "",
-      "status": "removed",
-      "quantity_today": null,
-      "quantity_prior": 4924170.0,
-      "quantity_pct_change": null,
-      "pct_of_fund_today": null,
-      "pct_of_fund_prior": 0.0004,
-      "pct_of_fund_change": null,
       "market_value_today": null
     },
     {
@@ -181,8 +195,8 @@
       "quantity_prior": -502200000.0,
       "quantity_pct_change": -0.0,
       "pct_of_fund_today": 0.0003,
-      "pct_of_fund_prior": 0.0006,
-      "pct_of_fund_change": -0.0003,
+      "pct_of_fund_prior": 0.0003,
+      "pct_of_fund_change": 0.0,
       "market_value_today": null
     },
     {
@@ -194,9 +208,9 @@
       "quantity_today": 1336000000.0,
       "quantity_prior": 1336000000.0,
       "quantity_pct_change": 0.0,
-      "pct_of_fund_today": -0.0001,
-      "pct_of_fund_prior": -0.0004,
-      "pct_of_fund_change": 0.0003,
+      "pct_of_fund_today": -0.0002,
+      "pct_of_fund_prior": -0.0001,
+      "pct_of_fund_change": -0.0001,
       "market_value_today": null
     },
     {
@@ -209,8 +223,8 @@
       "quantity_prior": 821700000.0,
       "quantity_pct_change": 0.0,
       "pct_of_fund_today": 0,
-      "pct_of_fund_prior": -0.0005,
-      "pct_of_fund_change": 0.0005,
+      "pct_of_fund_prior": 0,
+      "pct_of_fund_change": 0,
       "market_value_today": null
     },
     {
@@ -223,8 +237,8 @@
       "quantity_prior": 81500000.0,
       "quantity_pct_change": 0.0,
       "pct_of_fund_today": 0,
-      "pct_of_fund_prior": -0.0001,
-      "pct_of_fund_change": 0.0001,
+      "pct_of_fund_prior": 0,
+      "pct_of_fund_change": 0,
       "market_value_today": null
     }
   ]
