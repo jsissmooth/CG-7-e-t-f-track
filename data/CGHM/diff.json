@@ -1,7 +1,7 @@
 {
-  "date": "2026-12-10",
+  "date": "2026-12-11",
   "ticker": "CGHM",
-  "prior_date": "2026-12-08",
+  "prior_date": "2026-12-10",
   "diff": [
     {
       "ticker": "FVH27",
@@ -15,6 +15,20 @@
       "pct_of_fund_today": 0,
       "pct_of_fund_prior": 0,
       "pct_of_fund_change": 0,
+      "market_value_today": null
+    },
+    {
+      "ticker": "TNH27",
+      "name": "US 10YR ULTRA FUT MAR27 XCBT 20270319",
+      "identifier": "TNH27",
+      "sector": "",
+      "status": "added",
+      "quantity_today": -10000000.0,
+      "quantity_prior": null,
+      "quantity_pct_change": null,
+      "pct_of_fund_today": 0,
+      "pct_of_fund_prior": null,
+      "pct_of_fund_change": null,
       "market_value_today": null
     }
   ]
