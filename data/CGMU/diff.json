@@ -1,8 +1,22 @@
 {
-  "date": "2026-12-11",
+  "date": "2026-12-14",
   "ticker": "CGMU",
-  "prior_date": "2026-12-10",
+  "prior_date": "2026-12-11",
   "diff": [
+    {
+      "ticker": "TUH27",
+      "name": "US 2YR NOTE (CBT) MAR27 XCBT 20270331",
+      "identifier": "TUH27",
+      "sector": "",
+      "status": "added",
+      "quantity_today": 7800000.0,
+      "quantity_prior": null,
+      "quantity_pct_change": null,
+      "pct_of_fund_today": 0,
+      "pct_of_fund_prior": null,
+      "pct_of_fund_change": null,
+      "market_value_today": null
+    },
     {
       "ticker": "TYH27",
       "name": "US 10YR NOTE (CBT)MAR27 XCBT 20270319",
