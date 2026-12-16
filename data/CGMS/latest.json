@@ -1,13 +1,13 @@
 {
-  "date": "2026-12-15",
+  "date": "2026-12-16",
   "ticker": "CGMS",
   "holdings": [
     {
       "ticker": "CMQXX",
       "name": "CAPITAL GROUP CENTRAL CASH FUN CAPITAL GROUP CNTRL CSH M",
       "identifier": "CMQXX",
-      "pct_of_fund": 0.0379,
-      "quantity": 2186273.87,
+      "pct_of_fund": 0.036,
+      "quantity": 2086623.94,
       "market_value": null,
       "sector": ""
     },
@@ -39,6 +39,15 @@
       "sector": ""
     },
     {
+      "ticker": "NFEGP",
+      "name": "NEW FORTRESS ENERGY INC PREFERRED STOCK 09/29 3",
+      "identifier": "NFEGP",
+      "pct_of_fund": 0.0008,
+      "quantity": 12180.0,
+      "market_value": null,
+      "sector": ""
+    },
+    {
       "ticker": "ORCL",
       "name": "ORACLE CORP PREFERRED STOCK 01/29 6.5",
       "identifier": "ORCL",
@@ -57,11 +66,11 @@
       "sector": ""
     },
     {
-      "ticker": "NFEGP",
-      "name": "NEW FORTRESS ENERGY INC PREFERRED STOCK 09/29 3",
-      "identifier": "NFEGP",
-      "pct_of_fund": 0.0007,
-      "quantity": 12180.0,
+      "ticker": "FMXL6251498",
+      "name": "FXI HOLDINGS INC SR SECURED 144A 11/30 11",
+      "identifier": "FMXL6251498",
+      "pct_of_fund": 0.0006,
+      "quantity": 3946348.0,
       "market_value": null,
       "sector": ""
     },
@@ -102,11 +111,20 @@
       "sector": ""
     },
     {
-      "ticker": "SATS4486279",
-      "name": "HUGHES SATELLITE SYSTEMS SR SECURED 08/26 5.25",
-      "identifier": "SATS4486279",
-      "pct_of_fund": 0.0002,
-      "quantity": 1663000.0,
+      "ticker": "TUH27",
+      "name": "US 2YR NOTE (CBT) MAR27 XCBT 20270331",
+      "identifier": "TUH27",
+      "pct_of_fund": 0.0001,
+      "quantity": 461600000.0,
+      "market_value": null,
+      "sector": ""
+    },
+    {
+      "ticker": "FVH27",
+      "name": "US 5YR NOTE (CBT) MAR27 XCBT 20270331",
+      "identifier": "FVH27",
+      "pct_of_fund": 0.0001,
+      "quantity": 109200000.0,
       "market_value": null,
       "sector": ""
     },
@@ -125,15 +143,6 @@
       "identifier": "AULH27",
       "pct_of_fund": 0.0001,
       "quantity": 31900000.0,
-      "market_value": null,
-      "sector": ""
-    },
-    {
-      "ticker": "SRA98L26",
-      "name": "3 MONTH SOFR OPT  DEC26C 98 EXP 12/11/2026",
-      "identifier": "SRA98L26",
-      "pct_of_fund": 0.0,
-      "quantity": 495000.0,
       "market_value": null,
       "sector": ""
     },
@@ -179,24 +188,6 @@
       "identifier": "TYH27",
       "pct_of_fund": 0.0,
       "quantity": 17700000.0,
-      "market_value": null,
-      "sector": ""
-    },
-    {
-      "ticker": "TUH27",
-      "name": "US 2YR NOTE (CBT) MAR27 XCBT 20270331",
-      "identifier": "TUH27",
-      "pct_of_fund": 0.0,
-      "quantity": 461600000.0,
-      "market_value": null,
-      "sector": ""
-    },
-    {
-      "ticker": "FVH27",
-      "name": "US 5YR NOTE (CBT) MAR27 XCBT 20270331",
-      "identifier": "FVH27",
-      "pct_of_fund": 0.0,
-      "quantity": 109200000.0,
       "market_value": null,
       "sector": ""
     },
