@@ -1,7 +1,7 @@
 {
-  "date": "2026-12-16",
+  "date": "2026-12-17",
   "ticker": "CGHY",
-  "prior_date": "2026-12-15",
+  "prior_date": "2026-12-16",
   "diff": [
     {
       "ticker": "BApA",
@@ -27,8 +27,8 @@
       "quantity_prior": 4580.0,
       "quantity_pct_change": 0.0,
       "pct_of_fund_today": 0.0009,
-      "pct_of_fund_prior": 0.001,
-      "pct_of_fund_change": -0.0001,
+      "pct_of_fund_prior": 0.0009,
+      "pct_of_fund_change": 0.0,
       "market_value_today": null
     },
     {
@@ -37,12 +37,12 @@
       "identifier": "CMQXX",
       "sector": "",
       "status": "changed",
-      "quantity_today": 117566.17,
-      "quantity_prior": 111024.87,
-      "quantity_pct_change": 5.8917,
-      "pct_of_fund_today": 0.0839,
-      "pct_of_fund_prior": 0.0792,
-      "pct_of_fund_change": 0.0047,
+      "quantity_today": 107204.1,
+      "quantity_prior": 117566.17,
+      "quantity_pct_change": -8.8138,
+      "pct_of_fund_today": 0.0766,
+      "pct_of_fund_prior": 0.0839,
+      "pct_of_fund_change": -0.0073,
       "market_value_today": null
     },
     {
@@ -138,9 +138,9 @@
       "quantity_today": 128.0,
       "quantity_prior": 128.0,
       "quantity_pct_change": 0.0,
-      "pct_of_fund_today": 0.0004,
-      "pct_of_fund_prior": 0.0003,
-      "pct_of_fund_change": 0.0001,
+      "pct_of_fund_today": 0.0003,
+      "pct_of_fund_prior": 0.0004,
+      "pct_of_fund_change": -0.0001,
       "market_value_today": null
     },
     {
@@ -167,22 +167,8 @@
       "quantity_prior": 98000.0,
       "quantity_pct_change": 0.0,
       "pct_of_fund_today": 0.0005,
-      "pct_of_fund_prior": 0.0004,
-      "pct_of_fund_change": 0.0001,
-      "market_value_today": null
-    },
-    {
-      "ticker": "SATS4486279",
-      "name": "HUGHES SATELLITE SYSTEMS SR SECURED 08/26 5.25",
-      "identifier": "SATS4486279",
-      "sector": "",
-      "status": "removed",
-      "quantity_today": null,
-      "quantity_prior": 75000.0,
-      "quantity_pct_change": null,
-      "pct_of_fund_today": null,
       "pct_of_fund_prior": 0.0005,
-      "pct_of_fund_change": null,
+      "pct_of_fund_change": 0.0,
       "market_value_today": null
     },
     {

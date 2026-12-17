@@ -1,7 +1,7 @@
 {
-  "date": "2026-12-16",
+  "date": "2026-12-17",
   "ticker": "CGMS",
-  "prior_date": "2026-12-15",
+  "prior_date": "2026-12-16",
   "diff": [
     {
       "ticker": "AULH27",
@@ -18,17 +18,31 @@
       "market_value_today": null
     },
     {
+      "ticker": "BWY5789657",
+      "name": "MAUSER PACKAGING SOLUT SR SECURED 144A 04/27 7.875",
+      "identifier": "BWY5789657",
+      "sector": "",
+      "status": "added",
+      "quantity_today": 2290000.0,
+      "quantity_prior": null,
+      "quantity_pct_change": null,
+      "pct_of_fund_today": 0.0004,
+      "pct_of_fund_prior": null,
+      "pct_of_fund_change": null,
+      "market_value_today": null
+    },
+    {
       "ticker": "CMQXX",
       "name": "CAPITAL GROUP CENTRAL CASH FUN CAPITAL GROUP CNTRL CSH M",
       "identifier": "CMQXX",
       "sector": "",
       "status": "changed",
-      "quantity_today": 2256257.87,
-      "quantity_prior": 2186273.87,
-      "quantity_pct_change": 3.2011,
-      "pct_of_fund_today": 0.0389,
-      "pct_of_fund_prior": 0.0379,
-      "pct_of_fund_change": 0.001,
+      "quantity_today": 2319340.48,
+      "quantity_prior": 2256257.87,
+      "quantity_pct_change": 2.7959,
+      "pct_of_fund_today": 0.0401,
+      "pct_of_fund_prior": 0.0389,
+      "pct_of_fund_change": 0.0012,
       "market_value_today": null
     },
     {
@@ -64,13 +78,13 @@
       "name": "FXI HOLDINGS INC SR SECURED 144A 11/30 11",
       "identifier": "FMXL6251498",
       "sector": "",
-      "status": "added",
+      "status": "unchanged",
       "quantity_today": 3946348.0,
-      "quantity_prior": null,
-      "quantity_pct_change": null,
+      "quantity_prior": 3946348.0,
+      "quantity_pct_change": 0.0,
       "pct_of_fund_today": 0.0006,
-      "pct_of_fund_prior": null,
-      "pct_of_fund_change": null,
+      "pct_of_fund_prior": 0.0006,
+      "pct_of_fund_change": 0.0,
       "market_value_today": null
     },
     {
@@ -83,8 +97,8 @@
       "quantity_prior": 109200000.0,
       "quantity_pct_change": 0.0,
       "pct_of_fund_today": 0.0001,
-      "pct_of_fund_prior": 0,
-      "pct_of_fund_change": 0.0001,
+      "pct_of_fund_prior": 0.0001,
+      "pct_of_fund_change": 0.0,
       "market_value_today": null
     },
     {
@@ -195,8 +209,8 @@
       "quantity_prior": 12180.0,
       "quantity_pct_change": 0.0,
       "pct_of_fund_today": 0.0008,
-      "pct_of_fund_prior": 0.0007,
-      "pct_of_fund_change": 0.0001,
+      "pct_of_fund_prior": 0.0008,
+      "pct_of_fund_change": 0.0,
       "market_value_today": null
     },
     {
@@ -204,13 +218,13 @@
       "name": "ACCENDRA HEALTH INC SECURED 144A 06/33 9.75",
       "identifier": "OMI6438243",
       "sector": "",
-      "status": "added",
+      "status": "unchanged",
       "quantity_today": 986320.0,
-      "quantity_prior": null,
-      "quantity_pct_change": null,
+      "quantity_prior": 986320.0,
+      "quantity_pct_change": 0.0,
       "pct_of_fund_today": 0,
-      "pct_of_fund_prior": null,
-      "pct_of_fund_change": null,
+      "pct_of_fund_prior": 0,
+      "pct_of_fund_change": 0,
       "market_value_today": null
     },
     {
@@ -223,8 +237,8 @@
       "quantity_prior": 147600.0,
       "quantity_pct_change": 0.0,
       "pct_of_fund_today": 0.0009,
-      "pct_of_fund_prior": 0.0008,
-      "pct_of_fund_change": 0.0001,
+      "pct_of_fund_prior": 0.0009,
+      "pct_of_fund_change": 0.0,
       "market_value_today": null
     },
     {
@@ -232,41 +246,13 @@
       "name": "HUGHES SATELLITE SYSTEMS COMPANY GUAR 08/26 6.625",
       "identifier": "SATS4486277",
       "sector": "",
-      "status": "changed",
+      "status": "unchanged",
       "quantity_today": 4447000.0,
-      "quantity_prior": 4152000.0,
-      "quantity_pct_change": 7.105,
+      "quantity_prior": 4447000.0,
+      "quantity_pct_change": 0.0,
       "pct_of_fund_today": 0.0005,
-      "pct_of_fund_prior": 0.0004,
-      "pct_of_fund_change": 0.0001,
-      "market_value_today": null
-    },
-    {
-      "ticker": "SATS4486279",
-      "name": "HUGHES SATELLITE SYSTEMS SR SECURED 08/26 5.25",
-      "identifier": "SATS4486279",
-      "sector": "",
-      "status": "removed",
-      "quantity_today": null,
-      "quantity_prior": 1663000.0,
-      "quantity_pct_change": null,
-      "pct_of_fund_today": null,
-      "pct_of_fund_prior": 0.0002,
-      "pct_of_fund_change": null,
-      "market_value_today": null
-    },
-    {
-      "ticker": "SRA98L26",
-      "name": "3 MONTH SOFR OPT  DEC26C 98 EXP 12/11/2026",
-      "identifier": "SRA98L26",
-      "sector": "",
-      "status": "removed",
-      "quantity_today": null,
-      "quantity_prior": 495000.0,
-      "quantity_pct_change": null,
-      "pct_of_fund_today": null,
-      "pct_of_fund_prior": 0,
-      "pct_of_fund_change": null,
+      "pct_of_fund_prior": 0.0005,
+      "pct_of_fund_change": 0.0,
       "market_value_today": null
     },
     {
@@ -306,9 +292,9 @@
       "quantity_today": -110000000.0,
       "quantity_prior": -110000000.0,
       "quantity_pct_change": -0.0,
-      "pct_of_fund_today": -0.0002,
-      "pct_of_fund_prior": -0.0001,
-      "pct_of_fund_change": -0.0001,
+      "pct_of_fund_today": -0.0001,
+      "pct_of_fund_prior": -0.0002,
+      "pct_of_fund_change": 0.0001,
       "market_value_today": null
     },
     {
@@ -321,8 +307,8 @@
       "quantity_prior": 461600000.0,
       "quantity_pct_change": 0.0,
       "pct_of_fund_today": 0.0001,
-      "pct_of_fund_prior": 0,
-      "pct_of_fund_change": 0.0001,
+      "pct_of_fund_prior": 0.0001,
+      "pct_of_fund_change": 0.0,
       "market_value_today": null
     },
     {
