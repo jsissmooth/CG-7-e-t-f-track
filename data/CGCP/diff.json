@@ -1,7 +1,7 @@
 {
-  "date": "2026-12-17",
+  "date": "2026-12-18",
   "ticker": "CGCP",
-  "prior_date": "2026-12-16",
+  "prior_date": "2026-12-17",
   "diff": [
     {
       "ticker": "AULH27",
@@ -12,9 +12,9 @@
       "quantity_today": -328900000.0,
       "quantity_prior": -328900000.0,
       "quantity_pct_change": -0.0,
-      "pct_of_fund_today": -0.0007,
-      "pct_of_fund_prior": -0.001,
-      "pct_of_fund_change": 0.0003,
+      "pct_of_fund_today": -0.0002,
+      "pct_of_fund_prior": -0.0007,
+      "pct_of_fund_change": 0.0005,
       "market_value_today": null
     },
     {
@@ -23,12 +23,12 @@
       "identifier": "CMQXX",
       "sector": "",
       "status": "changed",
-      "quantity_today": 9242354.85,
-      "quantity_prior": 9466569.69,
-      "quantity_pct_change": -2.3685,
-      "pct_of_fund_today": 0.1064,
-      "pct_of_fund_prior": 0.1086,
-      "pct_of_fund_change": -0.0022,
+      "quantity_today": 9266829.75,
+      "quantity_prior": 9242354.85,
+      "quantity_pct_change": 0.2648,
+      "pct_of_fund_today": 0.1071,
+      "pct_of_fund_prior": 0.1064,
+      "pct_of_fund_change": 0.0007,
       "market_value_today": null
     },
     {
@@ -54,9 +54,9 @@
       "quantity_today": 915100000.0,
       "quantity_prior": 915100000.0,
       "quantity_pct_change": 0.0,
-      "pct_of_fund_today": 0.0004,
-      "pct_of_fund_prior": 0.0006,
-      "pct_of_fund_change": -0.0002,
+      "pct_of_fund_today": 0,
+      "pct_of_fund_prior": 0.0004,
+      "pct_of_fund_change": -0.0004,
       "market_value_today": null
     },
     {
@@ -144,6 +144,20 @@
       "market_value_today": null
     },
     {
+      "ticker": "OMI6430341",
+      "name": "ACCENDRA HEALTH INC SR SECURED 144A 06/32 9",
+      "identifier": "OMI6430341",
+      "sector": "",
+      "status": "added",
+      "quantity_today": 4924170.0,
+      "quantity_prior": null,
+      "quantity_pct_change": null,
+      "pct_of_fund_today": 0.0003,
+      "pct_of_fund_prior": null,
+      "pct_of_fund_change": null,
+      "market_value_today": null
+    },
+    {
       "ticker": "OMI6438243",
       "name": "ACCENDRA HEALTH INC SECURED 144A 06/33 9.75",
       "identifier": "OMI6438243",
@@ -194,8 +208,8 @@
       "quantity_today": -479200000.0,
       "quantity_prior": -479200000.0,
       "quantity_pct_change": -0.0,
-      "pct_of_fund_today": -0.0002,
-      "pct_of_fund_prior": -0.0005,
+      "pct_of_fund_today": 0.0001,
+      "pct_of_fund_prior": -0.0002,
       "pct_of_fund_change": 0.0003,
       "market_value_today": null
     },
@@ -208,9 +222,9 @@
       "quantity_today": 1336000000.0,
       "quantity_prior": 1336000000.0,
       "quantity_pct_change": 0.0,
-      "pct_of_fund_today": 0.0002,
+      "pct_of_fund_today": -0.0001,
       "pct_of_fund_prior": 0.0002,
-      "pct_of_fund_change": 0.0,
+      "pct_of_fund_change": -0.0003,
       "market_value_today": null
     },
     {
@@ -222,8 +236,8 @@
       "quantity_today": 612500000.0,
       "quantity_prior": 612500000.0,
       "quantity_pct_change": 0.0,
-      "pct_of_fund_today": 0.0004,
-      "pct_of_fund_prior": 0.0007,
+      "pct_of_fund_today": 0.0001,
+      "pct_of_fund_prior": 0.0004,
       "pct_of_fund_change": -0.0003,
       "market_value_today": null
     },
@@ -236,8 +250,8 @@
       "quantity_today": 81500000.0,
       "quantity_prior": 81500000.0,
       "quantity_pct_change": 0.0,
-      "pct_of_fund_today": 0.0001,
-      "pct_of_fund_prior": 0.0002,
+      "pct_of_fund_today": 0,
+      "pct_of_fund_prior": 0.0001,
       "pct_of_fund_change": -0.0001,
       "market_value_today": null
     }

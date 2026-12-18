@@ -1,22 +1,13 @@
 {
-  "date": "2026-12-17",
+  "date": "2026-12-18",
   "ticker": "CGUS",
   "holdings": [
     {
       "ticker": "MSFT",
       "name": "MICROSOFT CORP COMMON STOCK USD.00000625",
       "identifier": "MSFT",
-      "pct_of_fund": 0.0613,
-      "quantity": 1713818.0,
-      "market_value": null,
-      "sector": ""
-    },
-    {
-      "ticker": "AMZN",
-      "name": "AMAZON.COM INC COMMON STOCK USD.01",
-      "identifier": "AMZN",
-      "pct_of_fund": 0.0569,
-      "quantity": 2683938.0,
+      "pct_of_fund": 0.0617,
+      "quantity": 1718102.0,
       "market_value": null,
       "sector": ""
     },
@@ -24,8 +15,17 @@
       "ticker": "AVGO",
       "name": "BROADCOM INC COMMON STOCK",
       "identifier": "AVGO",
-      "pct_of_fund": 0.0561,
-      "quantity": 1835115.0,
+      "pct_of_fund": 0.0585,
+      "quantity": 1839723.0,
+      "market_value": null,
+      "sector": ""
+    },
+    {
+      "ticker": "AMZN",
+      "name": "AMAZON.COM INC COMMON STOCK USD.01",
+      "identifier": "AMZN",
+      "pct_of_fund": 0.0571,
+      "quantity": 2690670.0,
       "market_value": null,
       "sector": ""
     },
@@ -33,8 +33,8 @@
       "ticker": "META",
       "name": "META PLATFORMS INC CLASS A COMMON STOCK USD.000006",
       "identifier": "META",
-      "pct_of_fund": 0.0485,
-      "quantity": 844175.0,
+      "pct_of_fund": 0.0487,
+      "quantity": 846299.0,
       "market_value": null,
       "sector": ""
     },
@@ -42,8 +42,8 @@
       "ticker": "NVDA",
       "name": "NVIDIA CORP COMMON STOCK USD.001",
       "identifier": "NVDA",
-      "pct_of_fund": 0.0397,
-      "quantity": 3799878.0,
+      "pct_of_fund": 0.0429,
+      "quantity": 3809382.0,
       "market_value": null,
       "sector": ""
     },
@@ -51,89 +51,8 @@
       "ticker": "LLY",
       "name": "ELI LILLY + CO COMMON STOCK",
       "identifier": "LLY",
-      "pct_of_fund": 0.0367,
-      "quantity": 325852.0,
-      "market_value": null,
-      "sector": ""
-    },
-    {
-      "ticker": "GOOGL",
-      "name": "ALPHABET INC CL A COMMON STOCK USD.001",
-      "identifier": "GOOGL",
-      "pct_of_fund": 0.0242,
-      "quantity": 1074327.0,
-      "market_value": null,
-      "sector": ""
-    },
-    {
-      "ticker": "TSM",
-      "name": "TAIWAN SEMICONDUCTOR SP ADR ADR",
-      "identifier": "TSM",
-      "pct_of_fund": 0.0216,
-      "quantity": 766642.0,
-      "market_value": null,
-      "sector": ""
-    },
-    {
-      "ticker": "SBUX",
-      "name": "STARBUCKS CORP COMMON STOCK USD.001",
-      "identifier": "SBUX",
-      "pct_of_fund": 0.021,
-      "quantity": 2459578.0,
-      "market_value": null,
-      "sector": ""
-    },
-    {
-      "ticker": "RTX",
-      "name": "RTX CORP COMMON STOCK USD1.0",
-      "identifier": "RTX",
-      "pct_of_fund": 0.0209,
-      "quantity": 1255979.0,
-      "market_value": null,
-      "sector": ""
-    },
-    {
-      "ticker": "CSCO",
-      "name": "CISCO SYSTEMS INC COMMON STOCK USD.001",
-      "identifier": "CSCO",
-      "pct_of_fund": 0.0201,
-      "quantity": 1979829.0,
-      "market_value": null,
-      "sector": ""
-    },
-    {
-      "ticker": "VRTX",
-      "name": "VERTEX PHARMACEUTICALS INC COMMON STOCK USD.01",
-      "identifier": "VRTX",
-      "pct_of_fund": 0.0201,
-      "quantity": 458063.0,
-      "market_value": null,
-      "sector": ""
-    },
-    {
-      "ticker": "BATS",
-      "name": "BRITISH AMERICAN TOBACCO PLC COMMON STOCK",
-      "identifier": "BATS",
-      "pct_of_fund": 0.0189,
-      "quantity": 3943753.0,
-      "market_value": null,
-      "sector": ""
-    },
-    {
-      "ticker": "BLK",
-      "name": "BLACKROCK INC COMMON STOCK USD.01",
-      "identifier": "BLK",
-      "pct_of_fund": 0.0188,
-      "quantity": 204661.0,
-      "market_value": null,
-      "sector": ""
-    },
-    {
-      "ticker": "MA",
-      "name": "MASTERCARD INC   A COMMON STOCK USD.0001",
-      "identifier": "MA",
-      "pct_of_fund": 0.0186,
-      "quantity": 342028.0,
+      "pct_of_fund": 0.0354,
+      "quantity": 326680.0,
       "market_value": null,
       "sector": ""
     },
@@ -141,8 +60,89 @@
       "ticker": "CMQXX",
       "name": "CAPITAL GROUP CENTRAL CASH FUN CAPITAL GROUP CNTRL CSH M",
       "identifier": "CMQXX",
-      "pct_of_fund": 0.0176,
-      "quantity": 2084200.21,
+      "pct_of_fund": 0.0252,
+      "quantity": 3086730.72,
+      "market_value": null,
+      "sector": ""
+    },
+    {
+      "ticker": "GOOGL",
+      "name": "ALPHABET INC CL A COMMON STOCK USD.001",
+      "identifier": "GOOGL",
+      "pct_of_fund": 0.0247,
+      "quantity": 1077027.0,
+      "market_value": null,
+      "sector": ""
+    },
+    {
+      "ticker": "TSM",
+      "name": "TAIWAN SEMICONDUCTOR SP ADR ADR",
+      "identifier": "TSM",
+      "pct_of_fund": 0.0224,
+      "quantity": 768550.0,
+      "market_value": null,
+      "sector": ""
+    },
+    {
+      "ticker": "SBUX",
+      "name": "STARBUCKS CORP COMMON STOCK USD.001",
+      "identifier": "SBUX",
+      "pct_of_fund": 0.0207,
+      "quantity": 2465734.0,
+      "market_value": null,
+      "sector": ""
+    },
+    {
+      "ticker": "CSCO",
+      "name": "CISCO SYSTEMS INC COMMON STOCK USD.001",
+      "identifier": "CSCO",
+      "pct_of_fund": 0.0203,
+      "quantity": 1984797.0,
+      "market_value": null,
+      "sector": ""
+    },
+    {
+      "ticker": "RTX",
+      "name": "RTX CORP COMMON STOCK USD1.0",
+      "identifier": "RTX",
+      "pct_of_fund": 0.0202,
+      "quantity": 1259111.0,
+      "market_value": null,
+      "sector": ""
+    },
+    {
+      "ticker": "VRTX",
+      "name": "VERTEX PHARMACEUTICALS INC COMMON STOCK USD.01",
+      "identifier": "VRTX",
+      "pct_of_fund": 0.0198,
+      "quantity": 459215.0,
+      "market_value": null,
+      "sector": ""
+    },
+    {
+      "ticker": "BATS",
+      "name": "BRITISH AMERICAN TOBACCO PLC COMMON STOCK",
+      "identifier": "BATS",
+      "pct_of_fund": 0.0184,
+      "quantity": 3953617.0,
+      "market_value": null,
+      "sector": ""
+    },
+    {
+      "ticker": "BLK",
+      "name": "BLACKROCK INC COMMON STOCK USD.01",
+      "identifier": "BLK",
+      "pct_of_fund": 0.0183,
+      "quantity": 205165.0,
+      "market_value": null,
+      "sector": ""
+    },
+    {
+      "ticker": "MA",
+      "name": "MASTERCARD INC   A COMMON STOCK USD.0001",
+      "identifier": "MA",
+      "pct_of_fund": 0.0181,
+      "quantity": 342892.0,
       "market_value": null,
       "sector": ""
     },
@@ -150,17 +150,17 @@
       "ticker": "AAPL",
       "name": "APPLE INC COMMON STOCK USD.00001",
       "identifier": "AAPL",
-      "pct_of_fund": 0.0168,
-      "quantity": 606310.0,
+      "pct_of_fund": 0.0163,
+      "quantity": 607822.0,
       "market_value": null,
       "sector": ""
     },
     {
-      "ticker": "LIN",
-      "name": "LINDE PLC COMMON STOCK",
-      "identifier": "LIN",
-      "pct_of_fund": 0.0166,
-      "quantity": 401415.0,
+      "ticker": "ANET",
+      "name": "ARISTA NETWORKS INC COMMON STOCK USD.0001",
+      "identifier": "ANET",
+      "pct_of_fund": 0.0162,
+      "quantity": 903876.0,
       "market_value": null,
       "sector": ""
     },
@@ -169,25 +169,16 @@
       "name": "JPMORGAN CHASE + CO COMMON STOCK USD1.0",
       "identifier": "JPM",
       "pct_of_fund": 0.0162,
-      "quantity": 656448.0,
+      "quantity": 658104.0,
       "market_value": null,
       "sector": ""
     },
     {
-      "ticker": "ANET",
-      "name": "ARISTA NETWORKS INC COMMON STOCK USD.0001",
-      "identifier": "ANET",
-      "pct_of_fund": 0.0156,
-      "quantity": 901608.0,
-      "market_value": null,
-      "sector": ""
-    },
-    {
-      "ticker": "GOOG",
-      "name": "ALPHABET INC CL C COMMON STOCK USD.001",
-      "identifier": "GOOG",
-      "pct_of_fund": 0.0147,
-      "quantity": 660633.0,
+      "ticker": "LIN",
+      "name": "LINDE PLC COMMON STOCK",
+      "identifier": "LIN",
+      "pct_of_fund": 0.0162,
+      "quantity": 402423.0,
       "market_value": null,
       "sector": ""
     },
@@ -195,8 +186,26 @@
       "ticker": "APH",
       "name": "AMPHENOL CORP CL A COMMON STOCK USD.001",
       "identifier": "APH",
-      "pct_of_fund": 0.0147,
-      "quantity": 2361931.0,
+      "pct_of_fund": 0.015,
+      "quantity": 2367835.0,
+      "market_value": null,
+      "sector": ""
+    },
+    {
+      "ticker": "GOOG",
+      "name": "ALPHABET INC CL C COMMON STOCK USD.001",
+      "identifier": "GOOG",
+      "pct_of_fund": 0.0149,
+      "quantity": 662289.0,
+      "market_value": null,
+      "sector": ""
+    },
+    {
+      "ticker": "STX",
+      "name": "SEAGATE TECHNOLOGY HOLDINGS COMMON STOCK USD.00001",
+      "identifier": "STX",
+      "pct_of_fund": 0.0139,
+      "quantity": 270090.0,
       "market_value": null,
       "sector": ""
     },
@@ -204,8 +213,8 @@
       "ticker": "UBER",
       "name": "UBER TECHNOLOGIES INC COMMON STOCK USD.00001",
       "identifier": "UBER",
-      "pct_of_fund": 0.0141,
-      "quantity": 2865797.0,
+      "pct_of_fund": 0.0138,
+      "quantity": 2872961.0,
       "market_value": null,
       "sector": ""
     },
@@ -213,8 +222,8 @@
       "ticker": "GE",
       "name": "GENERAL ELECTRIC COMMON STOCK USD.01",
       "identifier": "GE",
-      "pct_of_fund": 0.0134,
-      "quantity": 495012.0,
+      "pct_of_fund": 0.0135,
+      "quantity": 496236.0,
       "market_value": null,
       "sector": ""
     },
@@ -223,34 +232,7 @@
       "name": "WELLS FARGO + CO COMMON STOCK USD1.666",
       "identifier": "WFC",
       "pct_of_fund": 0.0133,
-      "quantity": 2114620.0,
-      "market_value": null,
-      "sector": ""
-    },
-    {
-      "ticker": "STX",
-      "name": "SEAGATE TECHNOLOGY HOLDINGS COMMON STOCK USD.00001",
-      "identifier": "STX",
-      "pct_of_fund": 0.0129,
-      "quantity": 269406.0,
-      "market_value": null,
-      "sector": ""
-    },
-    {
-      "ticker": "NFLX",
-      "name": "NETFLIX INC COMMON STOCK USD.001",
-      "identifier": "NFLX",
-      "pct_of_fund": 0.0124,
-      "quantity": 2448429.0,
-      "market_value": null,
-      "sector": ""
-    },
-    {
-      "ticker": "ADP",
-      "name": "AUTOMATIC DATA PROCESSING COMMON STOCK USD.1",
-      "identifier": "ADP",
-      "pct_of_fund": 0.0122,
-      "quantity": 470620.0,
+      "quantity": 2119912.0,
       "market_value": null,
       "sector": ""
     },
@@ -258,26 +240,8 @@
       "ticker": "ENTG",
       "name": "ENTEGRIS INC COMMON STOCK USD.01",
       "identifier": "ENTG",
-      "pct_of_fund": 0.0122,
-      "quantity": 952267.0,
-      "market_value": null,
-      "sector": ""
-    },
-    {
-      "ticker": "CARR",
-      "name": "CARRIER GLOBAL CORP COMMON STOCK USD.01",
-      "identifier": "CARR",
-      "pct_of_fund": 0.0121,
-      "quantity": 2898697.0,
-      "market_value": null,
-      "sector": ""
-    },
-    {
-      "ticker": "RCL",
-      "name": "ROYAL CARIBBEAN CRUISES LTD COMMON STOCK USD.01",
-      "identifier": "RCL",
-      "pct_of_fund": 0.0118,
-      "quantity": 456778.0,
+      "pct_of_fund": 0.0126,
+      "quantity": 954643.0,
       "market_value": null,
       "sector": ""
     },
@@ -285,17 +249,44 @@
       "ticker": "AMAT",
       "name": "APPLIED MATERIALS INC COMMON STOCK USD.01",
       "identifier": "AMAT",
-      "pct_of_fund": 0.0117,
-      "quantity": 454214.0,
+      "pct_of_fund": 0.0122,
+      "quantity": 455330.0,
       "market_value": null,
       "sector": ""
     },
     {
-      "ticker": "CNQ",
-      "name": "CANADIAN NATURAL RESOURCES COMMON STOCK",
-      "identifier": "CNQ",
-      "pct_of_fund": 0.0109,
-      "quantity": 2996261.0,
+      "ticker": "NFLX",
+      "name": "NETFLIX INC COMMON STOCK USD.001",
+      "identifier": "NFLX",
+      "pct_of_fund": 0.0121,
+      "quantity": 2454549.0,
+      "market_value": null,
+      "sector": ""
+    },
+    {
+      "ticker": "ADP",
+      "name": "AUTOMATIC DATA PROCESSING COMMON STOCK USD.1",
+      "identifier": "ADP",
+      "pct_of_fund": 0.0118,
+      "quantity": 471808.0,
+      "market_value": null,
+      "sector": ""
+    },
+    {
+      "ticker": "CARR",
+      "name": "CARRIER GLOBAL CORP COMMON STOCK USD.01",
+      "identifier": "CARR",
+      "pct_of_fund": 0.0117,
+      "quantity": 2905969.0,
+      "market_value": null,
+      "sector": ""
+    },
+    {
+      "ticker": "RCL",
+      "name": "ROYAL CARIBBEAN CRUISES LTD COMMON STOCK USD.01",
+      "identifier": "RCL",
+      "pct_of_fund": 0.0115,
+      "quantity": 457930.0,
       "market_value": null,
       "sector": ""
     },
@@ -303,8 +294,17 @@
       "ticker": "GLW",
       "name": "CORNING INC COMMON STOCK USD.5",
       "identifier": "GLW",
-      "pct_of_fund": 0.0108,
-      "quantity": 1203784.0,
+      "pct_of_fund": 0.0111,
+      "quantity": 1206808.0,
+      "market_value": null,
+      "sector": ""
+    },
+    {
+      "ticker": "CNQ",
+      "name": "CANADIAN NATURAL RESOURCES COMMON STOCK",
+      "identifier": "CNQ",
+      "pct_of_fund": 0.0107,
+      "quantity": 3003749.0,
       "market_value": null,
       "sector": ""
     },
@@ -312,17 +312,8 @@
       "ticker": "PGR",
       "name": "PROGRESSIVE CORP COMMON STOCK USD1.0",
       "identifier": "PGR",
-      "pct_of_fund": 0.0106,
-      "quantity": 560385.0,
-      "market_value": null,
-      "sector": ""
-    },
-    {
-      "ticker": "CNP",
-      "name": "CENTERPOINT ENERGY INC COMMON STOCK USD.01",
-      "identifier": "CNP",
-      "pct_of_fund": 0.0096,
-      "quantity": 2927836.0,
+      "pct_of_fund": 0.0104,
+      "quantity": 561789.0,
       "market_value": null,
       "sector": ""
     },
@@ -331,7 +322,16 @@
       "name": "XPO INC COMMON STOCK USD.001",
       "identifier": "XPO",
       "pct_of_fund": 0.0096,
-      "quantity": 627934.0,
+      "quantity": 629518.0,
+      "market_value": null,
+      "sector": ""
+    },
+    {
+      "ticker": "CNP",
+      "name": "CENTERPOINT ENERGY INC COMMON STOCK USD.01",
+      "identifier": "CNP",
+      "pct_of_fund": 0.0095,
+      "quantity": 2935180.0,
       "market_value": null,
       "sector": ""
     },
@@ -339,8 +339,8 @@
       "ticker": "PM",
       "name": "PHILIP MORRIS INTERNATIONAL COMMON STOCK",
       "identifier": "PM",
-      "pct_of_fund": 0.0093,
-      "quantity": 617087.0,
+      "pct_of_fund": 0.0091,
+      "quantity": 618635.0,
       "market_value": null,
       "sector": ""
     },
@@ -348,8 +348,8 @@
       "ticker": "APD",
       "name": "AIR PRODUCTS + CHEMICALS INC COMMON STOCK USD1.0",
       "identifier": "APD",
-      "pct_of_fund": 0.0091,
-      "quantity": 381163.0,
+      "pct_of_fund": 0.009,
+      "quantity": 382099.0,
       "market_value": null,
       "sector": ""
     },
@@ -357,17 +357,8 @@
       "ticker": "HD",
       "name": "HOME DEPOT INC COMMON STOCK USD.05",
       "identifier": "HD",
-      "pct_of_fund": 0.0091,
-      "quantity": 327664.0,
-      "market_value": null,
-      "sector": ""
-    },
-    {
-      "ticker": "D",
-      "name": "DOMINION ENERGY INC COMMON STOCK",
-      "identifier": "D",
-      "pct_of_fund": 0.0085,
-      "quantity": 1574883.0,
+      "pct_of_fund": 0.0089,
+      "quantity": 328492.0,
       "market_value": null,
       "sector": ""
     },
@@ -376,7 +367,16 @@
       "name": "BAKER HUGHES CO COMMON STOCK USD.0001",
       "identifier": "BKR",
       "pct_of_fund": 0.0084,
-      "quantity": 2235818.0,
+      "quantity": 2241398.0,
+      "market_value": null,
+      "sector": ""
+    },
+    {
+      "ticker": "D",
+      "name": "DOMINION ENERGY INC COMMON STOCK",
+      "identifier": "D",
+      "pct_of_fund": 0.0083,
+      "quantity": 1578807.0,
       "market_value": null,
       "sector": ""
     },
@@ -384,53 +384,8 @@
       "ticker": "IR",
       "name": "INGERSOLL RAND INC COMMON STOCK USD.01",
       "identifier": "IR",
-      "pct_of_fund": 0.0084,
-      "quantity": 1206379.0,
-      "market_value": null,
-      "sector": ""
-    },
-    {
-      "ticker": "GFL",
-      "name": "GFL ENVIRONMENTAL INC SUB VT COMMON STOCK",
-      "identifier": "GFL",
       "pct_of_fund": 0.0082,
-      "quantity": 2449288.0,
-      "market_value": null,
-      "sector": ""
-    },
-    {
-      "ticker": "V",
-      "name": "VISA INC CLASS A SHARES COMMON STOCK USD.0001",
-      "identifier": "V",
-      "pct_of_fund": 0.0082,
-      "quantity": 229917.0,
-      "market_value": null,
-      "sector": ""
-    },
-    {
-      "ticker": "ACN",
-      "name": "ACCENTURE PLC CL A COMMON STOCK USD.0000225",
-      "identifier": "ACN",
-      "pct_of_fund": 0.008,
-      "quantity": 425705.0,
-      "market_value": null,
-      "sector": ""
-    },
-    {
-      "ticker": "ABT",
-      "name": "ABBOTT LABORATORIES COMMON STOCK",
-      "identifier": "ABT",
-      "pct_of_fund": 0.0079,
-      "quantity": 884867.0,
-      "market_value": null,
-      "sector": ""
-    },
-    {
-      "ticker": "AIR",
-      "name": "AIRBUS SE COMMON STOCK EUR1.0",
-      "identifier": "AIR",
-      "pct_of_fund": 0.0079,
-      "quantity": 448542.0,
+      "quantity": 1209403.0,
       "market_value": null,
       "sector": ""
     },
@@ -438,8 +393,53 @@
       "ticker": "INTC",
       "name": "INTEL CORP COMMON STOCK USD.001",
       "identifier": "INTC",
+      "pct_of_fund": 0.0082,
+      "quantity": 1715169.0,
+      "market_value": null,
+      "sector": ""
+    },
+    {
+      "ticker": "V",
+      "name": "VISA INC CLASS A SHARES COMMON STOCK USD.0001",
+      "identifier": "V",
+      "pct_of_fund": 0.008,
+      "quantity": 230493.0,
+      "market_value": null,
+      "sector": ""
+    },
+    {
+      "ticker": "GFL",
+      "name": "GFL ENVIRONMENTAL INC SUB VT COMMON STOCK",
+      "identifier": "GFL",
+      "pct_of_fund": 0.0079,
+      "quantity": 2455408.0,
+      "market_value": null,
+      "sector": ""
+    },
+    {
+      "ticker": "AIR",
+      "name": "AIRBUS SE COMMON STOCK EUR1.0",
+      "identifier": "AIR",
       "pct_of_fund": 0.0078,
-      "quantity": 1710885.0,
+      "quantity": 449658.0,
+      "market_value": null,
+      "sector": ""
+    },
+    {
+      "ticker": "ABT",
+      "name": "ABBOTT LABORATORIES COMMON STOCK",
+      "identifier": "ABT",
+      "pct_of_fund": 0.0075,
+      "quantity": 887063.0,
+      "market_value": null,
+      "sector": ""
+    },
+    {
+      "ticker": "ACN",
+      "name": "ACCENTURE PLC CL A COMMON STOCK USD.0000225",
+      "identifier": "ACN",
+      "pct_of_fund": 0.0075,
+      "quantity": 426749.0,
       "market_value": null,
       "sector": ""
     },
@@ -447,17 +447,8 @@
       "ticker": "TRP",
       "name": "TC ENERGY CORP COMMON STOCK",
       "identifier": "TRP",
-      "pct_of_fund": 0.0071,
-      "quantity": 1323638.0,
-      "market_value": null,
-      "sector": ""
-    },
-    {
-      "ticker": "MRSH",
-      "name": "MARSH + MCLENNAN COS COMMON STOCK",
-      "identifier": "MRSH",
       "pct_of_fund": 0.007,
-      "quantity": 398763.0,
+      "quantity": 1326950.0,
       "market_value": null,
       "sector": ""
     },
@@ -466,7 +457,7 @@
       "name": "UNITEDHEALTH GROUP INC COMMON STOCK USD.01",
       "identifier": "UNH",
       "pct_of_fund": 0.007,
-      "quantity": 243668.0,
+      "quantity": 244280.0,
       "market_value": null,
       "sector": ""
     },
@@ -474,8 +465,17 @@
       "ticker": "WELL",
       "name": "WELLTOWER INC REIT USD1.0",
       "identifier": "WELL",
-      "pct_of_fund": 0.007,
-      "quantity": 328093.0,
+      "pct_of_fund": 0.0068,
+      "quantity": 328921.0,
+      "market_value": null,
+      "sector": ""
+    },
+    {
+      "ticker": "MRSH",
+      "name": "MARSH + MCLENNAN COS COMMON STOCK",
+      "identifier": "MRSH",
+      "pct_of_fund": 0.0067,
+      "quantity": 399771.0,
       "market_value": null,
       "sector": ""
     },
@@ -483,8 +483,8 @@
       "ticker": "MDLN",
       "name": "MEDLINE INC CL A COMMON STOCK USD.0001",
       "identifier": "MDLN",
-      "pct_of_fund": 0.0069,
-      "quantity": 1961856.0,
+      "pct_of_fund": 0.0067,
+      "quantity": 1966752.0,
       "market_value": null,
       "sector": ""
     },
@@ -492,8 +492,8 @@
       "ticker": "XEL",
       "name": "XCEL ENERGY INC COMMON STOCK USD2.5",
       "identifier": "XEL",
-      "pct_of_fund": 0.0067,
-      "quantity": 1027422.0,
+      "pct_of_fund": 0.0065,
+      "quantity": 1029978.0,
       "market_value": null,
       "sector": ""
     },
@@ -501,17 +501,17 @@
       "ticker": "MDLZ",
       "name": "MONDELEZ INTERNATIONAL INC A COMMON STOCK",
       "identifier": "MDLZ",
-      "pct_of_fund": 0.0065,
-      "quantity": 1221576.0,
+      "pct_of_fund": 0.0063,
+      "quantity": 1224636.0,
       "market_value": null,
       "sector": ""
     },
     {
-      "ticker": "ABBV",
-      "name": "ABBVIE INC COMMON STOCK USD.01",
-      "identifier": "ABBV",
-      "pct_of_fund": 0.0061,
-      "quantity": 254685.0,
+      "ticker": "ASML",
+      "name": "ASML HOLDING NV COMMON STOCK EUR.09",
+      "identifier": "ASML",
+      "pct_of_fund": 0.0062,
+      "quantity": 54322.0,
       "market_value": null,
       "sector": ""
     },
@@ -520,7 +520,16 @@
       "name": "ANTHROPIC PBC CL A COMMON STOCK USD.00001",
       "identifier": "ANT",
       "pct_of_fund": 0.0061,
-      "quantity": 545438.0,
+      "quantity": 546806.0,
+      "market_value": null,
+      "sector": ""
+    },
+    {
+      "ticker": "ABBV",
+      "name": "ABBVIE INC COMMON STOCK USD.01",
+      "identifier": "ABBV",
+      "pct_of_fund": 0.0059,
+      "quantity": 255333.0,
       "market_value": null,
       "sector": ""
     },
@@ -528,17 +537,8 @@
       "ticker": "IMB",
       "name": "IMPERIAL BRANDS PLC COMMON STOCK GBP.1",
       "identifier": "IMB",
-      "pct_of_fund": 0.0061,
-      "quantity": 1559221.0,
-      "market_value": null,
-      "sector": ""
-    },
-    {
-      "ticker": "ASML",
-      "name": "ASML HOLDING NV COMMON STOCK EUR.09",
-      "identifier": "ASML",
-      "pct_of_fund": 0.006,
-      "quantity": 54178.0,
+      "pct_of_fund": 0.0059,
+      "quantity": 1563109.0,
       "market_value": null,
       "sector": ""
     },
@@ -546,8 +546,8 @@
       "ticker": "VIK",
       "name": "VIKING HOLDINGS LTD COMMON STOCK USD.01",
       "identifier": "VIK",
-      "pct_of_fund": 0.0059,
-      "quantity": 729317.0,
+      "pct_of_fund": 0.0058,
+      "quantity": 731153.0,
       "market_value": null,
       "sector": ""
     },
@@ -555,8 +555,8 @@
       "ticker": "TMO",
       "name": "THERMO FISHER SCIENTIFIC INC COMMON STOCK USD1.0",
       "identifier": "TMO",
-      "pct_of_fund": 0.0056,
-      "quantity": 94871.0,
+      "pct_of_fund": 0.0055,
+      "quantity": 95087.0,
       "market_value": null,
       "sector": ""
     },
@@ -564,8 +564,8 @@
       "ticker": "CTSH",
       "name": "COGNIZANT TECH SOLUTIONS A COMMON STOCK USD.01",
       "identifier": "CTSH",
-      "pct_of_fund": 0.0053,
-      "quantity": 1084096.0,
+      "pct_of_fund": 0.0052,
+      "quantity": 1086796.0,
       "market_value": null,
       "sector": ""
     },
@@ -573,7 +573,7 @@
       "ticker": "IP",
       "name": "INTERNATIONAL PAPER CO COMMON STOCK USD1.0",
       "identifier": "IP",
-      "pct_of_fund": 0.0049,
+      "pct_of_fund": 0.0047,
       "quantity": 1976549.0,
       "market_value": null,
       "sector": ""
@@ -583,7 +583,7 @@
       "name": "CVS HEALTH CORP COMMON STOCK USD.01",
       "identifier": "CVS",
       "pct_of_fund": 0.0046,
-      "quantity": 710807.0,
+      "quantity": 712571.0,
       "market_value": null,
       "sector": ""
     },
@@ -591,8 +591,8 @@
       "ticker": "ORCL",
       "name": "ORACLE CORP COMMON STOCK USD.01",
       "identifier": "ORCL",
-      "pct_of_fund": 0.0043,
-      "quantity": 453354.0,
+      "pct_of_fund": 0.0045,
+      "quantity": 454470.0,
       "market_value": null,
       "sector": ""
     },
@@ -600,8 +600,8 @@
       "ticker": "CRM",
       "name": "SALESFORCE INC COMMON STOCK USD.001",
       "identifier": "CRM",
-      "pct_of_fund": 0.0042,
-      "quantity": 314904.0,
+      "pct_of_fund": 0.0041,
+      "quantity": 315696.0,
       "market_value": null,
       "sector": ""
     },
@@ -609,8 +609,8 @@
       "ticker": "BKNG",
       "name": "BOOKING HOLDINGS INC COMMON STOCK USD.008",
       "identifier": "BKNG",
-      "pct_of_fund": 0.0039,
-      "quantity": 314958.0,
+      "pct_of_fund": 0.004,
+      "quantity": 329533.0,
       "market_value": null,
       "sector": ""
     },
@@ -618,8 +618,8 @@
       "ticker": "KLAC",
       "name": "KLA CORP COMMON STOCK USD.001",
       "identifier": "KLAC",
-      "pct_of_fund": 0.0035,
-      "quantity": 295093.0,
+      "pct_of_fund": 0.0037,
+      "quantity": 295813.0,
       "market_value": null,
       "sector": ""
     },
@@ -627,8 +627,8 @@
       "ticker": "MU",
       "name": "MICRON TECHNOLOGY INC COMMON STOCK USD.1",
       "identifier": "MU",
-      "pct_of_fund": 0.0033,
-      "quantity": 48108.0,
+      "pct_of_fund": 0.0034,
+      "quantity": 48216.0,
       "market_value": null,
       "sector": ""
     }
