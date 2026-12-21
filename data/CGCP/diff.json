@@ -1,20 +1,20 @@
 {
-  "date": "2026-12-18",
+  "date": "2026-12-21",
   "ticker": "CGCP",
-  "prior_date": "2026-12-17",
+  "prior_date": "2026-12-18",
   "diff": [
     {
       "ticker": "AULH27",
       "name": "US ULTRA BOND CBT MAR27 XCBT 20270319",
       "identifier": "AULH27",
       "sector": "",
-      "status": "unchanged",
-      "quantity_today": -328900000.0,
+      "status": "changed",
+      "quantity_today": -311900000.0,
       "quantity_prior": -328900000.0,
-      "quantity_pct_change": -0.0,
+      "quantity_pct_change": -5.1687,
       "pct_of_fund_today": -0.0002,
-      "pct_of_fund_prior": -0.0007,
-      "pct_of_fund_change": 0.0005,
+      "pct_of_fund_prior": -0.0002,
+      "pct_of_fund_change": 0.0,
       "market_value_today": null
     },
     {
@@ -23,12 +23,12 @@
       "identifier": "CMQXX",
       "sector": "",
       "status": "changed",
-      "quantity_today": 9266829.75,
-      "quantity_prior": 9242354.85,
-      "quantity_pct_change": 0.2648,
-      "pct_of_fund_today": 0.1071,
-      "pct_of_fund_prior": 0.1064,
-      "pct_of_fund_change": 0.0007,
+      "quantity_today": 9329629.75,
+      "quantity_prior": 9266829.75,
+      "quantity_pct_change": 0.6777,
+      "pct_of_fund_today": 0.1075,
+      "pct_of_fund_prior": 0.1071,
+      "pct_of_fund_change": 0.0004,
       "market_value_today": null
     },
     {
@@ -46,6 +46,20 @@
       "market_value_today": null
     },
     {
+      "ticker": "FMXL6257004",
+      "name": "FXI HOLDINGS INC SR SECURED 144A 11/29 14",
+      "identifier": "FMXL6257004",
+      "sector": "",
+      "status": "added",
+      "quantity_today": 2462943.0,
+      "quantity_prior": null,
+      "quantity_pct_change": null,
+      "pct_of_fund_today": 0.0001,
+      "pct_of_fund_prior": null,
+      "pct_of_fund_change": null,
+      "market_value_today": null
+    },
+    {
       "ticker": "FVH27",
       "name": "US 5YR NOTE (CBT) MAR27 XCBT 20270331",
       "identifier": "FVH27",
@@ -55,8 +69,8 @@
       "quantity_prior": 915100000.0,
       "quantity_pct_change": 0.0,
       "pct_of_fund_today": 0,
-      "pct_of_fund_prior": 0.0004,
-      "pct_of_fund_change": -0.0004,
+      "pct_of_fund_prior": 0,
+      "pct_of_fund_change": 0,
       "market_value_today": null
     },
     {
@@ -148,12 +162,12 @@
       "name": "ACCENDRA HEALTH INC SR SECURED 144A 06/32 9",
       "identifier": "OMI6430341",
       "sector": "",
-      "status": "added",
-      "quantity_today": 4924170.0,
-      "quantity_prior": null,
+      "status": "removed",
+      "quantity_today": null,
+      "quantity_prior": 4924170.0,
       "quantity_pct_change": null,
-      "pct_of_fund_today": 0.0003,
-      "pct_of_fund_prior": null,
+      "pct_of_fund_today": null,
+      "pct_of_fund_prior": 0.0003,
       "pct_of_fund_change": null,
       "market_value_today": null
     },
@@ -209,8 +223,8 @@
       "quantity_prior": -479200000.0,
       "quantity_pct_change": -0.0,
       "pct_of_fund_today": 0.0001,
-      "pct_of_fund_prior": -0.0002,
-      "pct_of_fund_change": 0.0003,
+      "pct_of_fund_prior": 0.0001,
+      "pct_of_fund_change": 0.0,
       "market_value_today": null
     },
     {
@@ -222,9 +236,9 @@
       "quantity_today": 1336000000.0,
       "quantity_prior": 1336000000.0,
       "quantity_pct_change": 0.0,
-      "pct_of_fund_today": -0.0001,
-      "pct_of_fund_prior": 0.0002,
-      "pct_of_fund_change": -0.0003,
+      "pct_of_fund_today": -0.0002,
+      "pct_of_fund_prior": -0.0001,
+      "pct_of_fund_change": -0.0001,
       "market_value_today": null
     },
     {
@@ -232,13 +246,13 @@
       "name": "US 10YR NOTE (CBT)MAR27 XCBT 20270319",
       "identifier": "TYH27",
       "sector": "",
-      "status": "unchanged",
-      "quantity_today": 612500000.0,
+      "status": "changed",
+      "quantity_today": 637500000.0,
       "quantity_prior": 612500000.0,
-      "quantity_pct_change": 0.0,
+      "quantity_pct_change": 4.0816,
       "pct_of_fund_today": 0.0001,
-      "pct_of_fund_prior": 0.0004,
-      "pct_of_fund_change": -0.0003,
+      "pct_of_fund_prior": 0.0001,
+      "pct_of_fund_change": 0.0,
       "market_value_today": null
     },
     {
@@ -251,8 +265,22 @@
       "quantity_prior": 81500000.0,
       "quantity_pct_change": 0.0,
       "pct_of_fund_today": 0,
-      "pct_of_fund_prior": 0.0001,
-      "pct_of_fund_change": -0.0001,
+      "pct_of_fund_prior": 0,
+      "pct_of_fund_change": 0,
+      "market_value_today": null
+    },
+    {
+      "ticker": "WOLF6194878",
+      "name": "WOLFSPEED INC SR SECURED 144A 06/30 VAR",
+      "identifier": "WOLF6194878",
+      "sector": "",
+      "status": "added",
+      "quantity_today": 0,
+      "quantity_prior": null,
+      "quantity_pct_change": null,
+      "pct_of_fund_today": 0,
+      "pct_of_fund_prior": null,
+      "pct_of_fund_change": null,
       "market_value_today": null
     }
   ]

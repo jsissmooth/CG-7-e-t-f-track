@@ -1,13 +1,13 @@
 {
-  "date": "2026-12-18",
+  "date": "2026-12-21",
   "ticker": "CGCP",
   "holdings": [
     {
       "ticker": "CMQXX",
       "name": "CAPITAL GROUP CENTRAL CASH FUN CAPITAL GROUP CNTRL CSH M",
       "identifier": "CMQXX",
-      "pct_of_fund": 0.1071,
-      "quantity": 9266829.75,
+      "pct_of_fund": 0.1075,
+      "quantity": 9329629.75,
       "market_value": null,
       "sector": ""
     },
@@ -35,15 +35,6 @@
       "identifier": "JNSTT6482358",
       "pct_of_fund": 0.0007,
       "quantity": 6250000.0,
-      "market_value": null,
-      "sector": ""
-    },
-    {
-      "ticker": "OMI6430341",
-      "name": "ACCENDRA HEALTH INC SR SECURED 144A 06/32 9",
-      "identifier": "OMI6430341",
-      "pct_of_fund": 0.0003,
-      "quantity": 4924170.0,
       "market_value": null,
       "sector": ""
     },
@@ -84,11 +75,20 @@
       "sector": ""
     },
     {
+      "ticker": "FMXL6257004",
+      "name": "FXI HOLDINGS INC SR SECURED 144A 11/29 14",
+      "identifier": "FMXL6257004",
+      "pct_of_fund": 0.0001,
+      "quantity": 2462943.0,
+      "market_value": null,
+      "sector": ""
+    },
+    {
       "ticker": "TYH27",
       "name": "US 10YR NOTE (CBT)MAR27 XCBT 20270319",
       "identifier": "TYH27",
       "pct_of_fund": 0.0001,
-      "quantity": 612500000.0,
+      "quantity": 637500000.0,
       "market_value": null,
       "sector": ""
     },
@@ -147,10 +147,19 @@
       "sector": ""
     },
     {
+      "ticker": "WOLF6194878",
+      "name": "WOLFSPEED INC SR SECURED 144A 06/30 VAR",
+      "identifier": "WOLF6194878",
+      "pct_of_fund": 0.0,
+      "quantity": 0.0,
+      "market_value": null,
+      "sector": ""
+    },
+    {
       "ticker": "TUH27",
       "name": "US 2YR NOTE (CBT) MAR27 XCBT 20270331",
       "identifier": "TUH27",
-      "pct_of_fund": -0.0001,
+      "pct_of_fund": -0.0002,
       "quantity": 1336000000.0,
       "market_value": null,
       "sector": ""
@@ -160,7 +169,7 @@
       "name": "US ULTRA BOND CBT MAR27 XCBT 20270319",
       "identifier": "AULH27",
       "pct_of_fund": -0.0002,
-      "quantity": -328900000.0,
+      "quantity": -311900000.0,
       "market_value": null,
       "sector": ""
     }
