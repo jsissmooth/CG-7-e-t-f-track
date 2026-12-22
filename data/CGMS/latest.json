@@ -1,13 +1,13 @@
 {
-  "date": "2026-12-21",
+  "date": "2026-12-22",
   "ticker": "CGMS",
   "holdings": [
     {
       "ticker": "CMQXX",
       "name": "CAPITAL GROUP CENTRAL CASH FUN CAPITAL GROUP CNTRL CSH M",
       "identifier": "CMQXX",
-      "pct_of_fund": 0.0419,
-      "quantity": 2435691.26,
+      "pct_of_fund": 0.0474,
+      "quantity": 2760046.13,
       "market_value": null,
       "sector": ""
     },
@@ -178,7 +178,7 @@
       "name": "US 10YR ULTRA FUT MAR27 XCBT 20270319",
       "identifier": "TNH27",
       "pct_of_fund": 0.0,
-      "quantity": -62600000.0,
+      "quantity": -42600000.0,
       "market_value": null,
       "sector": ""
     },
@@ -187,16 +187,7 @@
       "name": "US 5YR NOTE (CBT) MAR27 XCBT 20270331",
       "identifier": "FVH27",
       "pct_of_fund": 0.0,
-      "quantity": 95300000.0,
-      "market_value": null,
-      "sector": ""
-    },
-    {
-      "ticker": "USH27",
-      "name": "US LONG BOND(CBT) MAR27 XCBT 20270319",
-      "identifier": "USH27",
-      "pct_of_fund": 0.0,
-      "quantity": 51800000.0,
+      "quantity": 122800000.0,
       "market_value": null,
       "sector": ""
     },
@@ -205,7 +196,7 @@
       "name": "US ULTRA BOND CBT MAR27 XCBT 20270319",
       "identifier": "AULH27",
       "pct_of_fund": 0.0,
-      "quantity": 38900000.0,
+      "quantity": 78400000.0,
       "market_value": null,
       "sector": ""
     },
@@ -219,20 +210,20 @@
       "sector": ""
     },
     {
-      "ticker": "WOLF6194878",
-      "name": "WOLFSPEED INC SR SECURED 144A 06/30 VAR",
-      "identifier": "WOLF6194878",
-      "pct_of_fund": 0.0,
-      "quantity": 0.0,
-      "market_value": null,
-      "sector": ""
-    },
-    {
       "ticker": "TUH27",
       "name": "US 2YR NOTE (CBT) MAR27 XCBT 20270331",
       "identifier": "TUH27",
       "pct_of_fund": -0.0001,
-      "quantity": 458600000.0,
+      "quantity": 478600000.0,
+      "market_value": null,
+      "sector": ""
+    },
+    {
+      "ticker": "USH27",
+      "name": "US LONG BOND(CBT) MAR27 XCBT 20270319",
+      "identifier": "USH27",
+      "pct_of_fund": -0.0001,
+      "quantity": 59800000.0,
       "market_value": null,
       "sector": ""
     }

@@ -1,13 +1,13 @@
 {
-  "date": "2026-12-21",
+  "date": "2026-12-22",
   "ticker": "CGCP",
   "holdings": [
     {
       "ticker": "CMQXX",
       "name": "CAPITAL GROUP CENTRAL CASH FUN CAPITAL GROUP CNTRL CSH M",
       "identifier": "CMQXX",
-      "pct_of_fund": 0.1075,
-      "quantity": 9329629.75,
+      "pct_of_fund": 0.1133,
+      "quantity": 9826149.05,
       "market_value": null,
       "sector": ""
     },
@@ -66,6 +66,15 @@
       "sector": ""
     },
     {
+      "ticker": "TNH27",
+      "name": "US 10YR ULTRA FUT MAR27 XCBT 20270319",
+      "identifier": "TNH27",
+      "pct_of_fund": 0.0003,
+      "quantity": -479200000.0,
+      "market_value": null,
+      "sector": ""
+    },
+    {
       "ticker": "SVC",
       "name": "SERVICE PROPERTIES TRUST REIT USD.01",
       "identifier": "SVC",
@@ -80,24 +89,6 @@
       "identifier": "FMXL6257004",
       "pct_of_fund": 0.0001,
       "quantity": 2462943.0,
-      "market_value": null,
-      "sector": ""
-    },
-    {
-      "ticker": "TYH27",
-      "name": "US 10YR NOTE (CBT)MAR27 XCBT 20270319",
-      "identifier": "TYH27",
-      "pct_of_fund": 0.0001,
-      "quantity": 637500000.0,
-      "market_value": null,
-      "sector": ""
-    },
-    {
-      "ticker": "TNH27",
-      "name": "US 10YR ULTRA FUT MAR27 XCBT 20270319",
-      "identifier": "TNH27",
-      "pct_of_fund": 0.0001,
-      "quantity": -479200000.0,
       "market_value": null,
       "sector": ""
     },
@@ -129,15 +120,6 @@
       "sector": ""
     },
     {
-      "ticker": "FVH27",
-      "name": "US 5YR NOTE (CBT) MAR27 XCBT 20270331",
-      "identifier": "FVH27",
-      "pct_of_fund": 0.0,
-      "quantity": 915100000.0,
-      "market_value": null,
-      "sector": ""
-    },
-    {
       "ticker": "USH27",
       "name": "US LONG BOND(CBT) MAR27 XCBT 20270319",
       "identifier": "USH27",
@@ -147,11 +129,29 @@
       "sector": ""
     },
     {
-      "ticker": "WOLF6194878",
-      "name": "WOLFSPEED INC SR SECURED 144A 06/30 VAR",
-      "identifier": "WOLF6194878",
+      "ticker": "AULH27",
+      "name": "US ULTRA BOND CBT MAR27 XCBT 20270319",
+      "identifier": "AULH27",
       "pct_of_fund": 0.0,
-      "quantity": 0.0,
+      "quantity": -311900000.0,
+      "market_value": null,
+      "sector": ""
+    },
+    {
+      "ticker": "TYH27",
+      "name": "US 10YR NOTE (CBT)MAR27 XCBT 20270319",
+      "identifier": "TYH27",
+      "pct_of_fund": -0.0001,
+      "quantity": 637500000.0,
+      "market_value": null,
+      "sector": ""
+    },
+    {
+      "ticker": "FVH27",
+      "name": "US 5YR NOTE (CBT) MAR27 XCBT 20270331",
+      "identifier": "FVH27",
+      "pct_of_fund": -0.0002,
+      "quantity": 915100000.0,
       "market_value": null,
       "sector": ""
     },
@@ -159,17 +159,8 @@
       "ticker": "TUH27",
       "name": "US 2YR NOTE (CBT) MAR27 XCBT 20270331",
       "identifier": "TUH27",
-      "pct_of_fund": -0.0002,
+      "pct_of_fund": -0.0003,
       "quantity": 1336000000.0,
-      "market_value": null,
-      "sector": ""
-    },
-    {
-      "ticker": "AULH27",
-      "name": "US ULTRA BOND CBT MAR27 XCBT 20270319",
-      "identifier": "AULH27",
-      "pct_of_fund": -0.0002,
-      "quantity": -311900000.0,
       "market_value": null,
       "sector": ""
     }
