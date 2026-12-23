@@ -1,7 +1,7 @@
 {
-  "date": "2026-12-22",
+  "date": "2026-12-23",
   "ticker": "CGCP",
-  "prior_date": "2026-12-21",
+  "prior_date": "2026-12-22",
   "diff": [
     {
       "ticker": "AULH27",
@@ -13,8 +13,8 @@
       "quantity_prior": -311900000.0,
       "quantity_pct_change": -0.0,
       "pct_of_fund_today": 0,
-      "pct_of_fund_prior": -0.0002,
-      "pct_of_fund_change": 0.0002,
+      "pct_of_fund_prior": 0,
+      "pct_of_fund_change": 0,
       "market_value_today": null
     },
     {
@@ -23,12 +23,12 @@
       "identifier": "CMQXX",
       "sector": "",
       "status": "changed",
-      "quantity_today": 9826149.05,
-      "quantity_prior": 9329629.75,
-      "quantity_pct_change": 5.322,
-      "pct_of_fund_today": 0.1133,
-      "pct_of_fund_prior": 0.1075,
-      "pct_of_fund_change": 0.0058,
+      "quantity_today": 9801954.21,
+      "quantity_prior": 9826149.05,
+      "quantity_pct_change": -0.2462,
+      "pct_of_fund_today": 0.1128,
+      "pct_of_fund_prior": 0.1133,
+      "pct_of_fund_change": -0.0005,
       "market_value_today": null
     },
     {
@@ -36,13 +36,13 @@
       "name": "FXI HOLDINGS INC SR SECURED 144A 11/30 11",
       "identifier": "FMXL6251498",
       "sector": "",
-      "status": "unchanged",
-      "quantity_today": 3620428.0,
+      "status": "removed",
+      "quantity_today": null,
       "quantity_prior": 3620428.0,
-      "quantity_pct_change": 0.0,
-      "pct_of_fund_today": 0.0003,
+      "quantity_pct_change": null,
+      "pct_of_fund_today": null,
       "pct_of_fund_prior": 0.0003,
-      "pct_of_fund_change": 0.0,
+      "pct_of_fund_change": null,
       "market_value_today": null
     },
     {
@@ -69,8 +69,8 @@
       "quantity_prior": 915100000.0,
       "quantity_pct_change": 0.0,
       "pct_of_fund_today": -0.0002,
-      "pct_of_fund_prior": 0,
-      "pct_of_fund_change": -0.0002,
+      "pct_of_fund_prior": -0.0002,
+      "pct_of_fund_change": 0.0,
       "market_value_today": null
     },
     {
@@ -162,13 +162,13 @@
       "name": "ACCENDRA HEALTH INC SECURED 144A 06/33 9.75",
       "identifier": "OMI6438243",
       "sector": "",
-      "status": "unchanged",
-      "quantity_today": 907415.0,
+      "status": "removed",
+      "quantity_today": null,
       "quantity_prior": 907415.0,
-      "quantity_pct_change": 0.0,
-      "pct_of_fund_today": 0,
+      "quantity_pct_change": null,
+      "pct_of_fund_today": null,
       "pct_of_fund_prior": 0,
-      "pct_of_fund_change": 0,
+      "pct_of_fund_change": null,
       "market_value_today": null
     },
     {
@@ -209,8 +209,8 @@
       "quantity_prior": -479200000.0,
       "quantity_pct_change": -0.0,
       "pct_of_fund_today": 0.0003,
-      "pct_of_fund_prior": 0.0001,
-      "pct_of_fund_change": 0.0002,
+      "pct_of_fund_prior": 0.0003,
+      "pct_of_fund_change": 0.0,
       "market_value_today": null
     },
     {
@@ -222,9 +222,9 @@
       "quantity_today": 1336000000.0,
       "quantity_prior": 1336000000.0,
       "quantity_pct_change": 0.0,
-      "pct_of_fund_today": -0.0003,
-      "pct_of_fund_prior": -0.0002,
-      "pct_of_fund_change": -0.0001,
+      "pct_of_fund_today": -0.0002,
+      "pct_of_fund_prior": -0.0003,
+      "pct_of_fund_change": 0.0001,
       "market_value_today": null
     },
     {
@@ -237,8 +237,8 @@
       "quantity_prior": 637500000.0,
       "quantity_pct_change": 0.0,
       "pct_of_fund_today": -0.0001,
-      "pct_of_fund_prior": 0.0001,
-      "pct_of_fund_change": -0.0002,
+      "pct_of_fund_prior": -0.0001,
+      "pct_of_fund_change": 0.0,
       "market_value_today": null
     },
     {
@@ -250,23 +250,9 @@
       "quantity_today": 81500000.0,
       "quantity_prior": 81500000.0,
       "quantity_pct_change": 0.0,
-      "pct_of_fund_today": 0,
+      "pct_of_fund_today": -0.0001,
       "pct_of_fund_prior": 0,
-      "pct_of_fund_change": 0,
-      "market_value_today": null
-    },
-    {
-      "ticker": "WOLF6194878",
-      "name": "WOLFSPEED INC SR SECURED 144A 06/30 VAR",
-      "identifier": "WOLF6194878",
-      "sector": "",
-      "status": "removed",
-      "quantity_today": null,
-      "quantity_prior": 0,
-      "quantity_pct_change": null,
-      "pct_of_fund_today": null,
-      "pct_of_fund_prior": 0,
-      "pct_of_fund_change": null,
+      "pct_of_fund_change": -0.0001,
       "market_value_today": null
     }
   ]

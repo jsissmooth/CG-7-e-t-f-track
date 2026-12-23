@@ -1,13 +1,13 @@
 {
-  "date": "2026-12-22",
+  "date": "2026-12-23",
   "ticker": "CGMS",
   "holdings": [
     {
       "ticker": "CMQXX",
       "name": "CAPITAL GROUP CENTRAL CASH FUN CAPITAL GROUP CNTRL CSH M",
       "identifier": "CMQXX",
-      "pct_of_fund": 0.0474,
-      "quantity": 2760046.13,
+      "pct_of_fund": 0.0655,
+      "quantity": 3825209.16,
       "market_value": null,
       "sector": ""
     },
@@ -24,7 +24,7 @@
       "ticker": "JNSTT6482355",
       "name": "JANE STREET GRP/JSG FIN SR SECURED 144A 08/33 7.686",
       "identifier": "JNSTT6482355",
-      "pct_of_fund": 0.0027,
+      "pct_of_fund": 0.0026,
       "quantity": 15200000.0,
       "market_value": null,
       "sector": ""
@@ -48,15 +48,6 @@
       "sector": ""
     },
     {
-      "ticker": "NFEGP",
-      "name": "NEW FORTRESS ENERGY INC PREFERRED STOCK 09/29 3",
-      "identifier": "NFEGP",
-      "pct_of_fund": 0.0008,
-      "quantity": 12180.0,
-      "market_value": null,
-      "sector": ""
-    },
-    {
       "ticker": "SVWD6592661",
       "name": "SILVERWOOD DEVELOPM PH I SR UNSECURED 144A 12/35 10.5",
       "identifier": "SVWD6592661",
@@ -66,11 +57,11 @@
       "sector": ""
     },
     {
-      "ticker": "FMXL6251498",
-      "name": "FXI HOLDINGS INC SR SECURED 144A 11/30 11",
-      "identifier": "FMXL6251498",
-      "pct_of_fund": 0.0006,
-      "quantity": 3946348.0,
+      "ticker": "NFEGP",
+      "name": "NEW FORTRESS ENERGY INC PREFERRED STOCK 09/29 3",
+      "identifier": "NFEGP",
+      "pct_of_fund": 0.0007,
+      "quantity": 12180.0,
       "market_value": null,
       "sector": ""
     },
@@ -102,6 +93,15 @@
       "sector": ""
     },
     {
+      "ticker": "BWY5789657",
+      "name": "MAUSER PACKAGING SOLUT SR SECURED 144A 04/27 7.875",
+      "identifier": "BWY5789657",
+      "pct_of_fund": 0.0004,
+      "quantity": 2290000.0,
+      "market_value": null,
+      "sector": ""
+    },
+    {
       "ticker": "SVC",
       "name": "SERVICE PROPERTIES TRUST REIT USD.01",
       "identifier": "SVC",
@@ -116,15 +116,6 @@
       "identifier": "FMXL6257004",
       "pct_of_fund": 0.0001,
       "quantity": 2684664.0,
-      "market_value": null,
-      "sector": ""
-    },
-    {
-      "ticker": "OMI6438243",
-      "name": "ACCENDRA HEALTH INC SECURED 144A 06/33 9.75",
-      "identifier": "OMI6438243",
-      "pct_of_fund": 0.0,
-      "quantity": 986320.0,
       "market_value": null,
       "sector": ""
     },
@@ -169,7 +160,7 @@
       "name": "US 10YR NOTE (CBT)MAR27 XCBT 20270319",
       "identifier": "TYH27",
       "pct_of_fund": 0.0,
-      "quantity": 31000000.0,
+      "quantity": 44000000.0,
       "market_value": null,
       "sector": ""
     },
@@ -178,7 +169,7 @@
       "name": "US 10YR ULTRA FUT MAR27 XCBT 20270319",
       "identifier": "TNH27",
       "pct_of_fund": 0.0,
-      "quantity": -42600000.0,
+      "quantity": -84300000.0,
       "market_value": null,
       "sector": ""
     },
@@ -187,7 +178,7 @@
       "name": "US 5YR NOTE (CBT) MAR27 XCBT 20270331",
       "identifier": "FVH27",
       "pct_of_fund": 0.0,
-      "quantity": 122800000.0,
+      "quantity": 162800000.0,
       "market_value": null,
       "sector": ""
     },
@@ -196,7 +187,7 @@
       "name": "US ULTRA BOND CBT MAR27 XCBT 20270319",
       "identifier": "AULH27",
       "pct_of_fund": 0.0,
-      "quantity": 78400000.0,
+      "quantity": 42500000.0,
       "market_value": null,
       "sector": ""
     },
@@ -214,7 +205,7 @@
       "name": "US 2YR NOTE (CBT) MAR27 XCBT 20270331",
       "identifier": "TUH27",
       "pct_of_fund": -0.0001,
-      "quantity": 478600000.0,
+      "quantity": 508600000.0,
       "market_value": null,
       "sector": ""
     },
