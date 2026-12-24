@@ -1,13 +1,13 @@
 {
-  "date": "2026-12-23",
+  "date": "2026-12-24",
   "ticker": "CGMS",
   "holdings": [
     {
       "ticker": "CMQXX",
       "name": "CAPITAL GROUP CENTRAL CASH FUN CAPITAL GROUP CNTRL CSH M",
       "identifier": "CMQXX",
-      "pct_of_fund": 0.0655,
-      "quantity": 3825209.16,
+      "pct_of_fund": 0.0741,
+      "quantity": 4296083.34,
       "market_value": null,
       "sector": ""
     },
@@ -24,7 +24,7 @@
       "ticker": "JNSTT6482355",
       "name": "JANE STREET GRP/JSG FIN SR SECURED 144A 08/33 7.686",
       "identifier": "JNSTT6482355",
-      "pct_of_fund": 0.0026,
+      "pct_of_fund": 0.0027,
       "quantity": 15200000.0,
       "market_value": null,
       "sector": ""
@@ -111,11 +111,11 @@
       "sector": ""
     },
     {
-      "ticker": "FMXL6257004",
-      "name": "FXI HOLDINGS INC SR SECURED 144A 11/29 14",
-      "identifier": "FMXL6257004",
+      "ticker": "TNH27",
+      "name": "US 10YR ULTRA FUT MAR27 XCBT 20270319",
+      "identifier": "TNH27",
       "pct_of_fund": 0.0001,
-      "quantity": 2684664.0,
+      "quantity": -84300000.0,
       "market_value": null,
       "sector": ""
     },
@@ -156,20 +156,20 @@
       "sector": ""
     },
     {
+      "ticker": "DISTY",
+      "name": "RAIZEN SA SPON ADR ADR",
+      "identifier": "DISTY",
+      "pct_of_fund": 0.0,
+      "quantity": 43954.56,
+      "market_value": null,
+      "sector": ""
+    },
+    {
       "ticker": "TYH27",
       "name": "US 10YR NOTE (CBT)MAR27 XCBT 20270319",
       "identifier": "TYH27",
       "pct_of_fund": 0.0,
       "quantity": 44000000.0,
-      "market_value": null,
-      "sector": ""
-    },
-    {
-      "ticker": "TNH27",
-      "name": "US 10YR ULTRA FUT MAR27 XCBT 20270319",
-      "identifier": "TNH27",
-      "pct_of_fund": 0.0,
-      "quantity": -84300000.0,
       "market_value": null,
       "sector": ""
     },
@@ -201,20 +201,20 @@
       "sector": ""
     },
     {
-      "ticker": "TUH27",
-      "name": "US 2YR NOTE (CBT) MAR27 XCBT 20270331",
-      "identifier": "TUH27",
-      "pct_of_fund": -0.0001,
-      "quantity": 508600000.0,
-      "market_value": null,
-      "sector": ""
-    },
-    {
       "ticker": "USH27",
       "name": "US LONG BOND(CBT) MAR27 XCBT 20270319",
       "identifier": "USH27",
       "pct_of_fund": -0.0001,
       "quantity": 59800000.0,
+      "market_value": null,
+      "sector": ""
+    },
+    {
+      "ticker": "TUH27",
+      "name": "US 2YR NOTE (CBT) MAR27 XCBT 20270331",
+      "identifier": "TUH27",
+      "pct_of_fund": -0.0002,
+      "quantity": 508600000.0,
       "market_value": null,
       "sector": ""
     }

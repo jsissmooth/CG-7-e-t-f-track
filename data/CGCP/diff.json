@@ -1,7 +1,7 @@
 {
-  "date": "2026-12-23",
+  "date": "2026-12-24",
   "ticker": "CGCP",
-  "prior_date": "2026-12-22",
+  "prior_date": "2026-12-23",
   "diff": [
     {
       "ticker": "AULH27",
@@ -12,9 +12,9 @@
       "quantity_today": -311900000.0,
       "quantity_prior": -311900000.0,
       "quantity_pct_change": -0.0,
-      "pct_of_fund_today": 0,
+      "pct_of_fund_today": 0.0001,
       "pct_of_fund_prior": 0,
-      "pct_of_fund_change": 0,
+      "pct_of_fund_change": 0.0001,
       "market_value_today": null
     },
     {
@@ -23,26 +23,12 @@
       "identifier": "CMQXX",
       "sector": "",
       "status": "changed",
-      "quantity_today": 9801954.21,
-      "quantity_prior": 9826149.05,
-      "quantity_pct_change": -0.2462,
-      "pct_of_fund_today": 0.1128,
-      "pct_of_fund_prior": 0.1133,
-      "pct_of_fund_change": -0.0005,
-      "market_value_today": null
-    },
-    {
-      "ticker": "FMXL6251498",
-      "name": "FXI HOLDINGS INC SR SECURED 144A 11/30 11",
-      "identifier": "FMXL6251498",
-      "sector": "",
-      "status": "removed",
-      "quantity_today": null,
-      "quantity_prior": 3620428.0,
-      "quantity_pct_change": null,
-      "pct_of_fund_today": null,
-      "pct_of_fund_prior": 0.0003,
-      "pct_of_fund_change": null,
+      "quantity_today": 9969467.71,
+      "quantity_prior": 9801954.21,
+      "quantity_pct_change": 1.709,
+      "pct_of_fund_today": 0.1153,
+      "pct_of_fund_prior": 0.1128,
+      "pct_of_fund_change": 0.0025,
       "market_value_today": null
     },
     {
@@ -50,13 +36,13 @@
       "name": "FXI HOLDINGS INC SR SECURED 144A 11/29 14",
       "identifier": "FMXL6257004",
       "sector": "",
-      "status": "unchanged",
-      "quantity_today": 2462943.0,
+      "status": "removed",
+      "quantity_today": null,
       "quantity_prior": 2462943.0,
-      "quantity_pct_change": 0.0,
-      "pct_of_fund_today": 0.0001,
+      "quantity_pct_change": null,
+      "pct_of_fund_today": null,
       "pct_of_fund_prior": 0.0001,
-      "pct_of_fund_change": 0.0,
+      "pct_of_fund_change": null,
       "market_value_today": null
     },
     {
@@ -68,9 +54,9 @@
       "quantity_today": 915100000.0,
       "quantity_prior": 915100000.0,
       "quantity_pct_change": 0.0,
-      "pct_of_fund_today": -0.0002,
+      "pct_of_fund_today": -0.0003,
       "pct_of_fund_prior": -0.0002,
-      "pct_of_fund_change": 0.0,
+      "pct_of_fund_change": -0.0001,
       "market_value_today": null
     },
     {
@@ -158,20 +144,6 @@
       "market_value_today": null
     },
     {
-      "ticker": "OMI6438243",
-      "name": "ACCENDRA HEALTH INC SECURED 144A 06/33 9.75",
-      "identifier": "OMI6438243",
-      "sector": "",
-      "status": "removed",
-      "quantity_today": null,
-      "quantity_prior": 907415.0,
-      "quantity_pct_change": null,
-      "pct_of_fund_today": null,
-      "pct_of_fund_prior": 0,
-      "pct_of_fund_change": null,
-      "market_value_today": null
-    },
-    {
       "ticker": "ORCL",
       "name": "ORACLE CORP PREFERRED STOCK 01/29 6.5",
       "identifier": "ORCL",
@@ -208,9 +180,9 @@
       "quantity_today": -479200000.0,
       "quantity_prior": -479200000.0,
       "quantity_pct_change": -0.0,
-      "pct_of_fund_today": 0.0003,
+      "pct_of_fund_today": 0.0004,
       "pct_of_fund_prior": 0.0003,
-      "pct_of_fund_change": 0.0,
+      "pct_of_fund_change": 0.0001,
       "market_value_today": null
     },
     {
@@ -222,9 +194,9 @@
       "quantity_today": 1336000000.0,
       "quantity_prior": 1336000000.0,
       "quantity_pct_change": 0.0,
-      "pct_of_fund_today": -0.0002,
-      "pct_of_fund_prior": -0.0003,
-      "pct_of_fund_change": 0.0001,
+      "pct_of_fund_today": -0.0003,
+      "pct_of_fund_prior": -0.0002,
+      "pct_of_fund_change": -0.0001,
       "market_value_today": null
     },
     {
@@ -236,9 +208,9 @@
       "quantity_today": 637500000.0,
       "quantity_prior": 637500000.0,
       "quantity_pct_change": 0.0,
-      "pct_of_fund_today": -0.0001,
+      "pct_of_fund_today": -0.0002,
       "pct_of_fund_prior": -0.0001,
-      "pct_of_fund_change": 0.0,
+      "pct_of_fund_change": -0.0001,
       "market_value_today": null
     },
     {
@@ -251,8 +223,8 @@
       "quantity_prior": 81500000.0,
       "quantity_pct_change": 0.0,
       "pct_of_fund_today": -0.0001,
-      "pct_of_fund_prior": 0,
-      "pct_of_fund_change": -0.0001,
+      "pct_of_fund_prior": -0.0001,
+      "pct_of_fund_change": 0.0,
       "market_value_today": null
     }
   ]
