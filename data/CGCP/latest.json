@@ -1,13 +1,13 @@
 {
-  "date": "2026-12-24",
+  "date": "2026-12-28",
   "ticker": "CGCP",
   "holdings": [
     {
       "ticker": "CMQXX",
       "name": "CAPITAL GROUP CENTRAL CASH FUN CAPITAL GROUP CNTRL CSH M",
       "identifier": "CMQXX",
-      "pct_of_fund": 0.1153,
-      "quantity": 9969467.71,
+      "pct_of_fund": 0.1159,
+      "quantity": 10011053.55,
       "market_value": null,
       "sector": ""
     },
@@ -48,6 +48,15 @@
       "sector": ""
     },
     {
+      "ticker": "OMI6430341",
+      "name": "ACCENDRA HEALTH INC SR SECURED 144A 06/32 9",
+      "identifier": "OMI6430341",
+      "pct_of_fund": 0.0003,
+      "quantity": 4924170.0,
+      "market_value": null,
+      "sector": ""
+    },
+    {
       "ticker": "NFEGP",
       "name": "NEW FORTRESS ENERGY INC PREFERRED STOCK 09/29 3",
       "identifier": "NFEGP",
@@ -78,8 +87,17 @@
       "ticker": "AULH27",
       "name": "US ULTRA BOND CBT MAR27 XCBT 20270319",
       "identifier": "AULH27",
-      "pct_of_fund": 0.0001,
+      "pct_of_fund": 0.0002,
       "quantity": -311900000.0,
+      "market_value": null,
+      "sector": ""
+    },
+    {
+      "ticker": "DISTY",
+      "name": "RAIZEN SA SPON ADR ADR",
+      "identifier": "DISTY",
+      "pct_of_fund": 0.0001,
+      "quantity": 197075.0,
       "market_value": null,
       "sector": ""
     },
@@ -120,20 +138,20 @@
       "sector": ""
     },
     {
+      "ticker": "FVH27",
+      "name": "US 5YR NOTE (CBT) MAR27 XCBT 20270331",
+      "identifier": "FVH27",
+      "pct_of_fund": -0.0002,
+      "quantity": 915100000.0,
+      "market_value": null,
+      "sector": ""
+    },
+    {
       "ticker": "TUH27",
       "name": "US 2YR NOTE (CBT) MAR27 XCBT 20270331",
       "identifier": "TUH27",
       "pct_of_fund": -0.0003,
       "quantity": 1336000000.0,
-      "market_value": null,
-      "sector": ""
-    },
-    {
-      "ticker": "FVH27",
-      "name": "US 5YR NOTE (CBT) MAR27 XCBT 20270331",
-      "identifier": "FVH27",
-      "pct_of_fund": -0.0003,
-      "quantity": 915100000.0,
       "market_value": null,
       "sector": ""
     }

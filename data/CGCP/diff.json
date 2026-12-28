@@ -1,7 +1,7 @@
 {
-  "date": "2026-12-24",
+  "date": "2026-12-28",
   "ticker": "CGCP",
-  "prior_date": "2026-12-23",
+  "prior_date": "2026-12-24",
   "diff": [
     {
       "ticker": "AULH27",
@@ -12,8 +12,8 @@
       "quantity_today": -311900000.0,
       "quantity_prior": -311900000.0,
       "quantity_pct_change": -0.0,
-      "pct_of_fund_today": 0.0001,
-      "pct_of_fund_prior": 0,
+      "pct_of_fund_today": 0.0002,
+      "pct_of_fund_prior": 0.0001,
       "pct_of_fund_change": 0.0001,
       "market_value_today": null
     },
@@ -23,25 +23,25 @@
       "identifier": "CMQXX",
       "sector": "",
       "status": "changed",
-      "quantity_today": 9969467.71,
-      "quantity_prior": 9801954.21,
-      "quantity_pct_change": 1.709,
-      "pct_of_fund_today": 0.1153,
-      "pct_of_fund_prior": 0.1128,
-      "pct_of_fund_change": 0.0025,
+      "quantity_today": 10011053.55,
+      "quantity_prior": 9969467.71,
+      "quantity_pct_change": 0.4171,
+      "pct_of_fund_today": 0.1159,
+      "pct_of_fund_prior": 0.1153,
+      "pct_of_fund_change": 0.0006,
       "market_value_today": null
     },
     {
-      "ticker": "FMXL6257004",
-      "name": "FXI HOLDINGS INC SR SECURED 144A 11/29 14",
-      "identifier": "FMXL6257004",
+      "ticker": "DISTY",
+      "name": "RAIZEN SA SPON ADR ADR",
+      "identifier": "DISTY",
       "sector": "",
-      "status": "removed",
-      "quantity_today": null,
-      "quantity_prior": 2462943.0,
+      "status": "added",
+      "quantity_today": 197075.0,
+      "quantity_prior": null,
       "quantity_pct_change": null,
-      "pct_of_fund_today": null,
-      "pct_of_fund_prior": 0.0001,
+      "pct_of_fund_today": 0.0001,
+      "pct_of_fund_prior": null,
       "pct_of_fund_change": null,
       "market_value_today": null
     },
@@ -54,9 +54,9 @@
       "quantity_today": 915100000.0,
       "quantity_prior": 915100000.0,
       "quantity_pct_change": 0.0,
-      "pct_of_fund_today": -0.0003,
-      "pct_of_fund_prior": -0.0002,
-      "pct_of_fund_change": -0.0001,
+      "pct_of_fund_today": -0.0002,
+      "pct_of_fund_prior": -0.0003,
+      "pct_of_fund_change": 0.0001,
       "market_value_today": null
     },
     {
@@ -144,6 +144,20 @@
       "market_value_today": null
     },
     {
+      "ticker": "OMI6430341",
+      "name": "ACCENDRA HEALTH INC SR SECURED 144A 06/32 9",
+      "identifier": "OMI6430341",
+      "sector": "",
+      "status": "added",
+      "quantity_today": 4924170.0,
+      "quantity_prior": null,
+      "quantity_pct_change": null,
+      "pct_of_fund_today": 0.0003,
+      "pct_of_fund_prior": null,
+      "pct_of_fund_change": null,
+      "market_value_today": null
+    },
+    {
       "ticker": "ORCL",
       "name": "ORACLE CORP PREFERRED STOCK 01/29 6.5",
       "identifier": "ORCL",
@@ -181,8 +195,8 @@
       "quantity_prior": -479200000.0,
       "quantity_pct_change": -0.0,
       "pct_of_fund_today": 0.0004,
-      "pct_of_fund_prior": 0.0003,
-      "pct_of_fund_change": 0.0001,
+      "pct_of_fund_prior": 0.0004,
+      "pct_of_fund_change": 0.0,
       "market_value_today": null
     },
     {
@@ -195,8 +209,8 @@
       "quantity_prior": 1336000000.0,
       "quantity_pct_change": 0.0,
       "pct_of_fund_today": -0.0003,
-      "pct_of_fund_prior": -0.0002,
-      "pct_of_fund_change": -0.0001,
+      "pct_of_fund_prior": -0.0003,
+      "pct_of_fund_change": 0.0,
       "market_value_today": null
     },
     {
@@ -209,8 +223,8 @@
       "quantity_prior": 637500000.0,
       "quantity_pct_change": 0.0,
       "pct_of_fund_today": -0.0002,
-      "pct_of_fund_prior": -0.0001,
-      "pct_of_fund_change": -0.0001,
+      "pct_of_fund_prior": -0.0002,
+      "pct_of_fund_change": 0.0,
       "market_value_today": null
     },
     {
