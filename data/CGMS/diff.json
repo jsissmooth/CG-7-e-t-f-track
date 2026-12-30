@@ -1,7 +1,7 @@
 {
-  "date": "2026-12-29",
+  "date": "2026-12-30",
   "ticker": "CGMS",
-  "prior_date": "2026-12-28",
+  "prior_date": "2026-12-29",
   "diff": [
     {
       "ticker": "AULH27",
@@ -12,9 +12,9 @@
       "quantity_today": 42500000.0,
       "quantity_prior": 42500000.0,
       "quantity_pct_change": 0.0,
-      "pct_of_fund_today": 0,
+      "pct_of_fund_today": -0.0001,
       "pct_of_fund_prior": 0,
-      "pct_of_fund_change": 0,
+      "pct_of_fund_change": -0.0001,
       "market_value_today": null
     },
     {
@@ -37,12 +37,12 @@
       "identifier": "CMQXX",
       "sector": "",
       "status": "changed",
-      "quantity_today": 3876016.98,
-      "quantity_prior": 4270575.89,
-      "quantity_pct_change": -9.239,
-      "pct_of_fund_today": 0.0668,
-      "pct_of_fund_prior": 0.0736,
-      "pct_of_fund_change": -0.0068,
+      "quantity_today": 3763184.41,
+      "quantity_prior": 3876016.98,
+      "quantity_pct_change": -2.911,
+      "pct_of_fund_today": 0.0648,
+      "pct_of_fund_prior": 0.0668,
+      "pct_of_fund_change": -0.002,
       "market_value_today": null
     },
     {
@@ -65,9 +65,9 @@
       "identifier": "DISTY",
       "sector": "",
       "status": "changed",
-      "quantity_today": 238653.13,
-      "quantity_prior": 238654.56,
-      "quantity_pct_change": -0.0006,
+      "quantity_today": 238655.0,
+      "quantity_prior": 238653.13,
+      "quantity_pct_change": 0.0008,
       "pct_of_fund_today": 0.0001,
       "pct_of_fund_prior": 0.0001,
       "pct_of_fund_change": 0.0,
@@ -88,6 +88,20 @@
       "market_value_today": null
     },
     {
+      "ticker": "FMXL6257004",
+      "name": "FXI HOLDINGS INC SR SECURED 144A 11/29 14",
+      "identifier": "FMXL6257004",
+      "sector": "",
+      "status": "added",
+      "quantity_today": 2684664.0,
+      "quantity_prior": null,
+      "quantity_pct_change": null,
+      "pct_of_fund_today": 0.0001,
+      "pct_of_fund_prior": null,
+      "pct_of_fund_change": null,
+      "market_value_today": null
+    },
+    {
       "ticker": "FVH27",
       "name": "US 5YR NOTE (CBT) MAR27 XCBT 20270331",
       "identifier": "FVH27",
@@ -96,9 +110,9 @@
       "quantity_today": 162800000.0,
       "quantity_prior": 162800000.0,
       "quantity_pct_change": 0.0,
-      "pct_of_fund_today": 0,
+      "pct_of_fund_today": -0.0001,
       "pct_of_fund_prior": 0,
-      "pct_of_fund_change": 0,
+      "pct_of_fund_change": -0.0001,
       "market_value_today": null
     },
     {
@@ -195,8 +209,8 @@
       "quantity_prior": 52614.0,
       "quantity_pct_change": 0.0,
       "pct_of_fund_today": 0.0001,
-      "pct_of_fund_prior": 0,
-      "pct_of_fund_change": 0.0001,
+      "pct_of_fund_prior": 0.0001,
+      "pct_of_fund_change": 0.0,
       "market_value_today": null
     },
     {
@@ -209,8 +223,8 @@
       "quantity_prior": 12180.0,
       "quantity_pct_change": 0.0,
       "pct_of_fund_today": 0.0008,
-      "pct_of_fund_prior": 0.0007,
-      "pct_of_fund_change": 0.0001,
+      "pct_of_fund_prior": 0.0008,
+      "pct_of_fund_change": 0.0,
       "market_value_today": null
     },
     {
@@ -232,13 +246,13 @@
       "name": "ACCENDRA HEALTH INC SECURED 144A 06/33 9.75",
       "identifier": "OMI6438243",
       "sector": "",
-      "status": "added",
+      "status": "unchanged",
       "quantity_today": 986320.0,
-      "quantity_prior": null,
-      "quantity_pct_change": null,
+      "quantity_prior": 986320.0,
+      "quantity_pct_change": 0.0,
       "pct_of_fund_today": 0,
-      "pct_of_fund_prior": null,
-      "pct_of_fund_change": null,
+      "pct_of_fund_prior": 0,
+      "pct_of_fund_change": 0,
       "market_value_today": null
     },
     {

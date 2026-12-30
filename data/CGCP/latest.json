@@ -1,13 +1,13 @@
 {
-  "date": "2026-12-29",
+  "date": "2026-12-30",
   "ticker": "CGCP",
   "holdings": [
     {
       "ticker": "CMQXX",
       "name": "CAPITAL GROUP CENTRAL CASH FUN CAPITAL GROUP CNTRL CSH M",
       "identifier": "CMQXX",
-      "pct_of_fund": 0.1113,
-      "quantity": 9627326.81,
+      "pct_of_fund": 0.113,
+      "quantity": 9764034.15,
       "market_value": null,
       "sector": ""
     },
@@ -42,7 +42,7 @@
       "ticker": "TNH27",
       "name": "US 10YR ULTRA FUT MAR27 XCBT 20270319",
       "identifier": "TNH27",
-      "pct_of_fund": 0.0004,
+      "pct_of_fund": 0.0005,
       "quantity": -479200000.0,
       "market_value": null,
       "sector": ""
@@ -75,6 +75,15 @@
       "sector": ""
     },
     {
+      "ticker": "AULH27",
+      "name": "US ULTRA BOND CBT MAR27 XCBT 20270319",
+      "identifier": "AULH27",
+      "pct_of_fund": 0.0003,
+      "quantity": -311900000.0,
+      "market_value": null,
+      "sector": ""
+    },
+    {
       "ticker": "SVC",
       "name": "SERVICE PROPERTIES TRUST REIT USD.01",
       "identifier": "SVC",
@@ -84,11 +93,11 @@
       "sector": ""
     },
     {
-      "ticker": "AULH27",
-      "name": "US ULTRA BOND CBT MAR27 XCBT 20270319",
-      "identifier": "AULH27",
-      "pct_of_fund": 0.0002,
-      "quantity": -311900000.0,
+      "ticker": "FMXL6257004",
+      "name": "FXI HOLDINGS INC SR SECURED 144A 11/29 14",
+      "identifier": "FMXL6257004",
+      "pct_of_fund": 0.0001,
+      "quantity": 2462943.0,
       "market_value": null,
       "sector": ""
     },
@@ -97,7 +106,7 @@
       "name": "RAIZEN SA SPON ADR ADR",
       "identifier": "DISTY",
       "pct_of_fund": 0.0001,
-      "quantity": 197074.2,
+      "quantity": 197075.0,
       "market_value": null,
       "sector": ""
     },
@@ -141,17 +150,8 @@
       "ticker": "TYH27",
       "name": "US 10YR NOTE (CBT)MAR27 XCBT 20270319",
       "identifier": "TYH27",
-      "pct_of_fund": -0.0002,
+      "pct_of_fund": -0.0003,
       "quantity": 637500000.0,
-      "market_value": null,
-      "sector": ""
-    },
-    {
-      "ticker": "FVH27",
-      "name": "US 5YR NOTE (CBT) MAR27 XCBT 20270331",
-      "identifier": "FVH27",
-      "pct_of_fund": -0.0002,
-      "quantity": 915100000.0,
       "market_value": null,
       "sector": ""
     },
@@ -161,6 +161,15 @@
       "identifier": "TUH27",
       "pct_of_fund": -0.0003,
       "quantity": 1336000000.0,
+      "market_value": null,
+      "sector": ""
+    },
+    {
+      "ticker": "FVH27",
+      "name": "US 5YR NOTE (CBT) MAR27 XCBT 20270331",
+      "identifier": "FVH27",
+      "pct_of_fund": -0.0003,
+      "quantity": 915100000.0,
       "market_value": null,
       "sector": ""
     }

@@ -1,13 +1,13 @@
 {
-  "date": "2026-12-29",
+  "date": "2026-12-30",
   "ticker": "CGMS",
   "holdings": [
     {
       "ticker": "CMQXX",
       "name": "CAPITAL GROUP CENTRAL CASH FUN CAPITAL GROUP CNTRL CSH M",
       "identifier": "CMQXX",
-      "pct_of_fund": 0.0668,
-      "quantity": 3876016.98,
+      "pct_of_fund": 0.0648,
+      "quantity": 3763184.41,
       "market_value": null,
       "sector": ""
     },
@@ -120,6 +120,15 @@
       "sector": ""
     },
     {
+      "ticker": "FMXL6257004",
+      "name": "FXI HOLDINGS INC SR SECURED 144A 11/29 14",
+      "identifier": "FMXL6257004",
+      "pct_of_fund": 0.0001,
+      "quantity": 2684664.0,
+      "market_value": null,
+      "sector": ""
+    },
+    {
       "ticker": "NFE",
       "name": "NEW FORTRESS ENERGY INC COMMON STOCK USD.01",
       "identifier": "NFE",
@@ -133,7 +142,7 @@
       "name": "RAIZEN SA SPON ADR ADR",
       "identifier": "DISTY",
       "pct_of_fund": 0.0001,
-      "quantity": 238653.13,
+      "quantity": 238655.0,
       "market_value": null,
       "sector": ""
     },
@@ -192,24 +201,6 @@
       "sector": ""
     },
     {
-      "ticker": "FVH27",
-      "name": "US 5YR NOTE (CBT) MAR27 XCBT 20270331",
-      "identifier": "FVH27",
-      "pct_of_fund": 0.0,
-      "quantity": 162800000.0,
-      "market_value": null,
-      "sector": ""
-    },
-    {
-      "ticker": "AULH27",
-      "name": "US ULTRA BOND CBT MAR27 XCBT 20270319",
-      "identifier": "AULH27",
-      "pct_of_fund": 0.0,
-      "quantity": 42500000.0,
-      "market_value": null,
-      "sector": ""
-    },
-    {
       "ticker": "VNTRF",
       "name": "VENATOR MATERIALS PLC COMMON STOCK USD.001",
       "identifier": "VNTRF",
@@ -228,11 +219,29 @@
       "sector": ""
     },
     {
+      "ticker": "FVH27",
+      "name": "US 5YR NOTE (CBT) MAR27 XCBT 20270331",
+      "identifier": "FVH27",
+      "pct_of_fund": -0.0001,
+      "quantity": 162800000.0,
+      "market_value": null,
+      "sector": ""
+    },
+    {
       "ticker": "USH27",
       "name": "US LONG BOND(CBT) MAR27 XCBT 20270319",
       "identifier": "USH27",
       "pct_of_fund": -0.0001,
       "quantity": 59800000.0,
+      "market_value": null,
+      "sector": ""
+    },
+    {
+      "ticker": "AULH27",
+      "name": "US ULTRA BOND CBT MAR27 XCBT 20270319",
+      "identifier": "AULH27",
+      "pct_of_fund": -0.0001,
+      "quantity": 42500000.0,
       "market_value": null,
       "sector": ""
     }
