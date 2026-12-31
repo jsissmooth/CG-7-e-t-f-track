@@ -1,7 +1,7 @@
 {
-  "date": "2026-12-30",
+  "date": "2026-12-31",
   "ticker": "CGCP",
-  "prior_date": "2026-12-29",
+  "prior_date": "2026-12-30",
   "diff": [
     {
       "ticker": "AULH27",
@@ -12,8 +12,8 @@
       "quantity_today": -311900000.0,
       "quantity_prior": -311900000.0,
       "quantity_pct_change": -0.0,
-      "pct_of_fund_today": 0.0003,
-      "pct_of_fund_prior": 0.0002,
+      "pct_of_fund_today": 0.0004,
+      "pct_of_fund_prior": 0.0003,
       "pct_of_fund_change": 0.0001,
       "market_value_today": null
     },
@@ -23,12 +23,12 @@
       "identifier": "CMQXX",
       "sector": "",
       "status": "changed",
-      "quantity_today": 9764034.15,
-      "quantity_prior": 9627326.81,
-      "quantity_pct_change": 1.42,
-      "pct_of_fund_today": 0.113,
-      "pct_of_fund_prior": 0.1113,
-      "pct_of_fund_change": 0.0017,
+      "quantity_today": 9797470.84,
+      "quantity_prior": 9764034.15,
+      "quantity_pct_change": 0.3424,
+      "pct_of_fund_today": 0.1134,
+      "pct_of_fund_prior": 0.113,
+      "pct_of_fund_change": 0.0004,
       "market_value_today": null
     },
     {
@@ -36,10 +36,10 @@
       "name": "RAIZEN SA SPON ADR ADR",
       "identifier": "DISTY",
       "sector": "",
-      "status": "changed",
+      "status": "unchanged",
       "quantity_today": 197075.0,
-      "quantity_prior": 197074.2,
-      "quantity_pct_change": 0.0004,
+      "quantity_prior": 197075.0,
+      "quantity_pct_change": 0.0,
       "pct_of_fund_today": 0.0001,
       "pct_of_fund_prior": 0.0001,
       "pct_of_fund_change": 0.0,
@@ -50,13 +50,13 @@
       "name": "FXI HOLDINGS INC SR SECURED 144A 11/29 14",
       "identifier": "FMXL6257004",
       "sector": "",
-      "status": "added",
+      "status": "unchanged",
       "quantity_today": 2462943.0,
-      "quantity_prior": null,
-      "quantity_pct_change": null,
+      "quantity_prior": 2462943.0,
+      "quantity_pct_change": 0.0,
       "pct_of_fund_today": 0.0001,
-      "pct_of_fund_prior": null,
-      "pct_of_fund_change": null,
+      "pct_of_fund_prior": 0.0001,
+      "pct_of_fund_change": 0.0,
       "market_value_today": null
     },
     {
@@ -68,9 +68,9 @@
       "quantity_today": 915100000.0,
       "quantity_prior": 915100000.0,
       "quantity_pct_change": 0.0,
-      "pct_of_fund_today": -0.0003,
-      "pct_of_fund_prior": -0.0002,
-      "pct_of_fund_change": -0.0001,
+      "pct_of_fund_today": -0.0002,
+      "pct_of_fund_prior": -0.0003,
+      "pct_of_fund_change": 0.0001,
       "market_value_today": null
     },
     {
@@ -223,8 +223,8 @@
       "quantity_prior": -479200000.0,
       "quantity_pct_change": -0.0,
       "pct_of_fund_today": 0.0005,
-      "pct_of_fund_prior": 0.0004,
-      "pct_of_fund_change": 0.0001,
+      "pct_of_fund_prior": 0.0005,
+      "pct_of_fund_change": 0.0,
       "market_value_today": null
     },
     {
@@ -236,9 +236,9 @@
       "quantity_today": 1336000000.0,
       "quantity_prior": 1336000000.0,
       "quantity_pct_change": 0.0,
-      "pct_of_fund_today": -0.0003,
+      "pct_of_fund_today": -0.0002,
       "pct_of_fund_prior": -0.0003,
-      "pct_of_fund_change": 0.0,
+      "pct_of_fund_change": 0.0001,
       "market_value_today": null
     },
     {
@@ -250,9 +250,9 @@
       "quantity_today": 637500000.0,
       "quantity_prior": 637500000.0,
       "quantity_pct_change": 0.0,
-      "pct_of_fund_today": -0.0003,
-      "pct_of_fund_prior": -0.0002,
-      "pct_of_fund_change": -0.0001,
+      "pct_of_fund_today": -0.0002,
+      "pct_of_fund_prior": -0.0003,
+      "pct_of_fund_change": 0.0001,
       "market_value_today": null
     },
     {

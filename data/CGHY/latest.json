@@ -1,13 +1,13 @@
 {
-  "date": "2026-12-30",
+  "date": "2026-12-31",
   "ticker": "CGHY",
   "holdings": [
     {
       "ticker": "CMQXX",
       "name": "CAPITAL GROUP CENTRAL CASH FUN CAPITAL GROUP CNTRL CSH M",
       "identifier": "CMQXX",
-      "pct_of_fund": 0.0713,
-      "quantity": 99992.53,
+      "pct_of_fund": 0.0702,
+      "quantity": 98392.21,
       "market_value": null,
       "sector": ""
     },
@@ -26,6 +26,15 @@
       "identifier": "DUKU",
       "pct_of_fund": 0.0014,
       "quantity": 3700.0,
+      "market_value": null,
+      "sector": ""
+    },
+    {
+      "ticker": "HALO5638653",
+      "name": "HALOZYME THERAPEUTICS IN SR UNSECURED 08/28 1",
+      "identifier": "HALO5638653",
+      "pct_of_fund": 0.0013,
+      "quantity": 101000.0,
       "market_value": null,
       "sector": ""
     },
@@ -53,6 +62,15 @@
       "identifier": "SVC",
       "pct_of_fund": 0.0009,
       "quantity": 23168.0,
+      "market_value": null,
+      "sector": ""
+    },
+    {
+      "ticker": "ALNY5653584",
+      "name": "ALNYLAM PHARMACEUTICALS SR UNSECURED 09/27 1",
+      "identifier": "ALNY5653584",
+      "pct_of_fund": 0.0008,
+      "quantity": 118000.0,
       "market_value": null,
       "sector": ""
     },
@@ -93,15 +111,6 @@
       "sector": ""
     },
     {
-      "ticker": "GOOGN",
-      "name": "ALPHABET INC PREFERRED STOCK 05/29 6.25",
-      "identifier": "GOOGN",
-      "pct_of_fund": 0.0005,
-      "quantity": 1500.0,
-      "market_value": null,
-      "sector": ""
-    },
-    {
       "ticker": "SATS4486277",
       "name": "HUGHES SATELLITE SYSTEMS COMPANY GUAR 08/26 6.625",
       "identifier": "SATS4486277",
@@ -111,10 +120,19 @@
       "sector": ""
     },
     {
+      "ticker": "GOOGN",
+      "name": "ALPHABET INC PREFERRED STOCK 05/29 6.25",
+      "identifier": "GOOGN",
+      "pct_of_fund": 0.0004,
+      "quantity": 1500.0,
+      "market_value": null,
+      "sector": ""
+    },
+    {
       "ticker": "VTR",
       "name": "VENTAS INC REIT USD.25",
       "identifier": "VTR",
-      "pct_of_fund": 0.0005,
+      "pct_of_fund": 0.0004,
       "quantity": 689.0,
       "market_value": null,
       "sector": ""
@@ -123,7 +141,7 @@
       "ticker": "NFEGP",
       "name": "NEW FORTRESS ENERGY INC PREFERRED STOCK 09/29 3",
       "identifier": "NFEGP",
-      "pct_of_fund": 0.0004,
+      "pct_of_fund": 0.0003,
       "quantity": 128.0,
       "market_value": null,
       "sector": ""

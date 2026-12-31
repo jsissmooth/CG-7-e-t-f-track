@@ -1,8 +1,22 @@
 {
-  "date": "2026-12-30",
+  "date": "2026-12-31",
   "ticker": "CGHY",
-  "prior_date": "2026-12-29",
+  "prior_date": "2026-12-30",
   "diff": [
+    {
+      "ticker": "ALNY5653584",
+      "name": "ALNYLAM PHARMACEUTICALS SR UNSECURED 09/27 1",
+      "identifier": "ALNY5653584",
+      "sector": "",
+      "status": "added",
+      "quantity_today": 118000.0,
+      "quantity_prior": null,
+      "quantity_pct_change": null,
+      "pct_of_fund_today": 0.0008,
+      "pct_of_fund_prior": null,
+      "pct_of_fund_change": null,
+      "market_value_today": null
+    },
     {
       "ticker": "BApA",
       "name": "BOEING CO/THE PREFERRED STOCK 10/27 6",
@@ -37,12 +51,12 @@
       "identifier": "CMQXX",
       "sector": "",
       "status": "changed",
-      "quantity_today": 99992.53,
-      "quantity_prior": 103613.26,
-      "quantity_pct_change": -3.4945,
-      "pct_of_fund_today": 0.0713,
-      "pct_of_fund_prior": 0.0739,
-      "pct_of_fund_change": -0.0026,
+      "quantity_today": 98392.21,
+      "quantity_prior": 99992.53,
+      "quantity_pct_change": -1.6004,
+      "pct_of_fund_today": 0.0702,
+      "pct_of_fund_prior": 0.0713,
+      "pct_of_fund_change": -0.0011,
       "market_value_today": null
     },
     {
@@ -82,9 +96,23 @@
       "quantity_today": 1500.0,
       "quantity_prior": 1500.0,
       "quantity_pct_change": 0.0,
-      "pct_of_fund_today": 0.0005,
+      "pct_of_fund_today": 0.0004,
       "pct_of_fund_prior": 0.0005,
-      "pct_of_fund_change": 0.0,
+      "pct_of_fund_change": -0.0001,
+      "market_value_today": null
+    },
+    {
+      "ticker": "HALO5638653",
+      "name": "HALOZYME THERAPEUTICS IN SR UNSECURED 08/28 1",
+      "identifier": "HALO5638653",
+      "sector": "",
+      "status": "added",
+      "quantity_today": 101000.0,
+      "quantity_prior": null,
+      "quantity_pct_change": null,
+      "pct_of_fund_today": 0.0013,
+      "pct_of_fund_prior": null,
+      "pct_of_fund_change": null,
       "market_value_today": null
     },
     {
@@ -138,9 +166,9 @@
       "quantity_today": 128.0,
       "quantity_prior": 128.0,
       "quantity_pct_change": 0.0,
-      "pct_of_fund_today": 0.0004,
-      "pct_of_fund_prior": 0.0003,
-      "pct_of_fund_change": 0.0001,
+      "pct_of_fund_today": 0.0003,
+      "pct_of_fund_prior": 0.0004,
+      "pct_of_fund_change": -0.0001,
       "market_value_today": null
     },
     {
@@ -153,8 +181,8 @@
       "quantity_prior": 2400.0,
       "quantity_pct_change": 0.0,
       "pct_of_fund_today": 0.0006,
-      "pct_of_fund_prior": 0.0007,
-      "pct_of_fund_change": -0.0001,
+      "pct_of_fund_prior": 0.0006,
+      "pct_of_fund_change": 0.0,
       "market_value_today": null
     },
     {
@@ -208,9 +236,9 @@
       "quantity_today": 689.0,
       "quantity_prior": 689.0,
       "quantity_pct_change": 0.0,
-      "pct_of_fund_today": 0.0005,
+      "pct_of_fund_today": 0.0004,
       "pct_of_fund_prior": 0.0005,
-      "pct_of_fund_change": 0.0,
+      "pct_of_fund_change": -0.0001,
       "market_value_today": null
     }
   ]
